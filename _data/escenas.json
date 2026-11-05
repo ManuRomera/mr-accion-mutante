@@ -1,0 +1,568 @@
+[
+  {
+    "_id": "wf5kZr54Xiqd7JNp",
+    "name": "00 · Portada · Acción Mutante",
+    "active": true,
+    "navigation": true,
+    "navOrder": 10,
+    "background": {
+      "src": "systems/mr-accion-mutante/assets/escenas/portada.webp"
+    },
+    "width": 1200,
+    "height": 1536,
+    "padding": 0.05,
+    "grid": {
+      "type": 0,
+      "size": 100,
+      "distance": 1.5,
+      "units": "m",
+      "alpha": 0
+    },
+    "tokenVision": false,
+    "fog": {
+      "exploration": false
+    },
+    "notes": [],
+    "tokens": [],
+    "walls": [],
+    "lights": [],
+    "drawings": [],
+    "sounds": [],
+    "templates": [],
+    "tiles": [],
+    "regions": [],
+    "folder": null,
+    "sort": 1000,
+    "flags": {
+      "mr-accion-mutante": {
+        "clave": "portada",
+        "imagen": true
+      }
+    },
+    "_stats": {
+      "systemId": "mr-accion-mutante",
+      "systemVersion": "1.0.0",
+      "coreVersion": "13",
+      "createdTime": 1762320000000,
+      "modifiedTime": 1762320000000
+    }
+  },
+  {
+    "_id": "ywPbMTAIqFeKvQN5",
+    "name": "01 · Zirimiri · Bar de Rekalde y Estampida",
+    "active": false,
+    "navigation": true,
+    "navOrder": 20,
+    "background": {
+      "src": "systems/mr-accion-mutante/assets/escenas/escena-bar-patxi-zirimiri.webp"
+    },
+    "width": 1600,
+    "height": 900,
+    "padding": 0.05,
+    "grid": {
+      "type": 0,
+      "size": 100,
+      "distance": 1.5,
+      "units": "m",
+      "alpha": 0
+    },
+    "tokenVision": false,
+    "fog": {
+      "exploration": false
+    },
+    "notes": [],
+    "tokens": [],
+    "walls": [],
+    "lights": [],
+    "drawings": [],
+    "sounds": [],
+    "templates": [],
+    "tiles": [],
+    "regions": [],
+    "folder": null,
+    "sort": 2000,
+    "flags": {
+      "mr-accion-mutante": {
+        "clave": "bar-zirimiri",
+        "imagen": true
+      }
+    },
+    "_stats": {
+      "systemId": "mr-accion-mutante",
+      "systemVersion": "1.0.0",
+      "coreVersion": "13",
+      "createdTime": 1762320000000,
+      "modifiedTime": 1762320000000
+    }
+  },
+  {
+    "_id": "JKgwmL0STu59Ch3W",
+    "name": "02 · Mi Pequeño Poni · Mansión Orujo (Abando)",
+    "active": false,
+    "navigation": true,
+    "navOrder": 30,
+    "background": {
+      "src": "systems/mr-accion-mutante/assets/escenas/escena-mansion-orujo.webp"
+    },
+    "width": 1696,
+    "height": 1084,
+    "padding": 0.05,
+    "grid": {
+      "type": 0,
+      "size": 100,
+      "distance": 1.5,
+      "units": "m",
+      "alpha": 0
+    },
+    "tokenVision": false,
+    "fog": {
+      "exploration": false
+    },
+    "notes": [],
+    "tokens": [],
+    "walls": [],
+    "lights": [],
+    "drawings": [],
+    "sounds": [],
+    "templates": [],
+    "tiles": [],
+    "regions": [],
+    "folder": null,
+    "sort": 3000,
+    "flags": {
+      "mr-accion-mutante": {
+        "clave": "mansion-orujo",
+        "imagen": true
+      }
+    },
+    "_stats": {
+      "systemId": "mr-accion-mutante",
+      "systemVersion": "1.0.0",
+      "coreVersion": "13",
+      "createdTime": 1762320000000,
+      "modifiedTime": 1762320000000
+    }
+  },
+  {
+    "_id": "eKwe9SapMshHqSgF",
+    "name": "03 · Mi Pequeño Poni · Túneles del Metro",
+    "active": false,
+    "navigation": true,
+    "navOrder": 40,
+    "background": {
+      "src": "systems/mr-accion-mutante/assets/escenas/escena-tuneles-metro.webp"
+    },
+    "width": 1600,
+    "height": 1100,
+    "padding": 0.05,
+    "grid": {
+      "type": 0,
+      "size": 100,
+      "distance": 1.5,
+      "units": "m",
+      "alpha": 0
+    },
+    "tokenVision": false,
+    "fog": {
+      "exploration": false
+    },
+    "notes": [],
+    "tokens": [],
+    "walls": [],
+    "lights": [],
+    "drawings": [],
+    "sounds": [],
+    "templates": [],
+    "tiles": [],
+    "regions": [],
+    "folder": null,
+    "sort": 4000,
+    "flags": {
+      "mr-accion-mutante": {
+        "clave": "tuneles-metro",
+        "imagen": true
+      }
+    },
+    "_stats": {
+      "systemId": "mr-accion-mutante",
+      "systemVersion": "1.0.0",
+      "coreVersion": "13",
+      "createdTime": 1762320000000,
+      "modifiedTime": 1762320000000
+    }
+  },
+  {
+    "_id": "FHdMDAtzE8uhioHc",
+    "name": "04 · Revelación Mariana · Sestao y Espaciopuerto",
+    "active": false,
+    "navigation": true,
+    "navOrder": 50,
+    "background": {
+      "src": "systems/mr-accion-mutante/assets/escenas/escena-espaciopuerto-sestao.webp"
+    },
+    "width": 1600,
+    "height": 880,
+    "padding": 0.05,
+    "grid": {
+      "type": 0,
+      "size": 100,
+      "distance": 1.5,
+      "units": "m",
+      "alpha": 0
+    },
+    "tokenVision": false,
+    "fog": {
+      "exploration": false
+    },
+    "notes": [],
+    "tokens": [],
+    "walls": [],
+    "lights": [],
+    "drawings": [],
+    "sounds": [],
+    "templates": [],
+    "tiles": [],
+    "regions": [],
+    "folder": null,
+    "sort": 5000,
+    "flags": {
+      "mr-accion-mutante": {
+        "clave": "espaciopuerto-sestao",
+        "imagen": true
+      }
+    },
+    "_stats": {
+      "systemId": "mr-accion-mutante",
+      "systemVersion": "1.0.0",
+      "coreVersion": "13",
+      "createdTime": 1762320000000,
+      "modifiedTime": 1762320000000
+    }
+  },
+  {
+    "_id": "B5s7HQPbkb9ONvPk",
+    "name": "05 · Revelación Mariana · Desierto de Axturias",
+    "active": false,
+    "navigation": true,
+    "navOrder": 60,
+    "background": {
+      "src": "systems/mr-accion-mutante/assets/escenas/escena-planeta-axturias.webp"
+    },
+    "width": 1696,
+    "height": 1084,
+    "padding": 0.05,
+    "grid": {
+      "type": 0,
+      "size": 100,
+      "distance": 1.5,
+      "units": "m",
+      "alpha": 0
+    },
+    "tokenVision": false,
+    "fog": {
+      "exploration": false
+    },
+    "notes": [],
+    "tokens": [],
+    "walls": [],
+    "lights": [],
+    "drawings": [],
+    "sounds": [],
+    "templates": [],
+    "tiles": [],
+    "regions": [],
+    "folder": null,
+    "sort": 6000,
+    "flags": {
+      "mr-accion-mutante": {
+        "clave": "desierto-axturias",
+        "imagen": true
+      }
+    },
+    "_stats": {
+      "systemId": "mr-accion-mutante",
+      "systemVersion": "1.0.0",
+      "coreVersion": "13",
+      "createdTime": 1762320000000,
+      "modifiedTime": 1762320000000
+    }
+  },
+  {
+    "_id": "UJN57kQHoPYIERRD",
+    "name": "06 · Plano Táctico · El Zigurat (Templo del Gran Gato)",
+    "active": false,
+    "navigation": true,
+    "navOrder": 70,
+    "background": {
+      "src": "systems/mr-accion-mutante/assets/mapas/mapa-zigurat.webp"
+    },
+    "width": 1696,
+    "height": 2168,
+    "padding": 0.05,
+    "grid": {
+      "type": 1,
+      "size": 100,
+      "distance": 1.5,
+      "units": "m",
+      "alpha": 0.2
+    },
+    "tokenVision": false,
+    "fog": {
+      "exploration": false
+    },
+    "notes": [
+      {
+        "_id": "Uq30zBoUoUUuTqdh",
+        "entryId": "XCTkYxtg0gcEKZ7e",
+        "x": 420,
+        "y": 1850,
+        "iconSize": 36,
+        "text": "1 · Entrada y Perímetro de Vallas",
+        "fontSize": 20,
+        "textAnchor": 1,
+        "flags": {}
+      },
+      {
+        "_id": "KifGYlvszkcI2ZUb",
+        "entryId": "XCTkYxtg0gcEKZ7e",
+        "x": 840,
+        "y": 1620,
+        "iconSize": 36,
+        "text": "2 · Almacén de Chatarra y Condensadores",
+        "fontSize": 20,
+        "textAnchor": 1,
+        "flags": {}
+      },
+      {
+        "_id": "xnLEC5nvaYjaaF1b",
+        "entryId": "XCTkYxtg0gcEKZ7e",
+        "x": 520,
+        "y": 1280,
+        "iconSize": 36,
+        "text": "3 · Celdas de los Bichos Esmayaos",
+        "fontSize": 20,
+        "textAnchor": 1,
+        "flags": {}
+      },
+      {
+        "_id": "41rAqM30HwGSR5cB",
+        "entryId": "XCTkYxtg0gcEKZ7e",
+        "x": 1140,
+        "y": 1260,
+        "iconSize": 36,
+        "text": "4 · Celdas de los Niños Puteados",
+        "fontSize": 20,
+        "textAnchor": 1,
+        "flags": {}
+      },
+      {
+        "_id": "mCMvTrJALbGGazqg",
+        "entryId": "XCTkYxtg0gcEKZ7e",
+        "x": 850,
+        "y": 960,
+        "iconSize": 36,
+        "text": "5 · Acceso a la Trampa Hidráulica",
+        "fontSize": 20,
+        "textAnchor": 1,
+        "flags": {}
+      },
+      {
+        "_id": "MGp2ajP9tQDWz0sv",
+        "entryId": "XCTkYxtg0gcEKZ7e",
+        "x": 850,
+        "y": 520,
+        "iconSize": 36,
+        "text": "6 · Altar de Mariano R. y Latitatún",
+        "fontSize": 20,
+        "textAnchor": 1,
+        "flags": {}
+      },
+      {
+        "_id": "xzy0xin8AfhlKUyc",
+        "entryId": "XCTkYxtg0gcEKZ7e",
+        "x": 850,
+        "y": 260,
+        "iconSize": 36,
+        "text": "7 · Restos de la Virgen del Carmen y Caja Negra (Guarida del Gran Gato)",
+        "fontSize": 20,
+        "textAnchor": 1,
+        "flags": {}
+      }
+    ],
+    "tokens": [],
+    "walls": [],
+    "lights": [],
+    "drawings": [],
+    "sounds": [],
+    "templates": [],
+    "tiles": [],
+    "regions": [],
+    "folder": null,
+    "sort": 7000,
+    "flags": {
+      "mr-accion-mutante": {
+        "clave": "mapa-zigurat",
+        "imagen": false
+      }
+    },
+    "_stats": {
+      "systemId": "mr-accion-mutante",
+      "systemVersion": "1.0.0",
+      "coreVersion": "13",
+      "createdTime": 1762320000000,
+      "modifiedTime": 1762320000000
+    }
+  },
+  {
+    "_id": "GD5tm9opySpNIXDy",
+    "name": "07 · Plano Táctico · La Trampa Hidráulica",
+    "active": false,
+    "navigation": true,
+    "navOrder": 80,
+    "background": {
+      "src": "systems/mr-accion-mutante/assets/mapas/mapa-trampa-hidraulica.webp"
+    },
+    "width": 1698,
+    "height": 1154,
+    "padding": 0.05,
+    "grid": {
+      "type": 1,
+      "size": 100,
+      "distance": 1.5,
+      "units": "m",
+      "alpha": 0.2
+    },
+    "tokenVision": false,
+    "fog": {
+      "exploration": false
+    },
+    "notes": [
+      {
+        "_id": "3T1Irh0ogYA5LY0n",
+        "entryId": "XCTkYxtg0gcEKZ7e",
+        "x": 850,
+        "y": 220,
+        "iconSize": 36,
+        "text": "Puerta 1 (Norte)",
+        "fontSize": 20,
+        "textAnchor": 1,
+        "flags": {}
+      },
+      {
+        "_id": "BDgl0OhDccv5fm0B",
+        "entryId": "XCTkYxtg0gcEKZ7e",
+        "x": 1320,
+        "y": 560,
+        "iconSize": 36,
+        "text": "Puerta 2 (Este)",
+        "fontSize": 20,
+        "textAnchor": 1,
+        "flags": {}
+      },
+      {
+        "_id": "TbSSwtBVYCWjUwuq",
+        "entryId": "XCTkYxtg0gcEKZ7e",
+        "x": 1120,
+        "y": 920,
+        "iconSize": 36,
+        "text": "Puerta 3 (Sureste)",
+        "fontSize": 20,
+        "textAnchor": 1,
+        "flags": {}
+      },
+      {
+        "_id": "7vdF5IT6w1hCPp9M",
+        "entryId": "XCTkYxtg0gcEKZ7e",
+        "x": 380,
+        "y": 560,
+        "iconSize": 36,
+        "text": "Puerta 4 (Oeste)",
+        "fontSize": 20,
+        "textAnchor": 1,
+        "flags": {}
+      },
+      {
+        "_id": "bTBQ9XGJ2N2gXt2T",
+        "entryId": "XCTkYxtg0gcEKZ7e",
+        "x": 580,
+        "y": 920,
+        "iconSize": 36,
+        "text": "Puerta 5 (Suroeste)",
+        "fontSize": 20,
+        "textAnchor": 1,
+        "flags": {}
+      }
+    ],
+    "tokens": [],
+    "walls": [],
+    "lights": [],
+    "drawings": [],
+    "sounds": [],
+    "templates": [],
+    "tiles": [],
+    "regions": [],
+    "folder": null,
+    "sort": 8000,
+    "flags": {
+      "mr-accion-mutante": {
+        "clave": "mapa-trampa-hidraulica",
+        "imagen": false
+      }
+    },
+    "_stats": {
+      "systemId": "mr-accion-mutante",
+      "systemVersion": "1.0.0",
+      "coreVersion": "13",
+      "createdTime": 1762320000000,
+      "modifiedTime": 1762320000000
+    }
+  },
+  {
+    "_id": "uzirrJdmHycokGx2",
+    "name": "08 · Mapa Estelar · El Sistema Lácteo",
+    "active": false,
+    "navigation": true,
+    "navOrder": 90,
+    "background": {
+      "src": "systems/mr-accion-mutante/assets/mapas/mapa-sistema-lacteo.webp"
+    },
+    "width": 1696,
+    "height": 1084,
+    "padding": 0.05,
+    "grid": {
+      "type": 0,
+      "size": 100,
+      "distance": 1.5,
+      "units": "m",
+      "alpha": 0
+    },
+    "tokenVision": false,
+    "fog": {
+      "exploration": false
+    },
+    "notes": [],
+    "tokens": [],
+    "walls": [],
+    "lights": [],
+    "drawings": [],
+    "sounds": [],
+    "templates": [],
+    "tiles": [],
+    "regions": [],
+    "folder": null,
+    "sort": 9000,
+    "flags": {
+      "mr-accion-mutante": {
+        "clave": "mapa-sistema-lacteo",
+        "imagen": true
+      }
+    },
+    "_stats": {
+      "systemId": "mr-accion-mutante",
+      "systemVersion": "1.0.0",
+      "coreVersion": "13",
+      "createdTime": 1762320000000,
+      "modifiedTime": 1762320000000
+    }
+  }
+]

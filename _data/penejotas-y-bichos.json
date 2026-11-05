@@ -1,0 +1,1522 @@
+[
+  {
+    "_id": "zV3CLhreNXZEQYnb",
+    "name": "Donato «El Mekes»",
+    "type": "penejota",
+    "img": "systems/mr-accion-mutante/assets/retratos/donato-el-mekes.webp",
+    "system": {
+      "concepto": "Penejota",
+      "cita": "¿Crees tú que me tiembla el pulso con esto? ¡En Marbella me cargué hasta al apuntador!",
+      "subtipo": "individuo",
+      "miembrosIniciales": 1,
+      "pf": 5,
+      "danoFisicoParcial": 2,
+      "danoFisicoTotal": 4,
+      "pm": 7,
+      "danoMentalParcial": 1,
+      "danoMentalTotal": 2,
+      "salud": {
+        "value": 6,
+        "max": 6,
+        "marcadas": 0
+      },
+      "proteccion": 2,
+      "bonusPuteo": 1,
+      "taras": [
+        "Peluquín escurridizo",
+        "Escocido con tanto látex"
+      ],
+      "tarasMarcadasTurno": 0,
+      "flipadas": [
+        "Armadura de gladiador (Protección 2)",
+        "Revólver tocho (daño +1)",
+        "Buscar cobertura"
+      ],
+      "defensaTotal": false,
+      "biografia": "<p>Líder de la banda «Los Trapis de Vista Alegre» y patrocinador de gladiadores punkis (pág. 174).</p>",
+      "notas": ""
+    },
+    "prototypeToken": {
+      "name": "Donato «El Mekes»",
+      "displayName": 20,
+      "actorLink": false,
+      "disposition": -1,
+      "texture": {
+        "src": "systems/mr-accion-mutante/assets/tokens/donato-el-mekes.webp"
+      },
+      "bar1": {
+        "attribute": "salud"
+      },
+      "displayBars": 20
+    },
+    "items": [],
+    "effects": [],
+    "folder": null,
+    "flags": {
+      "mr-accion-mutante": {
+        "clave": "donato-el-mekes",
+        "figura": "systems/mr-accion-mutante/assets/figuras/donato-el-mekes.webp"
+      }
+    },
+    "_stats": {
+      "systemId": "mr-accion-mutante",
+      "systemVersion": "1.0.0",
+      "coreVersion": "13",
+      "createdTime": 1762320000000,
+      "modifiedTime": 1762320000000
+    }
+  },
+  {
+    "_id": "SXkWuOi3lVdikJ0C",
+    "name": "Gladiadores punkis (Grupo pequeño)",
+    "type": "penejota",
+    "img": "systems/mr-accion-mutante/assets/retratos/gladiadores-punkis.webp",
+    "system": {
+      "concepto": "Grupo de enemigos",
+      "cita": "¡Trae pacá eso, joder!",
+      "subtipo": "grupo",
+      "miembrosIniciales": 4,
+      "pf": 7,
+      "danoFisicoParcial": 1,
+      "danoFisicoTotal": 2,
+      "pm": 9,
+      "danoMentalParcial": 0,
+      "danoMentalTotal": 1,
+      "salud": {
+        "value": 4,
+        "max": 4,
+        "marcadas": 0
+      },
+      "proteccion": 0,
+      "bonusPuteo": 0,
+      "taras": [
+        "Difíciles de mirar",
+        "Asilvestraos"
+      ],
+      "tarasMarcadasTurno": 0,
+      "flipadas": [
+        "Pistola precaria",
+        "Pelea sucia (daño +1)"
+      ],
+      "defensaTotal": false,
+      "biografia": "<p>Secuaces del Mekes vestidos como el hermano malote de Locomía (pág. 174). Cada punto de Salud representa a 1 gladiador.</p>",
+      "notas": ""
+    },
+    "prototypeToken": {
+      "name": "Gladiadores punkis (Grupo pequeño)",
+      "displayName": 20,
+      "actorLink": false,
+      "disposition": -1,
+      "texture": {
+        "src": "systems/mr-accion-mutante/assets/tokens/gladiadores-punkis.webp"
+      },
+      "bar1": {
+        "attribute": "salud"
+      },
+      "displayBars": 20
+    },
+    "items": [],
+    "effects": [],
+    "folder": null,
+    "flags": {
+      "mr-accion-mutante": {
+        "clave": "gladiadores-punkis"
+      }
+    },
+    "_stats": {
+      "systemId": "mr-accion-mutante",
+      "systemVersion": "1.0.0",
+      "coreVersion": "13",
+      "createdTime": 1762320000000,
+      "modifiedTime": 1762320000000
+    }
+  },
+  {
+    "_id": "ATaiYfyuxS7vs5MC",
+    "name": "Grupo de androides S-TIR-A2",
+    "type": "penejota",
+    "img": "systems/mr-accion-mutante/assets/retratos/androide-s-tir-a2.webp",
+    "system": {
+      "concepto": "Grupo de enemigos",
+      "cita": "No puede pasar.",
+      "subtipo": "grupo",
+      "miembrosIniciales": 3,
+      "pf": 7,
+      "danoFisicoParcial": 1,
+      "danoFisicoTotal": 2,
+      "pm": 8,
+      "danoMentalParcial": 1,
+      "danoMentalTotal": 2,
+      "salud": {
+        "value": 3,
+        "max": 3,
+        "marcadas": 0
+      },
+      "proteccion": 0,
+      "bonusPuteo": 0,
+      "taras": [
+        "Articulaciones rígidas"
+      ],
+      "tarasMarcadasTurno": 0,
+      "flipadas": [
+        "Sopapo táser (daño +1)",
+        "Pistolilla integrada",
+        "Modo jukebox (−1 a P en chequeos de Asocialidad)"
+      ],
+      "defensaTotal": false,
+      "biografia": "<p>Androides de seguridad y protocolo de la familia Orujo, capaces de actuar como guardaespaldas o animar una fiesta con una ranchera (pág. 176).</p>",
+      "notas": ""
+    },
+    "prototypeToken": {
+      "name": "Grupo de androides S-TIR-A2",
+      "displayName": 20,
+      "actorLink": false,
+      "disposition": -1,
+      "texture": {
+        "src": "systems/mr-accion-mutante/assets/tokens/androide-s-tir-a2.webp"
+      },
+      "bar1": {
+        "attribute": "salud"
+      },
+      "displayBars": 20
+    },
+    "items": [],
+    "effects": [],
+    "folder": null,
+    "flags": {
+      "mr-accion-mutante": {
+        "clave": "grupo-androides-s-tir-a2",
+        "figura": "systems/mr-accion-mutante/assets/figuras/androide-s-tir-a2.webp"
+      }
+    },
+    "_stats": {
+      "systemId": "mr-accion-mutante",
+      "systemVersion": "1.0.0",
+      "coreVersion": "13",
+      "createdTime": 1762320000000,
+      "modifiedTime": 1762320000000
+    }
+  },
+  {
+    "_id": "LPk8WxBG1J6RMpGM",
+    "name": "Grupo de drones de combate",
+    "type": "penejota",
+    "img": "systems/mr-accion-mutante/assets/retratos/androide-s-tir-a2.webp",
+    "system": {
+      "concepto": "Grupo de enemigos",
+      "cita": "Muere, escoria [con voz enlatada].",
+      "subtipo": "grupo",
+      "miembrosIniciales": 5,
+      "pf": 6,
+      "danoFisicoParcial": 2,
+      "danoFisicoTotal": 4,
+      "pm": 8,
+      "danoMentalParcial": 1,
+      "danoMentalTotal": 2,
+      "salud": {
+        "value": 5,
+        "max": 5,
+        "marcadas": 0
+      },
+      "proteccion": 0,
+      "bonusPuteo": 0,
+      "taras": [
+        "Sensor de frenada disfuncional"
+      ],
+      "tarasMarcadasTurno": 0,
+      "flipadas": [
+        "Lluvia de rayitos láser (daño +1 muy cerca)",
+        "Disparos automáticos",
+        "Autodestrucción (al perder el último punto de Salud, explota y causa 3/5 a los cercanos)"
+      ],
+      "defensaTotal": false,
+      "biografia": "<p>Drones voladores armados de los Orujo (pág. 176).</p>",
+      "notas": ""
+    },
+    "prototypeToken": {
+      "name": "Grupo de drones de combate",
+      "displayName": 20,
+      "actorLink": false,
+      "disposition": -1,
+      "texture": {
+        "src": "systems/mr-accion-mutante/assets/tokens/androide-s-tir-a2.webp"
+      },
+      "bar1": {
+        "attribute": "salud"
+      },
+      "displayBars": 20
+    },
+    "items": [],
+    "effects": [],
+    "folder": null,
+    "flags": {
+      "mr-accion-mutante": {
+        "clave": "grupo-drones-combate",
+        "figura": "systems/mr-accion-mutante/assets/figuras/androide-s-tir-a2.webp"
+      }
+    },
+    "_stats": {
+      "systemId": "mr-accion-mutante",
+      "systemVersion": "1.0.0",
+      "coreVersion": "13",
+      "createdTime": 1762320000000,
+      "modifiedTime": 1762320000000
+    }
+  },
+  {
+    "_id": "p9rWpQgI0YzUgjC3",
+    "name": "Patricia Pecado (Comando Agapimú)",
+    "type": "penejota",
+    "img": "systems/mr-accion-mutante/assets/retratos/patricia-y-alex.webp",
+    "system": {
+      "concepto": "Penejota",
+      "cita": "No puedes imaginar lo importante que será recuperar ese juguete de casa de mis papis…",
+      "subtipo": "individuo",
+      "miembrosIniciales": 1,
+      "pf": 4,
+      "danoFisicoParcial": 3,
+      "danoFisicoTotal": 6,
+      "pm": 4,
+      "danoMentalParcial": 3,
+      "danoMentalTotal": 6,
+      "salud": {
+        "value": 8,
+        "max": 8,
+        "marcadas": 0
+      },
+      "proteccion": 1,
+      "bonusPuteo": 2,
+      "taras": [
+        "Manca de un brazo",
+        "Obsesionada con su herencia y con Ponito"
+      ],
+      "tarasMarcadasTurno": 0,
+      "flipadas": [
+        "Subfusil automático (daño +2)",
+        "Carisma de icono mutante",
+        "Conoce los secretos de la mansión Orujo"
+      ],
+      "defensaTotal": false,
+      "biografia": "<p>Antes Patricia Orujo; hoy colíder del Comando Agapimú junto a Álex Abadíe (pág. 139 y 175).</p>",
+      "notas": ""
+    },
+    "prototypeToken": {
+      "name": "Patricia Pecado (Comando Agapimú)",
+      "displayName": 20,
+      "actorLink": false,
+      "disposition": -1,
+      "texture": {
+        "src": "systems/mr-accion-mutante/assets/tokens/patricia-y-alex.webp"
+      },
+      "bar1": {
+        "attribute": "salud"
+      },
+      "displayBars": 20
+    },
+    "items": [],
+    "effects": [],
+    "folder": null,
+    "flags": {
+      "mr-accion-mutante": {
+        "clave": "patricia-pecado"
+      }
+    },
+    "_stats": {
+      "systemId": "mr-accion-mutante",
+      "systemVersion": "1.0.0",
+      "coreVersion": "13",
+      "createdTime": 1762320000000,
+      "modifiedTime": 1762320000000
+    }
+  },
+  {
+    "_id": "O2SvbJ7z41CihSOc",
+    "name": "Álex Abadíe (Comando Agapimú)",
+    "type": "penejota",
+    "img": "systems/mr-accion-mutante/assets/retratos/patricia-y-alex.webp",
+    "system": {
+      "concepto": "Penejota",
+      "cita": "Conseguiremos esos planos, mi amor, no te preocupes.",
+      "subtipo": "individuo",
+      "miembrosIniciales": 1,
+      "pf": 6,
+      "danoFisicoParcial": 2,
+      "danoFisicoTotal": 4,
+      "pm": 5,
+      "danoMentalParcial": 2,
+      "danoMentalTotal": 4,
+      "salud": {
+        "value": 6,
+        "max": 6,
+        "marcadas": 0
+      },
+      "proteccion": 1,
+      "bonusPuteo": 1,
+      "taras": [
+        "Calvo y anodino",
+        "Dependiente emocional de Patricia"
+      ],
+      "tarasMarcadasTurno": 0,
+      "flipadas": [
+        "Veterano del comando original",
+        "Pistola semiautomática (daño +1)",
+        "Coordenadas aproximadas de Axturias"
+      ],
+      "defensaTotal": false,
+      "biografia": "<p>Único superviviente activo del comando original de Ramón Yarritu (pág. 139 y 175).</p>",
+      "notas": ""
+    },
+    "prototypeToken": {
+      "name": "Álex Abadíe (Comando Agapimú)",
+      "displayName": 20,
+      "actorLink": false,
+      "disposition": -1,
+      "texture": {
+        "src": "systems/mr-accion-mutante/assets/tokens/patricia-y-alex.webp"
+      },
+      "bar1": {
+        "attribute": "salud"
+      },
+      "displayBars": 20
+    },
+    "items": [],
+    "effects": [],
+    "folder": null,
+    "flags": {
+      "mr-accion-mutante": {
+        "clave": "alex-abadie"
+      }
+    },
+    "_stats": {
+      "systemId": "mr-accion-mutante",
+      "systemVersion": "1.0.0",
+      "coreVersion": "13",
+      "createdTime": 1762320000000,
+      "modifiedTime": 1762320000000
+    }
+  },
+  {
+    "_id": "RGf6Mq67UgKeqD3C",
+    "name": "Cayetana de Butrón (Viuda de Orujo)",
+    "type": "penejota",
+    "img": "systems/mr-accion-mutante/assets/retratos/cayetana-orujo.webp",
+    "system": {
+      "concepto": "Penejota",
+      "cita": "Tras la próxima cumbre en Salina Silver activaremos la fase dos del plan y ¡se van a cagar!",
+      "subtipo": "individuo",
+      "miembrosIniciales": 1,
+      "pf": 8,
+      "danoFisicoParcial": 1,
+      "danoFisicoTotal": 2,
+      "pm": 4,
+      "danoMentalParcial": 3,
+      "danoMentalTotal": 6,
+      "salud": {
+        "value": 4,
+        "max": 4,
+        "marcadas": 0
+      },
+      "proteccion": 0,
+      "bonusPuteo": 2,
+      "taras": [
+        "Adoradora del lujo y las cremitas",
+        "Vicios inconfesables con Ponito"
+      ],
+      "tarasMarcadasTurno": 0,
+      "flipadas": [
+        "Millonaria opresora",
+        "Llamar a seguridad privada",
+        "Miembro del Club Gilderberg"
+      ],
+      "defensaTotal": false,
+      "biografia": "<p>Matriarca de la familia Orujo en su mansión de Abando (pág. 111 y 184).</p>",
+      "notas": ""
+    },
+    "prototypeToken": {
+      "name": "Cayetana de Butrón (Viuda de Orujo)",
+      "displayName": 20,
+      "actorLink": false,
+      "disposition": -1,
+      "texture": {
+        "src": "systems/mr-accion-mutante/assets/tokens/cayetana-orujo.webp"
+      },
+      "bar1": {
+        "attribute": "salud"
+      },
+      "displayBars": 20
+    },
+    "items": [],
+    "effects": [],
+    "folder": null,
+    "flags": {
+      "mr-accion-mutante": {
+        "clave": "cayetana-de-butron"
+      }
+    },
+    "_stats": {
+      "systemId": "mr-accion-mutante",
+      "systemVersion": "1.0.0",
+      "coreVersion": "13",
+      "createdTime": 1762320000000,
+      "modifiedTime": 1762320000000
+    }
+  },
+  {
+    "_id": "Ozj1KTfx7fWabowo",
+    "name": "Gualdo y los sirvientes de la mansión",
+    "type": "penejota",
+    "img": "systems/mr-accion-mutante/assets/retratos/pijos-opresores.webp",
+    "system": {
+      "concepto": "Grupo de enemigos",
+      "cita": "¿Desean otro canapé de caviar sintético, señores?",
+      "subtipo": "grupo",
+      "miembrosIniciales": 4,
+      "pf": 8,
+      "danoFisicoParcial": 1,
+      "danoFisicoTotal": 2,
+      "pm": 7,
+      "danoMentalParcial": 1,
+      "danoMentalTotal": 2,
+      "salud": {
+        "value": 4,
+        "max": 4,
+        "marcadas": 0
+      },
+      "proteccion": 0,
+      "bonusPuteo": 0,
+      "taras": [
+        "Mal pagados",
+        "En tanga de leopardo"
+      ],
+      "tarasMarcadasTurno": 0,
+      "flipadas": [
+        "Bandejazo de plata",
+        "Conocen cada rincón de la mansión"
+      ],
+      "defensaTotal": false,
+      "biografia": "<p>Servicio doméstico explotado de las fiestas de Cayetana en la mansión Orujo (pág. 181).</p>",
+      "notas": ""
+    },
+    "prototypeToken": {
+      "name": "Gualdo y los sirvientes de la mansión",
+      "displayName": 20,
+      "actorLink": false,
+      "disposition": -1,
+      "texture": {
+        "src": "systems/mr-accion-mutante/assets/tokens/pijos-opresores.webp"
+      },
+      "bar1": {
+        "attribute": "salud"
+      },
+      "displayBars": 20
+    },
+    "items": [],
+    "effects": [],
+    "folder": null,
+    "flags": {
+      "mr-accion-mutante": {
+        "clave": "sirvientes-morenitos"
+      }
+    },
+    "_stats": {
+      "systemId": "mr-accion-mutante",
+      "systemVersion": "1.0.0",
+      "coreVersion": "13",
+      "createdTime": 1762320000000,
+      "modifiedTime": 1762320000000
+    }
+  },
+  {
+    "_id": "8NjCLYCsok4rFCSh",
+    "name": "La Lagañas (Chatarrera de Sestao)",
+    "type": "penejota",
+    "img": "systems/mr-accion-mutante/assets/retratos/la-laganas.webp",
+    "system": {
+      "concepto": "Penejota",
+      "cita": "No he sido capaz de quitarle del todo el olor a tocino al Fitipaldi IV, pero lo he dejado fino fino.",
+      "subtipo": "individuo",
+      "miembrosIniciales": 1,
+      "pf": 7,
+      "danoFisicoParcial": 0,
+      "danoFisicoTotal": 1,
+      "pm": 5,
+      "danoMentalParcial": 2,
+      "danoMentalTotal": 4,
+      "salud": {
+        "value": 4,
+        "max": 4,
+        "marcadas": 0
+      },
+      "proteccion": 0,
+      "bonusPuteo": 0,
+      "taras": [
+        "La ablandan las causas justas",
+        "Tuerta"
+      ],
+      "tarasMarcadasTurno": 0,
+      "flipadas": [
+        "Brazo calculadora",
+        "¿Me tomas por tonta? (si nota que intentan mentirle)",
+        "Pistola (daño +1)"
+      ],
+      "defensaTotal": false,
+      "biografia": "<p>Vendedora clandestina de naves espaciales de segunda mano en Sestao (pág. 188).</p>",
+      "notas": ""
+    },
+    "prototypeToken": {
+      "name": "La Lagañas (Chatarrera de Sestao)",
+      "displayName": 20,
+      "actorLink": false,
+      "disposition": -1,
+      "texture": {
+        "src": "systems/mr-accion-mutante/assets/tokens/la-laganas.webp"
+      },
+      "bar1": {
+        "attribute": "salud"
+      },
+      "displayBars": 20
+    },
+    "items": [],
+    "effects": [],
+    "folder": null,
+    "flags": {
+      "mr-accion-mutante": {
+        "clave": "la-laganas"
+      }
+    },
+    "_stats": {
+      "systemId": "mr-accion-mutante",
+      "systemVersion": "1.0.0",
+      "coreVersion": "13",
+      "createdTime": 1762320000000,
+      "modifiedTime": 1762320000000
+    }
+  },
+  {
+    "_id": "DyXcCCcp5i6nLib9",
+    "name": "Grupo de mineros locos de Axturias",
+    "type": "penejota",
+    "img": "systems/mr-accion-mutante/assets/retratos/mineros-locos-axturias.webp",
+    "system": {
+      "concepto": "Grupo de enemigos",
+      "cita": "¡Energía atómica para el Gran Gato!",
+      "subtipo": "grupo",
+      "miembrosIniciales": 5,
+      "pf": 6,
+      "danoFisicoParcial": 2,
+      "danoFisicoTotal": 4,
+      "pm": 8,
+      "danoMentalParcial": 1,
+      "danoMentalTotal": 2,
+      "salud": {
+        "value": 5,
+        "max": 5,
+        "marcadas": 0
+      },
+      "proteccion": 0,
+      "bonusPuteo": 0,
+      "taras": [
+        "Fanáticos del Gran Gato",
+        "Puestos de polvo rojo"
+      ],
+      "tarasMarcadasTurno": 0,
+      "flipadas": [
+        "Picos, palas y escopetas viejas (daño +1)",
+        "Robar condensadores de refractancia"
+      ],
+      "defensaTotal": false,
+      "biografia": "<p>Sectarios enloquecidos que custodian el perímetro del Zigurat en Axturias (pág. 121 y 190).</p>",
+      "notas": ""
+    },
+    "prototypeToken": {
+      "name": "Grupo de mineros locos de Axturias",
+      "displayName": 20,
+      "actorLink": false,
+      "disposition": -1,
+      "texture": {
+        "src": "systems/mr-accion-mutante/assets/tokens/mineros-locos-axturias.webp"
+      },
+      "bar1": {
+        "attribute": "salud"
+      },
+      "displayBars": 20
+    },
+    "items": [],
+    "effects": [],
+    "folder": null,
+    "flags": {
+      "mr-accion-mutante": {
+        "clave": "mineros-locos-grupo"
+      }
+    },
+    "_stats": {
+      "systemId": "mr-accion-mutante",
+      "systemVersion": "1.0.0",
+      "coreVersion": "13",
+      "createdTime": 1762320000000,
+      "modifiedTime": 1762320000000
+    }
+  },
+  {
+    "_id": "LPFFzz5wKPlB2sIp",
+    "name": "Mariano R. (Líder sectario del Zigurat)",
+    "type": "penejota",
+    "img": "systems/mr-accion-mutante/assets/retratos/mariano-y-gran-gato.webp",
+    "system": {
+      "concepto": "Penejota",
+      "cita": "Es el vecino el que elige al Gran Gato y es el Gran Gato el que quiere que sean los vecinos el Gran Gato.",
+      "subtipo": "individuo",
+      "miembrosIniciales": 1,
+      "pf": 7,
+      "danoFisicoParcial": 1,
+      "danoFisicoTotal": 2,
+      "pm": 6,
+      "danoMentalParcial": 2,
+      "danoMentalTotal": 4,
+      "salud": {
+        "value": 4,
+        "max": 4,
+        "marcadas": 0
+      },
+      "proteccion": 2,
+      "bonusPuteo": 3,
+      "taras": [
+        "Miope",
+        "Discurso incoherente"
+      ],
+      "tarasMarcadasTurno": 0,
+      "flipadas": [
+        "Verborrea anestésica",
+        "Protecciones flipadas (Protección 2 bajo la capa de leopardo)",
+        "Convocar esbirros (aparece un minero de Salud 1 que ataca o se interpone; evitable con Estupidez/Asocialidad vs PM6)"
+      ],
+      "defensaTotal": false,
+      "biografia": "<p>Líder fanático de la secta del Templo del Gran Gato. Lleva un sobre con 15 000 ecus en el bolsillo (pág. 199).</p>",
+      "notas": ""
+    },
+    "prototypeToken": {
+      "name": "Mariano R. (Líder sectario del Zigurat)",
+      "displayName": 20,
+      "actorLink": false,
+      "disposition": -1,
+      "texture": {
+        "src": "systems/mr-accion-mutante/assets/tokens/mariano-y-gran-gato.webp"
+      },
+      "bar1": {
+        "attribute": "salud"
+      },
+      "displayBars": 20
+    },
+    "items": [],
+    "effects": [],
+    "folder": null,
+    "flags": {
+      "mr-accion-mutante": {
+        "clave": "mariano-r"
+      }
+    },
+    "_stats": {
+      "systemId": "mr-accion-mutante",
+      "systemVersion": "1.0.0",
+      "coreVersion": "13",
+      "createdTime": 1762320000000,
+      "modifiedTime": 1762320000000
+    }
+  },
+  {
+    "_id": "TyZQAxTRx1EActrM",
+    "name": "Latitatún (Guardaespaldas acorazado)",
+    "type": "penejota",
+    "img": "systems/mr-accion-mutante/assets/retratos/mariano-y-gran-gato.webp",
+    "system": {
+      "concepto": "Penejota",
+      "cita": "¡LATITATÚN APLASTA!",
+      "subtipo": "individuo",
+      "miembrosIniciales": 1,
+      "pf": 4,
+      "danoFisicoParcial": 3,
+      "danoFisicoTotal": 6,
+      "pm": 9,
+      "danoMentalParcial": 0,
+      "danoMentalTotal": 1,
+      "salud": {
+        "value": 8,
+        "max": 8,
+        "marcadas": 0
+      },
+      "proteccion": 2,
+      "bonusPuteo": 0,
+      "taras": [
+        "Le dio un aire de pequeño",
+        "Armadura pesada (y cutre)",
+        "Soldaduras reguleras"
+      ],
+      "tarasMarcadasTurno": 0,
+      "flipadas": [
+        "Armadura de latas (Protección 2)",
+        "Cañón láser (daño +1; solo 2 disparos por escena antes de recargar batería varios minutos)",
+        "Sierras en el antebrazo"
+      ],
+      "defensaTotal": false,
+      "biografia": "<p>Mole embutida en chatarra soldada y armada con un cañón láser industrial de 6000 ecus (pág. 199).</p>",
+      "notas": ""
+    },
+    "prototypeToken": {
+      "name": "Latitatún (Guardaespaldas acorazado)",
+      "displayName": 20,
+      "actorLink": false,
+      "disposition": -1,
+      "texture": {
+        "src": "systems/mr-accion-mutante/assets/tokens/mariano-y-gran-gato.webp"
+      },
+      "bar1": {
+        "attribute": "salud"
+      },
+      "displayBars": 20
+    },
+    "items": [],
+    "effects": [],
+    "folder": null,
+    "flags": {
+      "mr-accion-mutante": {
+        "clave": "latitatun"
+      }
+    },
+    "_stats": {
+      "systemId": "mr-accion-mutante",
+      "systemVersion": "1.0.0",
+      "coreVersion": "13",
+      "createdTime": 1762320000000,
+      "modifiedTime": 1762320000000
+    }
+  },
+  {
+    "_id": "WGFNh7pIkbeqzohb",
+    "name": "El Gran Gato (Aberración del Zigurat)",
+    "type": "penejota",
+    "img": "systems/mr-accion-mutante/assets/retratos/mariano-y-gran-gato.webp",
+    "system": {
+      "concepto": "Criatura mutante",
+      "cita": "¡MIAUGRRRRRGH!",
+      "subtipo": "bicho",
+      "miembrosIniciales": 1,
+      "pf": 3,
+      "danoFisicoParcial": 3,
+      "danoFisicoTotal": 6,
+      "pm": 9,
+      "danoMentalParcial": 0,
+      "danoMentalTotal": 1,
+      "salud": {
+        "value": 8,
+        "max": 8,
+        "marcadas": 0
+      },
+      "proteccion": 2,
+      "bonusPuteo": 0,
+      "taras": [
+        "Desbocado",
+        "Sordociego",
+        "Mutaciones inestables"
+      ],
+      "tarasMarcadasTurno": 0,
+      "flipadas": [
+        "Latigazos tentaculares (dos ataques)",
+        "Estrangular",
+        "Onda atómica (mismo efecto que explosivo medio 3/5; 1 vez)",
+        "Piel dura (Protección 2)",
+        "Regenerarse (descansa 2 turnos y recupera la mitad de la Salud perdida)"
+      ],
+      "defensaTotal": false,
+      "biografia": "<p>Monstruo mutante radiactivo adorado como un dios en las entrañas de la Virgen del Carmen (pág. 199).</p>",
+      "notas": ""
+    },
+    "prototypeToken": {
+      "name": "El Gran Gato (Aberración del Zigurat)",
+      "displayName": 20,
+      "actorLink": false,
+      "disposition": -1,
+      "texture": {
+        "src": "systems/mr-accion-mutante/assets/tokens/mariano-y-gran-gato.webp"
+      },
+      "bar1": {
+        "attribute": "salud"
+      },
+      "displayBars": 20
+    },
+    "items": [],
+    "effects": [],
+    "folder": null,
+    "flags": {
+      "mr-accion-mutante": {
+        "clave": "el-gran-gato"
+      }
+    },
+    "_stats": {
+      "systemId": "mr-accion-mutante",
+      "systemVersion": "1.0.0",
+      "coreVersion": "13",
+      "createdTime": 1762320000000,
+      "modifiedTime": 1762320000000
+    }
+  },
+  {
+    "_id": "jbWMlU4dlVqdY9VW",
+    "name": "Estampida de ciervos alados feos",
+    "type": "penejota",
+    "img": "systems/mr-accion-mutante/assets/retratos/bichos-mutantes.webp",
+    "system": {
+      "concepto": "Grupo de enemigos",
+      "cita": "¡BERRIDO ESTRIDENTE!",
+      "subtipo": "grupo",
+      "miembrosIniciales": 6,
+      "pf": 6,
+      "danoFisicoParcial": 2,
+      "danoFisicoTotal": 4,
+      "pm": 9,
+      "danoMentalParcial": 0,
+      "danoMentalTotal": 1,
+      "salud": {
+        "value": 6,
+        "max": 6,
+        "marcadas": 0
+      },
+      "proteccion": 0,
+      "bonusPuteo": 0,
+      "taras": [
+        "Vuelo torpe",
+        "Ciegos de furia"
+      ],
+      "tarasMarcadasTurno": 0,
+      "flipadas": [
+        "Estamparse contra el parabrisas",
+        "Cornada mutante (daño +1)"
+      ],
+      "defensaTotal": false,
+      "biografia": "<p>Fauna autóctona de Axturias famosa por estrellarse contra las naves al aterrizar (pág. 125 y 189).</p>",
+      "notas": ""
+    },
+    "prototypeToken": {
+      "name": "Estampida de ciervos alados feos",
+      "displayName": 20,
+      "actorLink": false,
+      "disposition": -1,
+      "texture": {
+        "src": "systems/mr-accion-mutante/assets/tokens/bichos-mutantes.webp"
+      },
+      "bar1": {
+        "attribute": "salud"
+      },
+      "displayBars": 20
+    },
+    "items": [],
+    "effects": [],
+    "folder": null,
+    "flags": {
+      "mr-accion-mutante": {
+        "clave": "ciervos-alados-feos"
+      }
+    },
+    "_stats": {
+      "systemId": "mr-accion-mutante",
+      "systemVersion": "1.0.0",
+      "coreVersion": "13",
+      "createdTime": 1762320000000,
+      "modifiedTime": 1762320000000
+    }
+  },
+  {
+    "_id": "s3p0vxBycC16qoMx",
+    "name": "Bicho esmayao (Cría del Gran Gato)",
+    "type": "penejota",
+    "img": "systems/mr-accion-mutante/assets/retratos/bichos-mutantes.webp",
+    "system": {
+      "concepto": "Criatura mutante",
+      "cita": "¡Ñam, ñam, grrrr!",
+      "subtipo": "bicho",
+      "miembrosIniciales": 1,
+      "pf": 6,
+      "danoFisicoParcial": 2,
+      "danoFisicoTotal": 4,
+      "pm": 9,
+      "danoMentalParcial": 0,
+      "danoMentalTotal": 1,
+      "salud": {
+        "value": 4,
+        "max": 4,
+        "marcadas": 0
+      },
+      "proteccion": 0,
+      "bonusPuteo": 0,
+      "taras": [
+        "Muerto de hambre",
+        "Se distrae con cualquier trozo de carne"
+      ],
+      "tarasMarcadasTurno": 0,
+      "flipadas": [
+        "Mordisco ansioso (daño +1)",
+        "Saltar desde los conductos"
+      ],
+      "defensaTotal": false,
+      "biografia": "<p>Criaturas menores criadas en las celdas del Zigurat (pág. 126 y 196).</p>",
+      "notas": ""
+    },
+    "prototypeToken": {
+      "name": "Bicho esmayao (Cría del Gran Gato)",
+      "displayName": 20,
+      "actorLink": false,
+      "disposition": -1,
+      "texture": {
+        "src": "systems/mr-accion-mutante/assets/tokens/bichos-mutantes.webp"
+      },
+      "bar1": {
+        "attribute": "salud"
+      },
+      "displayBars": 20
+    },
+    "items": [],
+    "effects": [],
+    "folder": null,
+    "flags": {
+      "mr-accion-mutante": {
+        "clave": "bicho-esmayao"
+      }
+    },
+    "_stats": {
+      "systemId": "mr-accion-mutante",
+      "systemVersion": "1.0.0",
+      "coreVersion": "13",
+      "createdTime": 1762320000000,
+      "modifiedTime": 1762320000000
+    }
+  },
+  {
+    "_id": "oSHKotFgf27RrSmf",
+    "name": "Grupo de Maderos estándar (Policía)",
+    "type": "penejota",
+    "img": "systems/mr-accion-mutante/assets/retratos/maderos-estandar.webp",
+    "system": {
+      "concepto": "Grupo de enemigos",
+      "cita": "¡Alto a la autoridad! ¡Documentación en la boca!",
+      "subtipo": "grupo",
+      "miembrosIniciales": 5,
+      "pf": 6,
+      "danoFisicoParcial": 2,
+      "danoFisicoTotal": 4,
+      "pm": 7,
+      "danoMentalParcial": 1,
+      "danoMentalTotal": 2,
+      "salud": {
+        "value": 5,
+        "max": 5,
+        "marcadas": 0
+      },
+      "proteccion": 1,
+      "bonusPuteo": 0,
+      "taras": [
+        "Burocráticos",
+        "Se venden por un buen soborno"
+      ],
+      "tarasMarcadasTurno": 0,
+      "flipadas": [
+        "Porra eléctrica y pistola reglamentaria (daño +1)",
+        "Chaleco ligero (Protección 1)",
+        "Pedir refuerzos por radio"
+      ],
+      "defensaTotal": false,
+      "biografia": "<p>Patrulla policial habitual de Neobilbao (pág. 105).</p>",
+      "notas": ""
+    },
+    "prototypeToken": {
+      "name": "Grupo de Maderos estándar (Policía)",
+      "displayName": 20,
+      "actorLink": false,
+      "disposition": -1,
+      "texture": {
+        "src": "systems/mr-accion-mutante/assets/tokens/maderos-estandar.webp"
+      },
+      "bar1": {
+        "attribute": "salud"
+      },
+      "displayBars": 20
+    },
+    "items": [],
+    "effects": [],
+    "folder": null,
+    "flags": {
+      "mr-accion-mutante": {
+        "clave": "maderos-estandar"
+      }
+    },
+    "_stats": {
+      "systemId": "mr-accion-mutante",
+      "systemVersion": "1.0.0",
+      "coreVersion": "13",
+      "createdTime": 1762320000000,
+      "modifiedTime": 1762320000000
+    }
+  },
+  {
+    "_id": "a0hQsrj8hZsxSafE",
+    "name": "Antidisturbios de élite",
+    "type": "penejota",
+    "img": "systems/mr-accion-mutante/assets/retratos/antidisturbios-elite.webp",
+    "system": {
+      "concepto": "Penejota",
+      "cita": "¡Disuelvan la manifestación o abrimos fuego!",
+      "subtipo": "individuo",
+      "miembrosIniciales": 1,
+      "pf": 4,
+      "danoFisicoParcial": 3,
+      "danoFisicoTotal": 6,
+      "pm": 7,
+      "danoMentalParcial": 1,
+      "danoMentalTotal": 2,
+      "salud": {
+        "value": 8,
+        "max": 8,
+        "marcadas": 0
+      },
+      "proteccion": 3,
+      "bonusPuteo": 1,
+      "taras": [
+        "Visión reducida por el casco",
+        "Poca iniciativa propia"
+      ],
+      "tarasMarcadasTurno": 0,
+      "flipadas": [
+        "Armadura antidisturbios (Protección 3)",
+        "Escopeta o subfusil (daño +2)",
+        "Gases lacrimógenos"
+      ],
+      "defensaTotal": false,
+      "biografia": "<p>Fuerzas de choque acorazadas para reprimir disturbios mutantes (pág. 106).</p>",
+      "notas": ""
+    },
+    "prototypeToken": {
+      "name": "Antidisturbios de élite",
+      "displayName": 20,
+      "actorLink": false,
+      "disposition": -1,
+      "texture": {
+        "src": "systems/mr-accion-mutante/assets/tokens/antidisturbios-elite.webp"
+      },
+      "bar1": {
+        "attribute": "salud"
+      },
+      "displayBars": 20
+    },
+    "items": [],
+    "effects": [],
+    "folder": null,
+    "flags": {
+      "mr-accion-mutante": {
+        "clave": "antidisturbios-elite"
+      }
+    },
+    "_stats": {
+      "systemId": "mr-accion-mutante",
+      "systemVersion": "1.0.0",
+      "coreVersion": "13",
+      "createdTime": 1762320000000,
+      "modifiedTime": 1762320000000
+    }
+  },
+  {
+    "_id": "zLf1npn3IDSPgGPw",
+    "name": "Pareja de Mercenarios a sueldo",
+    "type": "penejota",
+    "img": "systems/mr-accion-mutante/assets/retratos/mercenarios.webp",
+    "system": {
+      "concepto": "Grupo de enemigos",
+      "cita": "Nada personal, feos: los Orujo pagan al contado.",
+      "subtipo": "grupo",
+      "miembrosIniciales": 4,
+      "pf": 5,
+      "danoFisicoParcial": 2,
+      "danoFisicoTotal": 4,
+      "pm": 6,
+      "danoMentalParcial": 2,
+      "danoMentalTotal": 4,
+      "salud": {
+        "value": 4,
+        "max": 4,
+        "marcadas": 0
+      },
+      "proteccion": 2,
+      "bonusPuteo": 1,
+      "taras": [
+        "Solo les importa cobrar",
+        "Sin escrúpulos"
+      ],
+      "tarasMarcadasTurno": 0,
+      "flipadas": [
+        "Fusil de asalto (daño +2)",
+        "Chaleco antibalas (Protección 2)",
+        "Granada de mano"
+      ],
+      "defensaTotal": false,
+      "biografia": "<p>Matones profesionales contratados por corporaciones y familias pijas (pág. 110).</p>",
+      "notas": ""
+    },
+    "prototypeToken": {
+      "name": "Pareja de Mercenarios a sueldo",
+      "displayName": 20,
+      "actorLink": false,
+      "disposition": -1,
+      "texture": {
+        "src": "systems/mr-accion-mutante/assets/tokens/mercenarios.webp"
+      },
+      "bar1": {
+        "attribute": "salud"
+      },
+      "displayBars": 20
+    },
+    "items": [],
+    "effects": [],
+    "folder": null,
+    "flags": {
+      "mr-accion-mutante": {
+        "clave": "mercenarios-estandar",
+        "figura": "systems/mr-accion-mutante/assets/figuras/mercenarios.webp"
+      }
+    },
+    "_stats": {
+      "systemId": "mr-accion-mutante",
+      "systemVersion": "1.0.0",
+      "coreVersion": "13",
+      "createdTime": 1762320000000,
+      "modifiedTime": 1762320000000
+    }
+  },
+  {
+    "_id": "6bRbrvxfwINIFgrg",
+    "name": "Bargo Gordobil (Mente criminal del DCD)",
+    "type": "penejota",
+    "img": "systems/mr-accion-mutante/assets/retratos/pijos-opresores.webp",
+    "system": {
+      "concepto": "Penejota",
+      "cita": "Vuestro ADN es un borrador lamentable; permitid que lo corrija.",
+      "subtipo": "individuo",
+      "miembrosIniciales": 1,
+      "pf": 8,
+      "danoFisicoParcial": 1,
+      "danoFisicoTotal": 2,
+      "pm": 3,
+      "danoMentalParcial": 3,
+      "danoMentalTotal": 6,
+      "salud": {
+        "value": 4,
+        "max": 4,
+        "marcadas": 0
+      },
+      "proteccion": 1,
+      "bonusPuteo": 3,
+      "taras": [
+        "Arrogante hasta la náusea",
+        "Necesita presumir de sus planes"
+      ],
+      "tarasMarcadasTurno": 0,
+      "flipadas": [
+        "Genio genetista del DCD",
+        "Inyectar suero mutágeno experimental",
+        "Guardaespaldas y torretas"
+      ],
+      "defensaTotal": false,
+      "biografia": "<p>Uno de los trillizos Gordobil, cerebro científico de los laboratorios DCD (pág. 113 y 159).</p>",
+      "notas": ""
+    },
+    "prototypeToken": {
+      "name": "Bargo Gordobil (Mente criminal del DCD)",
+      "displayName": 20,
+      "actorLink": false,
+      "disposition": -1,
+      "texture": {
+        "src": "systems/mr-accion-mutante/assets/tokens/pijos-opresores.webp"
+      },
+      "bar1": {
+        "attribute": "salud"
+      },
+      "displayBars": 20
+    },
+    "items": [],
+    "effects": [],
+    "folder": null,
+    "flags": {
+      "mr-accion-mutante": {
+        "clave": "bargo-gordobil"
+      }
+    },
+    "_stats": {
+      "systemId": "mr-accion-mutante",
+      "systemVersion": "1.0.0",
+      "coreVersion": "13",
+      "createdTime": 1762320000000,
+      "modifiedTime": 1762320000000
+    }
+  },
+  {
+    "_id": "WTe01ODAqx9ZrV0n",
+    "name": "Horda de Despojos violentos",
+    "type": "penejota",
+    "img": "systems/mr-accion-mutante/assets/retratos/despojos-violentos.webp",
+    "system": {
+      "concepto": "Grupo de enemigos",
+      "cita": "¡Carne tierna en el túnel!",
+      "subtipo": "grupo",
+      "miembrosIniciales": 6,
+      "pf": 6,
+      "danoFisicoParcial": 2,
+      "danoFisicoTotal": 4,
+      "pm": 9,
+      "danoMentalParcial": 0,
+      "danoMentalTotal": 1,
+      "salud": {
+        "value": 6,
+        "max": 6,
+        "marcadas": 0
+      },
+      "proteccion": 0,
+      "bonusPuteo": 0,
+      "taras": [
+        "Fotofobia",
+        "Sin líder ni estrategia"
+      ],
+      "tarasMarcadasTurno": 0,
+      "flipadas": [
+        "Tuberías oxidadas y mordiscos (daño +1)",
+        "Emboscar en la oscuridad"
+      ],
+      "defensaTotal": false,
+      "biografia": "<p>Habitantes degenerados de las cloacas y túneles abandonados del metro (pág. 114).</p>",
+      "notas": ""
+    },
+    "prototypeToken": {
+      "name": "Horda de Despojos violentos",
+      "displayName": 20,
+      "actorLink": false,
+      "disposition": -1,
+      "texture": {
+        "src": "systems/mr-accion-mutante/assets/tokens/despojos-violentos.webp"
+      },
+      "bar1": {
+        "attribute": "salud"
+      },
+      "displayBars": 20
+    },
+    "items": [],
+    "effects": [],
+    "folder": null,
+    "flags": {
+      "mr-accion-mutante": {
+        "clave": "despojos-violentos"
+      }
+    },
+    "_stats": {
+      "systemId": "mr-accion-mutante",
+      "systemVersion": "1.0.0",
+      "coreVersion": "13",
+      "createdTime": 1762320000000,
+      "modifiedTime": 1762320000000
+    }
+  },
+  {
+    "_id": "L81Fv3dvKhLzMzuq",
+    "name": "La Cosa «Rompeojales»",
+    "type": "penejota",
+    "img": "systems/mr-accion-mutante/assets/retratos/bichos-mutantes.webp",
+    "system": {
+      "concepto": "Criatura mutante",
+      "cita": "¡GRRRRROOOAAAR!",
+      "subtipo": "bicho",
+      "miembrosIniciales": 1,
+      "pf": 3,
+      "danoFisicoParcial": 3,
+      "danoFisicoTotal": 6,
+      "pm": 8,
+      "danoMentalParcial": 1,
+      "danoMentalTotal": 2,
+      "salud": {
+        "value": 10,
+        "max": 10,
+        "marcadas": 0
+      },
+      "proteccion": 2,
+      "bonusPuteo": 2,
+      "taras": [
+        "Comportamiento errático",
+        "Sensible a los focos potentes"
+      ],
+      "tarasMarcadasTurno": 0,
+      "flipadas": [
+        "Fuerza monstruosa (daño +2)",
+        "Piel encallecida (Protección 2)",
+        "Arrastrar hacia las sombras"
+      ],
+      "defensaTotal": false,
+      "biografia": "<p>Terror de los subterráneos de Eurovegas y las cloacas profundas (pág. 115 y 160).</p>",
+      "notas": ""
+    },
+    "prototypeToken": {
+      "name": "La Cosa «Rompeojales»",
+      "displayName": 20,
+      "actorLink": false,
+      "disposition": -1,
+      "texture": {
+        "src": "systems/mr-accion-mutante/assets/tokens/bichos-mutantes.webp"
+      },
+      "bar1": {
+        "attribute": "salud"
+      },
+      "displayBars": 20
+    },
+    "items": [],
+    "effects": [],
+    "folder": null,
+    "flags": {
+      "mr-accion-mutante": {
+        "clave": "la-cosa-rompeojales"
+      }
+    },
+    "_stats": {
+      "systemId": "mr-accion-mutante",
+      "systemVersion": "1.0.0",
+      "coreVersion": "13",
+      "createdTime": 1762320000000,
+      "modifiedTime": 1762320000000
+    }
+  },
+  {
+    "_id": "hp8CmTCnwbkOU4JF",
+    "name": "Trapichero espabilado",
+    "type": "penejota",
+    "img": "systems/mr-accion-mutante/assets/retratos/trapichero-espabilado.webp",
+    "system": {
+      "concepto": "Penejota",
+      "cita": "Bonito cacharro me traes, pero está rallao: te doy cien ecus y me arriesgo.",
+      "subtipo": "individuo",
+      "miembrosIniciales": 1,
+      "pf": 7,
+      "danoFisicoParcial": 1,
+      "danoFisicoTotal": 2,
+      "pm": 5,
+      "danoMentalParcial": 2,
+      "danoMentalTotal": 4,
+      "salud": {
+        "value": 4,
+        "max": 4,
+        "marcadas": 0
+      },
+      "proteccion": 0,
+      "bonusPuteo": 0,
+      "taras": [
+        "Avaro",
+        "Siempre tiene una salida trasera"
+      ],
+      "tarasMarcadasTurno": 0,
+      "flipadas": [
+        "Navaja oculta (daño +1)",
+        "Ojo para el regateo",
+        "Conoce a toda la chusma del barrio"
+      ],
+      "defensaTotal": false,
+      "biografia": "<p>Comerciante del mercado negro y parroquiano de las tabernas portuarias (pág. 115).</p>",
+      "notas": ""
+    },
+    "prototypeToken": {
+      "name": "Trapichero espabilado",
+      "displayName": 20,
+      "actorLink": false,
+      "disposition": -1,
+      "texture": {
+        "src": "systems/mr-accion-mutante/assets/tokens/trapichero-espabilado.webp"
+      },
+      "bar1": {
+        "attribute": "salud"
+      },
+      "displayBars": 20
+    },
+    "items": [],
+    "effects": [],
+    "folder": null,
+    "flags": {
+      "mr-accion-mutante": {
+        "clave": "trapichero-espabilado",
+        "figura": "systems/mr-accion-mutante/assets/figuras/trapichero-espabilado.webp"
+      }
+    },
+    "_stats": {
+      "systemId": "mr-accion-mutante",
+      "systemVersion": "1.0.0",
+      "coreVersion": "13",
+      "createdTime": 1762320000000,
+      "modifiedTime": 1762320000000
+    }
+  },
+  {
+    "_id": "Hrdv5NnNdu1oDM0y",
+    "name": "Banda de Piratas del Circuito Undercósmico",
+    "type": "penejota",
+    "img": "systems/mr-accion-mutante/assets/retratos/piratas-espaciales.webp",
+    "system": {
+      "concepto": "Grupo de enemigos",
+      "cita": "¡Soltad la carga y los condensadores o abrimos las esclusas!",
+      "subtipo": "grupo",
+      "miembrosIniciales": 6,
+      "pf": 5,
+      "danoFisicoParcial": 2,
+      "danoFisicoTotal": 4,
+      "pm": 7,
+      "danoMentalParcial": 1,
+      "danoMentalTotal": 2,
+      "salud": {
+        "value": 6,
+        "max": 6,
+        "marcadas": 0
+      },
+      "proteccion": 1,
+      "bonusPuteo": 1,
+      "taras": [
+        "Codiciosos",
+        "Borrachos de orujo estelar"
+      ],
+      "tarasMarcadasTurno": 0,
+      "flipadas": [
+        "Abordaje con garfios magnéticos",
+        "Subfusiles y sables (daño +2)",
+        "Traje espacial parcheado (Protección 1)"
+      ],
+      "defensaTotal": false,
+      "biografia": "<p>Saqueadores de los cinturones de asteroides en las rutas ilegales (pág. 123).</p>",
+      "notas": ""
+    },
+    "prototypeToken": {
+      "name": "Banda de Piratas del Circuito Undercósmico",
+      "displayName": 20,
+      "actorLink": false,
+      "disposition": -1,
+      "texture": {
+        "src": "systems/mr-accion-mutante/assets/tokens/piratas-espaciales.webp"
+      },
+      "bar1": {
+        "attribute": "salud"
+      },
+      "displayBars": 20
+    },
+    "items": [],
+    "effects": [],
+    "folder": null,
+    "flags": {
+      "mr-accion-mutante": {
+        "clave": "piratas-espaciales",
+        "figura": "systems/mr-accion-mutante/assets/figuras/piratas-espaciales.webp"
+      }
+    },
+    "_stats": {
+      "systemId": "mr-accion-mutante",
+      "systemVersion": "1.0.0",
+      "coreVersion": "13",
+      "createdTime": 1762320000000,
+      "modifiedTime": 1762320000000
+    }
+  }
+]

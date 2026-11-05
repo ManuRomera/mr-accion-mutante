@@ -1,0 +1,482 @@
+[
+  {
+    "_id": "xfYO4augkOK7S5dK",
+    "name": "Tara (permanente): Ciego de verdad",
+    "type": "tara",
+    "img": "systems/mr-accion-mutante/assets/iconos/cat-tara.webp",
+    "system": {
+      "tipo": "permanente",
+      "descripcion": "<p>Tara permanente oficial del manual de Acción Mutante.</p>"
+    },
+    "effects": [],
+    "folder": null,
+    "flags": {},
+    "_stats": {
+      "systemId": "mr-accion-mutante",
+      "systemVersion": "1.0.0",
+      "coreVersion": "13",
+      "createdTime": 1762320000000,
+      "modifiedTime": 1762320000000
+    }
+  },
+  {
+    "_id": "XfPVyQ31IKH0Cplh",
+    "name": "Tara (permanente): Fantasioso",
+    "type": "tara",
+    "img": "systems/mr-accion-mutante/assets/iconos/cat-tara.webp",
+    "system": {
+      "tipo": "permanente",
+      "descripcion": "<p>Tara permanente oficial del manual de Acción Mutante.</p>"
+    },
+    "effects": [],
+    "folder": null,
+    "flags": {},
+    "_stats": {
+      "systemId": "mr-accion-mutante",
+      "systemVersion": "1.0.0",
+      "coreVersion": "13",
+      "createdTime": 1762320000000,
+      "modifiedTime": 1762320000000
+    }
+  },
+  {
+    "_id": "ANbgu7uLNxgVjbKE",
+    "name": "Tara (permanente): Enano",
+    "type": "tara",
+    "img": "systems/mr-accion-mutante/assets/iconos/cat-tara.webp",
+    "system": {
+      "tipo": "permanente",
+      "descripcion": "<p>Tara permanente oficial del manual de Acción Mutante.</p>"
+    },
+    "effects": [],
+    "folder": null,
+    "flags": {},
+    "_stats": {
+      "systemId": "mr-accion-mutante",
+      "systemVersion": "1.0.0",
+      "coreVersion": "13",
+      "createdTime": 1762320000000,
+      "modifiedTime": 1762320000000
+    }
+  },
+  {
+    "_id": "MpLxqCOI4FfAqzF4",
+    "name": "Tara (permanente): Cortito",
+    "type": "tara",
+    "img": "systems/mr-accion-mutante/assets/iconos/cat-tara.webp",
+    "system": {
+      "tipo": "permanente",
+      "descripcion": "<p>Tara permanente oficial del manual de Acción Mutante.</p>"
+    },
+    "effects": [],
+    "folder": null,
+    "flags": {},
+    "_stats": {
+      "systemId": "mr-accion-mutante",
+      "systemVersion": "1.0.0",
+      "coreVersion": "13",
+      "createdTime": 1762320000000,
+      "modifiedTime": 1762320000000
+    }
+  },
+  {
+    "_id": "G8iKxvwiue0WwKoc",
+    "name": "Tara (permanente): Cojo de solemnidad",
+    "type": "tara",
+    "img": "systems/mr-accion-mutante/assets/iconos/cat-tara.webp",
+    "system": {
+      "tipo": "permanente",
+      "descripcion": "<p>Tara permanente oficial del manual de Acción Mutante.</p>"
+    },
+    "effects": [],
+    "folder": null,
+    "flags": {},
+    "_stats": {
+      "systemId": "mr-accion-mutante",
+      "systemVersion": "1.0.0",
+      "coreVersion": "13",
+      "createdTime": 1762320000000,
+      "modifiedTime": 1762320000000
+    }
+  },
+  {
+    "_id": "vcU3NKSTbzCm3y0C",
+    "name": "Tara (permanente): Jorobado",
+    "type": "tara",
+    "img": "systems/mr-accion-mutante/assets/iconos/cat-tara.webp",
+    "system": {
+      "tipo": "permanente",
+      "descripcion": "<p>Tara permanente oficial del manual de Acción Mutante.</p>"
+    },
+    "effects": [],
+    "folder": null,
+    "flags": {},
+    "_stats": {
+      "systemId": "mr-accion-mutante",
+      "systemVersion": "1.0.0",
+      "coreVersion": "13",
+      "createdTime": 1762320000000,
+      "modifiedTime": 1762320000000
+    }
+  },
+  {
+    "_id": "3eclRDUofBQU2nJg",
+    "name": "Tara (permanente): Tuerto",
+    "type": "tara",
+    "img": "systems/mr-accion-mutante/assets/iconos/cat-tara.webp",
+    "system": {
+      "tipo": "permanente",
+      "descripcion": "<p>Tara permanente oficial del manual de Acción Mutante.</p>"
+    },
+    "effects": [],
+    "folder": null,
+    "flags": {},
+    "_stats": {
+      "systemId": "mr-accion-mutante",
+      "systemVersion": "1.0.0",
+      "coreVersion": "13",
+      "createdTime": 1762320000000,
+      "modifiedTime": 1762320000000
+    }
+  },
+  {
+    "_id": "ov7obItyWRCpmlg9",
+    "name": "Tara (permanente): Manco",
+    "type": "tara",
+    "img": "systems/mr-accion-mutante/assets/iconos/cat-tara.webp",
+    "system": {
+      "tipo": "permanente",
+      "descripcion": "<p>Tara permanente oficial del manual de Acción Mutante.</p>"
+    },
+    "effects": [],
+    "folder": null,
+    "flags": {},
+    "_stats": {
+      "systemId": "mr-accion-mutante",
+      "systemVersion": "1.0.0",
+      "coreVersion": "13",
+      "createdTime": 1762320000000,
+      "modifiedTime": 1762320000000
+    }
+  },
+  {
+    "_id": "zyFMMnFkIFkfwC6K",
+    "name": "Tara (permanente): Siameses mal avenidos",
+    "type": "tara",
+    "img": "systems/mr-accion-mutante/assets/iconos/cat-tara.webp",
+    "system": {
+      "tipo": "permanente",
+      "descripcion": "<p>Tara permanente oficial del manual de Acción Mutante.</p>"
+    },
+    "effects": [],
+    "folder": null,
+    "flags": {},
+    "_stats": {
+      "systemId": "mr-accion-mutante",
+      "systemVersion": "1.0.0",
+      "coreVersion": "13",
+      "createdTime": 1762320000000,
+      "modifiedTime": 1762320000000
+    }
+  },
+  {
+    "_id": "7MrAA7BBhgmLNGja",
+    "name": "Tara (permanente): Bocachancla",
+    "type": "tara",
+    "img": "systems/mr-accion-mutante/assets/iconos/cat-tara.webp",
+    "system": {
+      "tipo": "permanente",
+      "descripcion": "<p>Tara permanente oficial del manual de Acción Mutante.</p>"
+    },
+    "effects": [],
+    "folder": null,
+    "flags": {},
+    "_stats": {
+      "systemId": "mr-accion-mutante",
+      "systemVersion": "1.0.0",
+      "coreVersion": "13",
+      "createdTime": 1762320000000,
+      "modifiedTime": 1762320000000
+    }
+  },
+  {
+    "_id": "DIhPydXBUz6raTLd",
+    "name": "Tara (permanente): Gatillo fácil",
+    "type": "tara",
+    "img": "systems/mr-accion-mutante/assets/iconos/cat-tara.webp",
+    "system": {
+      "tipo": "permanente",
+      "descripcion": "<p>Tara permanente oficial del manual de Acción Mutante.</p>"
+    },
+    "effects": [],
+    "folder": null,
+    "flags": {},
+    "_stats": {
+      "systemId": "mr-accion-mutante",
+      "systemVersion": "1.0.0",
+      "coreVersion": "13",
+      "createdTime": 1762320000000,
+      "modifiedTime": 1762320000000
+    }
+  },
+  {
+    "_id": "5wgUXhhSCgESeItw",
+    "name": "Tara (permanente): Olor a vertedero",
+    "type": "tara",
+    "img": "systems/mr-accion-mutante/assets/iconos/cat-tara.webp",
+    "system": {
+      "tipo": "permanente",
+      "descripcion": "<p>Tara permanente oficial del manual de Acción Mutante.</p>"
+    },
+    "effects": [],
+    "folder": null,
+    "flags": {},
+    "_stats": {
+      "systemId": "mr-accion-mutante",
+      "systemVersion": "1.0.0",
+      "coreVersion": "13",
+      "createdTime": 1762320000000,
+      "modifiedTime": 1762320000000
+    }
+  },
+  {
+    "_id": "HCkmeESwKmktRxm8",
+    "name": "Tara (permanente): Drogodependiente",
+    "type": "tara",
+    "img": "systems/mr-accion-mutante/assets/iconos/cat-tara.webp",
+    "system": {
+      "tipo": "permanente",
+      "descripcion": "<p>Tara permanente oficial del manual de Acción Mutante.</p>"
+    },
+    "effects": [],
+    "folder": null,
+    "flags": {},
+    "_stats": {
+      "systemId": "mr-accion-mutante",
+      "systemVersion": "1.0.0",
+      "coreVersion": "13",
+      "createdTime": 1762320000000,
+      "modifiedTime": 1762320000000
+    }
+  },
+  {
+    "_id": "2yGPqfOqOR5NITVD",
+    "name": "Tara (permanente): Alcohólico",
+    "type": "tara",
+    "img": "systems/mr-accion-mutante/assets/iconos/cat-tara.webp",
+    "system": {
+      "tipo": "permanente",
+      "descripcion": "<p>Tara permanente oficial del manual de Acción Mutante.</p>"
+    },
+    "effects": [],
+    "folder": null,
+    "flags": {},
+    "_stats": {
+      "systemId": "mr-accion-mutante",
+      "systemVersion": "1.0.0",
+      "coreVersion": "13",
+      "createdTime": 1762320000000,
+      "modifiedTime": 1762320000000
+    }
+  },
+  {
+    "_id": "Yjgkq7x2G1XHHNbh",
+    "name": "Tara (permanente): Cleptómano",
+    "type": "tara",
+    "img": "systems/mr-accion-mutante/assets/iconos/cat-tara.webp",
+    "system": {
+      "tipo": "permanente",
+      "descripcion": "<p>Tara permanente oficial del manual de Acción Mutante.</p>"
+    },
+    "effects": [],
+    "folder": null,
+    "flags": {},
+    "_stats": {
+      "systemId": "mr-accion-mutante",
+      "systemVersion": "1.0.0",
+      "coreVersion": "13",
+      "createdTime": 1762320000000,
+      "modifiedTime": 1762320000000
+    }
+  },
+  {
+    "_id": "sr6HHGKbWCzN8FCD",
+    "name": "Tara (temporal): Aturdido",
+    "type": "tara",
+    "img": "systems/mr-accion-mutante/assets/iconos/cat-tara.webp",
+    "system": {
+      "tipo": "temporal",
+      "descripcion": "<p>Tara temporal oficial del manual de Acción Mutante.</p>"
+    },
+    "effects": [],
+    "folder": null,
+    "flags": {},
+    "_stats": {
+      "systemId": "mr-accion-mutante",
+      "systemVersion": "1.0.0",
+      "coreVersion": "13",
+      "createdTime": 1762320000000,
+      "modifiedTime": 1762320000000
+    }
+  },
+  {
+    "_id": "OSTOjchfWg7fVAd8",
+    "name": "Tara (temporal): Sangrando a chorros",
+    "type": "tara",
+    "img": "systems/mr-accion-mutante/assets/iconos/cat-tara.webp",
+    "system": {
+      "tipo": "temporal",
+      "descripcion": "<p>Tara temporal oficial del manual de Acción Mutante.</p>"
+    },
+    "effects": [],
+    "folder": null,
+    "flags": {},
+    "_stats": {
+      "systemId": "mr-accion-mutante",
+      "systemVersion": "1.0.0",
+      "coreVersion": "13",
+      "createdTime": 1762320000000,
+      "modifiedTime": 1762320000000
+    }
+  },
+  {
+    "_id": "vVgOK3sEmAnzQN7m",
+    "name": "Tara (temporal): Costilla fisurada",
+    "type": "tara",
+    "img": "systems/mr-accion-mutante/assets/iconos/cat-tara.webp",
+    "system": {
+      "tipo": "temporal",
+      "descripcion": "<p>Tara temporal oficial del manual de Acción Mutante.</p>"
+    },
+    "effects": [],
+    "folder": null,
+    "flags": {},
+    "_stats": {
+      "systemId": "mr-accion-mutante",
+      "systemVersion": "1.0.0",
+      "coreVersion": "13",
+      "createdTime": 1762320000000,
+      "modifiedTime": 1762320000000
+    }
+  },
+  {
+    "_id": "Oz0ptSwvU61sqgVB",
+    "name": "Tara (temporal): Tobillo torcido",
+    "type": "tara",
+    "img": "systems/mr-accion-mutante/assets/iconos/cat-tara.webp",
+    "system": {
+      "tipo": "temporal",
+      "descripcion": "<p>Tara temporal oficial del manual de Acción Mutante.</p>"
+    },
+    "effects": [],
+    "folder": null,
+    "flags": {},
+    "_stats": {
+      "systemId": "mr-accion-mutante",
+      "systemVersion": "1.0.0",
+      "coreVersion": "13",
+      "createdTime": 1762320000000,
+      "modifiedTime": 1762320000000
+    }
+  },
+  {
+    "_id": "eOgbLzK1wj90gESH",
+    "name": "Tara (temporal): Ojo morado",
+    "type": "tara",
+    "img": "systems/mr-accion-mutante/assets/iconos/cat-tara.webp",
+    "system": {
+      "tipo": "temporal",
+      "descripcion": "<p>Tara temporal oficial del manual de Acción Mutante.</p>"
+    },
+    "effects": [],
+    "folder": null,
+    "flags": {},
+    "_stats": {
+      "systemId": "mr-accion-mutante",
+      "systemVersion": "1.0.0",
+      "coreVersion": "13",
+      "createdTime": 1762320000000,
+      "modifiedTime": 1762320000000
+    }
+  },
+  {
+    "_id": "Qf1gtq7DnSnLqwjw",
+    "name": "Tara (temporal): Hombro dislocado",
+    "type": "tara",
+    "img": "systems/mr-accion-mutante/assets/iconos/cat-tara.webp",
+    "system": {
+      "tipo": "temporal",
+      "descripcion": "<p>Tara temporal oficial del manual de Acción Mutante.</p>"
+    },
+    "effects": [],
+    "folder": null,
+    "flags": {},
+    "_stats": {
+      "systemId": "mr-accion-mutante",
+      "systemVersion": "1.0.0",
+      "coreVersion": "13",
+      "createdTime": 1762320000000,
+      "modifiedTime": 1762320000000
+    }
+  },
+  {
+    "_id": "YRr1Va6wGYVChBDs",
+    "name": "Tara (temporal): Resacón cósmico",
+    "type": "tara",
+    "img": "systems/mr-accion-mutante/assets/iconos/cat-tara.webp",
+    "system": {
+      "tipo": "temporal",
+      "descripcion": "<p>Tara temporal oficial del manual de Acción Mutante.</p>"
+    },
+    "effects": [],
+    "folder": null,
+    "flags": {},
+    "_stats": {
+      "systemId": "mr-accion-mutante",
+      "systemVersion": "1.0.0",
+      "coreVersion": "13",
+      "createdTime": 1762320000000,
+      "modifiedTime": 1762320000000
+    }
+  },
+  {
+    "_id": "cGNaE9y10mCKkihS",
+    "name": "Tara (temporal): Bajón químico",
+    "type": "tara",
+    "img": "systems/mr-accion-mutante/assets/iconos/cat-tara.webp",
+    "system": {
+      "tipo": "temporal",
+      "descripcion": "<p>Tara temporal oficial del manual de Acción Mutante.</p>"
+    },
+    "effects": [],
+    "folder": null,
+    "flags": {},
+    "_stats": {
+      "systemId": "mr-accion-mutante",
+      "systemVersion": "1.0.0",
+      "coreVersion": "13",
+      "createdTime": 1762320000000,
+      "modifiedTime": 1762320000000
+    }
+  },
+  {
+    "_id": "kYk9B5oTc59Tvfwv",
+    "name": "Tara (temporal): Apestados en Sestao",
+    "type": "tara",
+    "img": "systems/mr-accion-mutante/assets/iconos/cat-tara.webp",
+    "system": {
+      "tipo": "temporal",
+      "descripcion": "<p>Tara temporal oficial del manual de Acción Mutante.</p>"
+    },
+    "effects": [],
+    "folder": null,
+    "flags": {},
+    "_stats": {
+      "systemId": "mr-accion-mutante",
+      "systemVersion": "1.0.0",
+      "coreVersion": "13",
+      "createdTime": 1762320000000,
+      "modifiedTime": 1762320000000
+    }
+  }
+]

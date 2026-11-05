@@ -1,0 +1,25 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+      - run: npm ci
+      - run: npm test
+      - run: npm run check
+      - run: npm run build
+      - name: Verificar archivos clave en el ZIP
+        run: |
+          for f in system.json mr-accion-mutante.mjs module/reglas.mjs lang/es.json styles/mr-accion-mutante.css content/direccion-es.json packs/aventuras/CURRENT packs/pejotas/CURRENT; do
+            unzip -l dist/mr-accion-mutante.zip | grep -q "$f" || { echo "Falta $f en el zip"; exit 1; }
+          done

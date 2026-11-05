@@ -1,0 +1,57 @@
+name: Publicar
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Tag de versión (ej. v1.0.0)"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+
+      - name: Tag y Versión
+        id: version
+        run: |
+          tag="${{ github.event.inputs.tag || github.ref_name }}"
+          V=$(jq -r .version system.json)
+          if [ -n "${{ github.ref_name }}" ] && [ "${{ github.event_name }}" = "push" ]; then
+            [ "v$V" = "$tag" ] || { echo "system.json dice $V y la etiqueta es $tag"; exit 1; }
+          fi
+          echo "tag=$tag" >> "$GITHUB_OUTPUT"
+          echo "version=$V" >> "$GITHUB_OUTPUT"
+
+      - run: npm ci
+      - run: npm test
+      - run: npm run check
+      - run: npm run build
+
+      - name: Verificar archivos clave en el ZIP
+        run: |
+          test -s dist/mr-accion-mutante.zip
+          for f in system.json mr-accion-mutante.mjs module/reglas.mjs lang/es.json styles/mr-accion-mutante.css content/direccion-es.json packs/aventuras/CURRENT packs/pejotas/CURRENT; do
+            unzip -l dist/mr-accion-mutante.zip | grep -q "$f" || { echo "Falta $f en el zip"; exit 1; }
+          done
+
+      - name: Publicar release en GitHub
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ steps.version.outputs.tag }}
+          name: MR- Acción Mutante ${{ steps.version.outputs.tag }}
+          target_commitish: ${{ github.sha }}
+          make_latest: true
+          files: |
+            dist/mr-accion-mutante.zip
+            dist/system.json
+          body_path: dist/release-notes.md

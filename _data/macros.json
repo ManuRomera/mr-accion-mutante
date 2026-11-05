@@ -1,0 +1,117 @@
+[
+  {
+    "_id": "TdpFcgUR2GSFNtUy",
+    "name": "AM · Panel del Dejota",
+    "type": "script",
+    "author": "0000000000000000",
+    "img": "systems/mr-accion-mutante/assets/iconos/emblema-am.webp",
+    "scope": "global",
+    "command": "game.mrAccionMutante.abrirPanelDejota();",
+    "folder": null,
+    "sort": 1000,
+    "flags": {
+      "mr-accion-mutante": {
+        "clave": "panel-dejota"
+      }
+    },
+    "_stats": {
+      "systemId": "mr-accion-mutante",
+      "systemVersion": "1.0.0",
+      "coreVersion": "13",
+      "createdTime": 1762320000000,
+      "modifiedTime": 1762320000000
+    }
+  },
+  {
+    "_id": "HWAaT9xGXFOtkay3",
+    "name": "AM · Chequeo / Movida (2d10)",
+    "type": "script",
+    "author": "0000000000000000",
+    "img": "systems/mr-accion-mutante/assets/iconos/cat-arma-fuego.webp",
+    "scope": "global",
+    "command": "game.mrAccionMutante.dialogoChequeo();",
+    "folder": null,
+    "sort": 2000,
+    "flags": {
+      "mr-accion-mutante": {
+        "clave": "chequeo-mutante"
+      }
+    },
+    "_stats": {
+      "systemId": "mr-accion-mutante",
+      "systemVersion": "1.0.0",
+      "coreVersion": "13",
+      "createdTime": 1762320000000,
+      "modifiedTime": 1762320000000
+    }
+  },
+  {
+    "_id": "WSga7J7xW5FRBggr",
+    "name": "AM · Creador de Pejotas",
+    "type": "script",
+    "author": "0000000000000000",
+    "img": "systems/mr-accion-mutante/assets/iconos/cat-concepto.webp",
+    "scope": "global",
+    "command": "game.mrAccionMutante.abrirAsistente();",
+    "folder": null,
+    "sort": 3000,
+    "flags": {
+      "mr-accion-mutante": {
+        "clave": "creador-pejota"
+      }
+    },
+    "_stats": {
+      "systemId": "mr-accion-mutante",
+      "systemVersion": "1.0.0",
+      "coreVersion": "13",
+      "createdTime": 1762320000000,
+      "modifiedTime": 1762320000000
+    }
+  },
+  {
+    "_id": "37SoieUQDSJBPUA3",
+    "name": "AM · Fin de Sesión (Caducidad Puteo)",
+    "type": "script",
+    "author": "0000000000000000",
+    "img": "systems/mr-accion-mutante/assets/iconos/cat-tara.webp",
+    "scope": "global",
+    "command": "game.mrAccionMutante.abrirPanelDejota();",
+    "folder": null,
+    "sort": 4000,
+    "flags": {
+      "mr-accion-mutante": {
+        "clave": "fin-sesion"
+      }
+    },
+    "_stats": {
+      "systemId": "mr-accion-mutante",
+      "systemVersion": "1.0.0",
+      "coreVersion": "13",
+      "createdTime": 1762320000000,
+      "modifiedTime": 1762320000000
+    }
+  },
+  {
+    "_id": "khNVtKHyYnK6sPC6",
+    "name": "AM · Chuleta de Reglas",
+    "type": "script",
+    "author": "0000000000000000",
+    "img": "systems/mr-accion-mutante/assets/iconos/cat-equipo.webp",
+    "scope": "global",
+    "command": "const p = game.mrAccionMutante.abrirPanelDejota(); p.changeTab('chuleta', 'principal');",
+    "folder": null,
+    "sort": 5000,
+    "flags": {
+      "mr-accion-mutante": {
+        "clave": "chuleta-reglas"
+      }
+    },
+    "_stats": {
+      "systemId": "mr-accion-mutante",
+      "systemVersion": "1.0.0",
+      "coreVersion": "13",
+      "createdTime": 1762320000000,
+      "modifiedTime": 1762320000000
+    }
+  }
+]

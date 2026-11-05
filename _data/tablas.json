@@ -1,0 +1,448 @@
+[
+  {
+    "_id": "02qRXjtnj4mijv9G",
+    "name": "Seguridad de la Mansión Orujo (1d10)",
+    "description": "<p><b>Origen:</b> Capítulo 6 · Mi Pequeño Poni de los Cojones (pág. 180)</p>",
+    "img": "systems/mr-accion-mutante/assets/iconos/emblema-am.webp",
+    "formula": "1d10",
+    "replacement": true,
+    "displayRoll": true,
+    "results": [
+      {
+        "_id": "Kkyo4hu8LUXzZz09",
+        "type": "text",
+        "name": "Patrulla de drones de combate",
+        "description": "Patrulla de drones de combate: Dos drones sobrevuelan el jardín con focos infrarrojos (PF 6, Salud 2).",
+        "img": "systems/mr-accion-mutante/assets/iconos/emblema-am.webp",
+        "weight": 2,
+        "range": [
+          1,
+          2
+        ],
+        "drawn": false,
+        "flags": {}
+      },
+      {
+        "_id": "AVeeZLXQPFVArPPu",
+        "type": "text",
+        "name": "Láseres de movimiento en el pasillo",
+        "description": "Láseres de movimiento en el pasillo: Red de haces invisibles conectada a torreta aturdidora (daño 2/4).",
+        "img": "systems/mr-accion-mutante/assets/iconos/emblema-am.webp",
+        "weight": 2,
+        "range": [
+          3,
+          4
+        ],
+        "drawn": false,
+        "flags": {}
+      },
+      {
+        "_id": "hoYwmKqMcJyNvO1K",
+        "type": "text",
+        "name": "Androide S-TIR-A2 de guardia",
+        "description": "Androide S-TIR-A2 de guardia: Vigila el acceso con bandeja y táser integrado (PF 7, PM 8).",
+        "img": "systems/mr-accion-mutante/assets/iconos/emblema-am.webp",
+        "weight": 2,
+        "range": [
+          5,
+          6
+        ],
+        "drawn": false,
+        "flags": {}
+      },
+      {
+        "_id": "AsZLJh3P37csPFCf",
+        "type": "text",
+        "name": "Cerradura biométrica Orujo",
+        "description": "Cerradura biométrica Orujo: Exige huella/contraseña de Patricia o jaquear a P5.",
+        "img": "systems/mr-accion-mutante/assets/iconos/emblema-am.webp",
+        "weight": 2,
+        "range": [
+          7,
+          8
+        ],
+        "drawn": false,
+        "flags": {}
+      },
+      {
+        "_id": "lpWxWcrSSzsqhofJ",
+        "type": "text",
+        "name": "Perros dóberman cibernéticos",
+        "description": "Perros dóberman cibernéticos: Dos canes con mandíbulas de titanio sueltos por la planta baja (PF 5, daño 2/4, Salud 4).",
+        "img": "systems/mr-accion-mutante/assets/iconos/emblema-am.webp",
+        "weight": 2,
+        "range": [
+          9,
+          10
+        ],
+        "drawn": false,
+        "flags": {}
+      }
+    ],
+    "folder": null,
+    "flags": {
+      "mr-accion-mutante": {
+        "clave": "seguridad-mansion-orujo"
+      }
+    },
+    "_stats": {
+      "systemId": "mr-accion-mutante",
+      "systemVersion": "1.0.0",
+      "coreVersion": "13",
+      "createdTime": 1762320000000,
+      "modifiedTime": 1762320000000
+    }
+  },
+  {
+    "_id": "1TpFzkrROIQQS4aP",
+    "name": "Reacción al Globazo en la Fiesta (1d10)",
+    "description": "<p><b>Origen:</b> Capítulo 6 · Mi Pequeño Poni de los Cojones (pág. 182)</p>",
+    "img": "systems/mr-accion-mutante/assets/iconos/emblema-am.webp",
+    "formula": "1d10",
+    "replacement": true,
+    "displayRoll": true,
+    "results": [
+      {
+        "_id": "gdpxwA2K9jQx5oBY",
+        "type": "text",
+        "name": "Potada monumental",
+        "description": "Potada monumental: Vomita encima del vestido de diseño de una marquesa pija; todo el salón le mira.",
+        "img": "systems/mr-accion-mutante/assets/iconos/emblema-am.webp",
+        "weight": 2,
+        "range": [
+          1,
+          2
+        ],
+        "drawn": false,
+        "flags": {}
+      },
+      {
+        "_id": "nSeRYWhxaqku4laM",
+        "type": "text",
+        "name": "Exaltación terrorista",
+        "description": "Exaltación terrorista: Se sube a la mesa del bufé a cantar el himno de Acción Mutante a grito pelado.",
+        "img": "systems/mr-accion-mutante/assets/iconos/emblema-am.webp",
+        "weight": 2,
+        "range": [
+          3,
+          4
+        ],
+        "drawn": false,
+        "flags": {}
+      },
+      {
+        "_id": "22tzB3D8K8tUUGYc",
+        "type": "text",
+        "name": "Paranoia aguda",
+        "description": "Paranoia aguda: Cree que los sirvientes morenitos son reptiles alienígenas e intenta placar al más cercano.",
+        "img": "systems/mr-accion-mutante/assets/iconos/emblema-am.webp",
+        "weight": 2,
+        "range": [
+          5,
+          6
+        ],
+        "drawn": false,
+        "flags": {}
+      },
+      {
+        "_id": "0cNLMaxaVviagEKe",
+        "type": "text",
+        "name": "Amor robótico",
+        "description": "Amor robótico: Se enamora perdidamente de un androide S-TIR-A2 y trata de morrearlo en la pista.",
+        "img": "systems/mr-accion-mutante/assets/iconos/emblema-am.webp",
+        "weight": 2,
+        "range": [
+          7,
+          8
+        ],
+        "drawn": false,
+        "flags": {}
+      },
+      {
+        "_id": "ZacW6pZUvaw2X7jE",
+        "type": "text",
+        "name": "Coma etílico selectivo",
+        "description": "Coma etílico selectivo: Se desploma debajo de la mesa de canapés durante media hora (oculto pero inconsciente).",
+        "img": "systems/mr-accion-mutante/assets/iconos/emblema-am.webp",
+        "weight": 2,
+        "range": [
+          9,
+          10
+        ],
+        "drawn": false,
+        "flags": {}
+      }
+    ],
+    "folder": null,
+    "flags": {
+      "mr-accion-mutante": {
+        "clave": "reaccion-globazo"
+      }
+    },
+    "_stats": {
+      "systemId": "mr-accion-mutante",
+      "systemVersion": "1.0.0",
+      "coreVersion": "13",
+      "createdTime": 1762320000000,
+      "modifiedTime": 1762320000000
+    }
+  },
+  {
+    "_id": "bCLVLISPl671SfVe",
+    "name": "Puertas de la Trampa Hidráulica del Zigurat (1d10)",
+    "description": "<p><b>Origen:</b> Capítulo 6 · Revelación Mariana (pág. 197)</p>",
+    "img": "systems/mr-accion-mutante/assets/iconos/emblema-am.webp",
+    "formula": "1d10",
+    "replacement": true,
+    "displayRoll": true,
+    "results": [
+      {
+        "_id": "YSVIOVudLZDjJbPU",
+        "type": "text",
+        "name": "Se abre la Puerta 1 (Norte) y se cierra la 3",
+        "description": "Se abre la Puerta 1 (Norte) y se cierra la 3: El flujo hidráulico empuja hacia el pasillo exterior.",
+        "img": "systems/mr-accion-mutante/assets/iconos/emblema-am.webp",
+        "weight": 2,
+        "range": [
+          1,
+          2
+        ],
+        "drawn": false,
+        "flags": {}
+      },
+      {
+        "_id": "OR6Cbad5IJeI8kwj",
+        "type": "text",
+        "name": "Se abre la Puerta 2 (Este) y se cierra la 4",
+        "description": "Se abre la Puerta 2 (Este) y se cierra la 4: Queda despejado el acceso hacia el nivel intermedio de celdas.",
+        "img": "systems/mr-accion-mutante/assets/iconos/emblema-am.webp",
+        "weight": 2,
+        "range": [
+          3,
+          4
+        ],
+        "drawn": false,
+        "flags": {}
+      },
+      {
+        "_id": "7Qq1wDK3AujL09Mz",
+        "type": "text",
+        "name": "Se abren las Puertas 3 y 5 simultáneamente",
+        "description": "Se abren las Puertas 3 y 5 simultáneamente: Sale un bicho esmayao hambriento del conducto lateral.",
+        "img": "systems/mr-accion-mutante/assets/iconos/emblema-am.webp",
+        "weight": 2,
+        "range": [
+          5,
+          6
+        ],
+        "drawn": false,
+        "flags": {}
+      },
+      {
+        "_id": "KvYPw9M6yGOSGPb6",
+        "type": "text",
+        "name": "Se abre la Puerta 4 (Oeste) hacia la rampa superior",
+        "description": "Se abre la Puerta 4 (Oeste) hacia la rampa superior: Chorro de vapor hirviente (P6 o 1 daño).",
+        "img": "systems/mr-accion-mutante/assets/iconos/emblema-am.webp",
+        "weight": 2,
+        "range": [
+          7,
+          8
+        ],
+        "drawn": false,
+        "flags": {}
+      },
+      {
+        "_id": "DSKjowGk36ZSmzMe",
+        "type": "text",
+        "name": "Cortocircuito hidráulico",
+        "description": "Cortocircuito hidráulico: Todas las compuertas del anillo quedan medio abiertas un turno (Torpeza P7 para pasar).",
+        "img": "systems/mr-accion-mutante/assets/iconos/emblema-am.webp",
+        "weight": 2,
+        "range": [
+          9,
+          10
+        ],
+        "drawn": false,
+        "flags": {}
+      }
+    ],
+    "folder": null,
+    "flags": {
+      "mr-accion-mutante": {
+        "clave": "puertas-zigurat"
+      }
+    },
+    "_stats": {
+      "systemId": "mr-accion-mutante",
+      "systemVersion": "1.0.0",
+      "coreVersion": "13",
+      "createdTime": 1762320000000,
+      "modifiedTime": 1762320000000
+    }
+  },
+  {
+    "_id": "TnafGDD0twdnSMOD",
+    "name": "Generador Ranciapocalíptico de Planetas (1d10)",
+    "description": "<p><b>Origen:</b> Capítulo 4 · El Sistema Lácteo (págs. 128–137)</p>",
+    "img": "systems/mr-accion-mutante/assets/iconos/emblema-am.webp",
+    "formula": "1d10",
+    "replacement": true,
+    "displayRoll": true,
+    "results": [
+      {
+        "_id": "67CLVZPXqzybTkDQ",
+        "type": "text",
+        "name": "Planeta minero desértico (estilo Axturias)",
+        "description": "Planeta minero desértico (estilo Axturias): Polvo rojo, cero mujeres y mineros desquiciados con escopetas.",
+        "img": "systems/mr-accion-mutante/assets/iconos/emblema-am.webp",
+        "weight": 1,
+        "range": [
+          1,
+          1
+        ],
+        "drawn": false,
+        "flags": {}
+      },
+      {
+        "_id": "oZLKeddji29THUJb",
+        "type": "text",
+        "name": "Colonia balneario para megarricos (estilo Salina Silver)",
+        "description": "Colonia balneario para megarricos (estilo Salina Silver): Cúpulas de cristal, clínicas estéticas y seguridad letal.",
+        "img": "systems/mr-accion-mutante/assets/iconos/emblema-am.webp",
+        "weight": 1,
+        "range": [
+          2,
+          2
+        ],
+        "drawn": false,
+        "flags": {}
+      },
+      {
+        "_id": "2zwEzwJM7bOqMTMX",
+        "type": "text",
+        "name": "Mundo santuario teocrático (estilo Carlsagan)",
+        "description": "Mundo santuario teocrático (estilo Carlsagan): Catedrales parabólicas y prohibición total de ser feo.",
+        "img": "systems/mr-accion-mutante/assets/iconos/emblema-am.webp",
+        "weight": 1,
+        "range": [
+          3,
+          3
+        ],
+        "drawn": false,
+        "flags": {}
+      },
+      {
+        "_id": "VE67ahfiElyQZ5if",
+        "type": "text",
+        "name": "Vertedero orbital industrial",
+        "description": "Vertedero orbital industrial: Montañas de chatarra espacial, lluvia ácida y basureros caníbales.",
+        "img": "systems/mr-accion-mutante/assets/iconos/emblema-am.webp",
+        "weight": 1,
+        "range": [
+          4,
+          4
+        ],
+        "drawn": false,
+        "flags": {}
+      },
+      {
+        "_id": "PfMrfm7pKp5mwDuz",
+        "type": "text",
+        "name": "Colonia agrícola de carne sintética",
+        "description": "Colonia agrícola de carne sintética: Cubas clónicas con olor a tocino rancio y capataces con látigo láser.",
+        "img": "systems/mr-accion-mutante/assets/iconos/emblema-am.webp",
+        "weight": 1,
+        "range": [
+          5,
+          5
+        ],
+        "drawn": false,
+        "flags": {}
+      },
+      {
+        "_id": "Ljx3ncgnhLK8R1Vk",
+        "type": "text",
+        "name": "Prisión planetaria de máxima seguridad",
+        "description": "Prisión planetaria de máxima seguridad: Cantera helada para los mutantes más peligrosos.",
+        "img": "systems/mr-accion-mutante/assets/iconos/emblema-am.webp",
+        "weight": 1,
+        "range": [
+          6,
+          6
+        ],
+        "drawn": false,
+        "flags": {}
+      },
+      {
+        "_id": "mgnWtYXFaSXd62bv",
+        "type": "text",
+        "name": "Estación de peaje y aduanas (estilo Enlace Burgus)",
+        "description": "Estación de peaje y aduanas (estilo Enlace Burgus): Burocracia infinita y contrabando en cada hangar.",
+        "img": "systems/mr-accion-mutante/assets/iconos/emblema-am.webp",
+        "weight": 1,
+        "range": [
+          7,
+          7
+        ],
+        "drawn": false,
+        "flags": {}
+      },
+      {
+        "_id": "xhGrMwYh4ZMZovca",
+        "type": "text",
+        "name": "Paraíso fiscal y narcocolonia",
+        "description": "Paraíso fiscal y narcocolonia: Rascacielos de neón barato gobernados por el Club Gilderberg.",
+        "img": "systems/mr-accion-mutante/assets/iconos/emblema-am.webp",
+        "weight": 1,
+        "range": [
+          8,
+          8
+        ],
+        "drawn": false,
+        "flags": {}
+      },
+      {
+        "_id": "4lPphTu6alks2pAc",
+        "type": "text",
+        "name": "Planeta jungla mutágeno",
+        "description": "Planeta jungla mutágeno: Flora carnívora radiactiva y un laboratorio secreto del DCD en ruinas.",
+        "img": "systems/mr-accion-mutante/assets/iconos/emblema-am.webp",
+        "weight": 1,
+        "range": [
+          9,
+          9
+        ],
+        "drawn": false,
+        "flags": {}
+      },
+      {
+        "_id": "7iwPqM6E5zQMHeao",
+        "type": "text",
+        "name": "Asteroide taberna del Circuito Undercósmico",
+        "description": "Asteroide taberna del Circuito Undercósmico: Refugio de piratas espaciales y peleas en gravedad baja.",
+        "img": "systems/mr-accion-mutante/assets/iconos/emblema-am.webp",
+        "weight": 1,
+        "range": [
+          10,
+          10
+        ],
+        "drawn": false,
+        "flags": {}
+      }
+    ],
+    "folder": null,
+    "flags": {
+      "mr-accion-mutante": {
+        "clave": "generador-planetas"
+      }
+    },
+    "_stats": {
+      "systemId": "mr-accion-mutante",
+      "systemVersion": "1.0.0",
+      "coreVersion": "13",
+      "createdTime": 1762320000000,
+      "modifiedTime": 1762320000000
+    }
+  }
+]

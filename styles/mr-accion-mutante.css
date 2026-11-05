@@ -1,0 +1,1108 @@
+/**
+ * Hoja de estilos de MR- Acción Mutante para Foundry VTT v13/v14.
+ * Estética ranciapocalíptica fiel al manual (papel de fanzine fotocopiado, tinta negra de cómic,
+ * rojo sangre estarcido #c41e24 y verde mutágeno #6ca81c), más modo Ficha Oficial (.am-vista-oficial),
+ * modo oscuro (body.am-oscuro), alto contraste (body.am-contraste) y container queries.
+ *
+ * REGLA DE LA CASA: Jamás se toca `font-family`, `font` ni `all` en `button`, `i`, `.window-header` ni `*`.
+ */
+
+:root {
+  --am-escala: 1;
+  --am-papel-base: #f3efe6;
+  --am-tinta-base: #161414;
+  --am-rojo-base: #c41e24;
+  --am-verde-base: #609918;
+  --am-ambar-base: #d48812;
+
+  --am-fondo: var(--am-papel-base);
+  --am-fondo-alt: color-mix(in oklab, var(--am-papel-base) 90%, var(--am-tinta-base) 10%);
+  --am-fondo-caja: color-mix(in oklab, var(--am-papel-base) 96%, #ffffff 4%);
+  --am-tinta: var(--am-tinta-base);
+  --am-tinta-suave: color-mix(in oklab, var(--am-tinta-base) 70%, var(--am-papel-base) 30%);
+  --am-borde: var(--am-tinta-base);
+  --am-rojo: var(--am-rojo-base);
+  --am-rojo-oscuro: color-mix(in oklab, var(--am-rojo-base) 78%, #000000 22%);
+  --am-verde: var(--am-verde-base);
+  --am-ambar: var(--am-ambar-base);
+
+  --am-fuente-cuerpo: "Franklin Gothic Medium", "Arial Narrow", "Liberation Sans", sans-serif;
+  --am-fuente-titular: "Impact", "Arial Black", "Haettenschweiler", sans-serif;
+}
+
+body.am-oscuro {
+  --am-fondo: #171516;
+  --am-fondo-alt: color-mix(in oklab, #171516 86%, #f3efe6 14%);
+  --am-fondo-caja: #211e20;
+  --am-tinta: #f2ece1;
+  --am-tinta-suave: color-mix(in oklab, #f2ece1 72%, #171516 28%);
+  --am-borde: color-mix(in oklab, #f2ece1 45%, #c41e24 55%);
+  --am-rojo: #e03238;
+  --am-verde: #82c928;
+  --am-ambar: #f0a828;
+}
+
+body.am-contraste {
+  --am-fondo: #ffffff;
+  --am-fondo-alt: #eeeeee;
+  --am-fondo-caja: #ffffff;
+  --am-tinta: #000000;
+  --am-tinta-suave: #111111;
+  --am-borde: #000000;
+}
+
+body.am-oscuro.am-contraste {
+  --am-fondo: #090909;
+  --am-fondo-alt: #161616;
+  --am-fondo-caja: #111111;
+  --am-tinta: #ffffff;
+  --am-tinta-suave: #e6e6e6;
+  --am-borde: #ffffff;
+}
+
+body.am-legible {
+  --am-fuente-cuerpo: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --am-fuente-titular: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+/* ───────────────────────── Contenedor raíz de ventanas ───────────────────────── */
+.mr-accion-mutante.application {
+  background: var(--am-fondo);
+  color: var(--am-tinta);
+  border: 3px solid var(--am-borde);
+  box-shadow: 5px 5px 0 rgba(0, 0, 0, 0.55);
+  font-size: calc(13.5px * var(--am-escala));
+}
+
+.mr-accion-mutante .window-content {
+  background: var(--am-fondo);
+  color: var(--am-tinta);
+  padding: 8px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.mr-accion-mutante .am-ficha-contenedor {
+  container-type: inline-size;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  height: 100%;
+  overflow: hidden;
+  font-family: var(--am-fuente-cuerpo);
+}
+
+.mr-accion-mutante h1,
+.mr-accion-mutante h2,
+.mr-accion-mutante h3,
+.mr-accion-mutante h4,
+.mr-accion-mutante .am-sello-sistema,
+.mr-accion-mutante .am-chat-movida,
+.mr-accion-mutante .am-chat-resultado-banner {
+  font-family: var(--am-fuente-titular);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+.mr-accion-mutante button:not([class*="fa-"]):not(.header-control) {
+  font-family: var(--am-fuente-cuerpo);
+  cursor: pointer;
+}
+
+/* ───────────────────────── Vista Ficha Oficial (págs. 210–211) ───────────────────────── */
+.mr-accion-mutante.am-vista-oficial {
+  --am-fondo: #faf8f2;
+  --am-fondo-alt: #f0ede4;
+  --am-fondo-caja: #ffffff;
+  --am-tinta: #111111;
+  --am-borde: #111111;
+}
+
+.mr-accion-mutante.am-vista-oficial .am-ineptitud-card,
+.mr-accion-mutante.am-vista-oficial .am-subbloque,
+.mr-accion-mutante.am-vista-oficial .am-salud-caja,
+.mr-accion-mutante.am-vista-oficial .am-proteccion-caja {
+  border: 2px solid #111111;
+  border-radius: 0;
+  box-shadow: 2px 2px 0 #111111;
+}
+
+/* ───────────────────────── Barra superior de herramientas ───────────────────────── */
+.am-barra-herramientas {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  padding: 5px 8px;
+  background: var(--am-tinta-base);
+  color: #f6f2e8;
+  border-bottom: 3px solid var(--am-rojo);
+  flex-wrap: wrap;
+}
+
+.am-barra-izq,
+.am-barra-der {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.am-sello-sistema {
+  background: var(--am-rojo);
+  color: #ffffff;
+  padding: 2px 8px;
+  font-size: 0.95em;
+  transform: skewX(-6deg);
+  display: inline-block;
+}
+
+body.am-sin-movimiento .am-sello-sistema {
+  transform: none;
+}
+
+.am-pildora {
+  background: color-mix(in oklab, var(--am-tinta-base) 75%, #ffffff 25%);
+  color: #ffffff;
+  padding: 2px 7px;
+  border-radius: 3px;
+  font-size: 0.82em;
+  font-weight: 700;
+}
+
+.am-pildora-exito { background: var(--am-verde); color: #ffffff; }
+.am-pildora-peligro { background: var(--am-ambar); color: #111111; }
+.am-pildora-kaput { background: var(--am-rojo); color: #ffffff; animation: am-pulso 1.1s infinite alternate; }
+body.am-sin-movimiento .am-pildora-kaput { animation: none; }
+
+@keyframes am-pulso {
+  from { opacity: 1; }
+  to { opacity: 0.65; }
+}
+
+.am-btn-herramienta {
+  background: transparent;
+  color: #f6f2e8;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  padding: 2px 8px;
+  font-size: 0.82em;
+  border-radius: 2px;
+}
+
+.am-btn-herramienta:hover {
+  background: var(--am-rojo);
+  border-color: var(--am-rojo);
+  color: #ffffff;
+}
+
+.am-btn-involucion {
+  background: var(--am-verde) !important;
+  color: #111111 !important;
+  font-weight: 900;
+  border: 2px solid #ffffff !important;
+  padding: 2px 9px;
+}
+
+/* ───────────────────────── Cabecera de Pejota / Penejota / Comando ───────────────────────── */
+.am-cabecera-pejota {
+  display: grid;
+  grid-template-columns: 118px 1fr;
+  gap: 10px;
+  background: var(--am-fondo-alt);
+  border: 2px solid var(--am-borde);
+  padding: 8px;
+}
+
+.am-retrato-marco {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.am-retrato-marco img {
+  width: 114px;
+  height: 114px;
+  object-fit: cover;
+  border: 2px solid var(--am-borde);
+  background: #1a1818;
+  cursor: pointer;
+}
+
+.am-puteo-flotante {
+  background: var(--am-tinta-base);
+  color: #ffffff;
+  border: 2px solid var(--am-rojo);
+  padding: 2px 4px;
+  text-align: center;
+}
+
+.am-puteo-etiq {
+  display: block;
+  font-size: 0.72em;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: #ff9c9f;
+}
+
+.am-puteo-controles {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+}
+
+.am-puteo-controles input[type="number"] {
+  width: 30px;
+  text-align: center;
+  background: #ffffff;
+  color: #111111;
+  font-weight: 800;
+  border: 1px solid var(--am-borde);
+  padding: 1px;
+}
+
+.am-puteo-controles button {
+  background: var(--am-rojo);
+  color: #ffffff;
+  border: none;
+  width: 20px;
+  height: 20px;
+  font-weight: 900;
+  line-height: 1;
+  padding: 0;
+}
+
+.am-datos-cabecera {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.am-fila-identidad {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 6px;
+}
+
+.am-par-nombre {
+  display: grid;
+  grid-template-columns: 1.3fr 0.9fr;
+  gap: 4px;
+}
+
+.am-grid-trasfondo,
+.am-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.am-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.am-campo {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.am-campo > span {
+  font-size: 0.76em;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--am-tinta-suave);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.am-campo input[type="text"],
+.am-campo input[type="number"],
+.am-campo select,
+.am-campo textarea {
+  background: var(--am-fondo-caja);
+  color: var(--am-tinta);
+  border: 1.5px solid var(--am-borde);
+  padding: 3px 6px;
+  font-size: 0.95em;
+  border-radius: 0;
+}
+
+/* ───────────────────────── Banda Vital: 4 Ineptitudes + Salud + Protección ───────────────────────── */
+.am-banda-vital {
+  display: grid;
+  grid-template-columns: 1.35fr 1fr;
+  gap: 8px;
+}
+
+.am-ineptitudes-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.am-ineptitud-card {
+  background: var(--am-fondo-caja);
+  border: 2px solid var(--am-borde);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 5px;
+  text-align: center;
+  box-shadow: 2px 2px 0 var(--am-borde);
+}
+
+.am-btn-inep-tirar {
+  width: 100%;
+  background: var(--am-rojo);
+  color: #ffffff;
+  border: none;
+  padding: 3px 4px;
+  font-weight: 900;
+  text-transform: uppercase;
+  font-size: 0.82em;
+}
+
+.am-btn-inep-tirar:hover {
+  background: var(--am-rojo-oscuro);
+}
+
+.am-inep-centro {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  margin: 5px 0;
+}
+
+.am-input-porcentaje {
+  width: 48px !important;
+  font-size: 1.35em !important;
+  font-weight: 900;
+  text-align: center;
+  border: 2px solid var(--am-borde) !important;
+  background: var(--am-fondo) !important;
+  color: var(--am-tinta) !important;
+}
+
+.am-simbolo-porcentaje {
+  font-weight: 900;
+  font-size: 1.05em;
+}
+
+.am-btn-dado-rapido {
+  background: var(--am-tinta-base);
+  color: #ffffff;
+  border: none;
+  padding: 4px 6px;
+}
+
+.am-btn-dado-rapido:hover {
+  background: var(--am-verde);
+}
+
+.am-inep-involucion {
+  font-size: 0.74em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  border-top: 1px dashed var(--am-borde);
+  padding-top: 3px;
+  cursor: pointer;
+}
+
+.am-badge-alerta {
+  display: inline-block;
+  background: var(--am-ambar);
+  color: #111111;
+  font-size: 0.72em;
+  font-weight: 900;
+  padding: 1px 4px;
+  margin-top: 2px;
+}
+
+/* Salud (3 tramos con corazones) y Protección */
+.am-salud-proteccion-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.am-salud-caja,
+.am-proteccion-caja {
+  background: var(--am-fondo-caja);
+  border: 2px solid var(--am-borde);
+  padding: 5px 8px;
+}
+
+.am-salud-titulo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-weight: 900;
+  border-bottom: 1.5px solid var(--am-borde);
+  padding-bottom: 3px;
+  margin-bottom: 4px;
+}
+
+.am-tramo-salud {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 2px 0;
+}
+
+.am-tramo-etiq {
+  font-size: 0.82em;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.am-tramo-critico .am-tramo-etiq {
+  color: var(--am-rojo);
+}
+
+.am-casillas-fila {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+
+.am-casilla-salud {
+  width: 25px;
+  height: 25px;
+  border: 2px solid var(--am-borde);
+  background: var(--am-fondo);
+  color: color-mix(in oklab, var(--am-tinta) 35%, transparent);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+}
+
+.am-casilla-salud.marcada {
+  background: var(--am-rojo);
+  color: #ffffff;
+  border-color: var(--am-tinta-base);
+}
+
+.am-prot-fila {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-weight: 800;
+  margin-bottom: 4px;
+}
+
+.am-prot-fila input[type="number"] {
+  width: 38px;
+  text-align: center;
+  font-weight: 800;
+}
+
+.am-prot-acciones {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+
+/* ───────────────────────── Pestañas y Cuerpo ───────────────────────── */
+.am-tabs {
+  display: flex;
+  gap: 4px;
+  border-bottom: 3px solid var(--am-borde);
+}
+
+.am-tab {
+  flex: 1;
+  background: var(--am-fondo-alt);
+  color: var(--am-tinta);
+  border: 2px solid var(--am-borde);
+  border-bottom: none;
+  padding: 5px 8px;
+  font-weight: 800;
+  text-transform: uppercase;
+  font-size: 0.85em;
+}
+
+.am-tab.activa {
+  background: var(--am-rojo);
+  color: #ffffff;
+}
+
+.am-cuerpo {
+  flex: 1;
+  overflow-y: auto;
+  padding-right: 3px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.am-seccion-tab {
+  display: none;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.am-seccion-tab.activa {
+  display: flex;
+}
+
+.am-dos-columnas {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  gap: 8px;
+}
+
+.am-tres-columnas-comando {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.am-subbloque,
+.am-grupo-flipada {
+  background: var(--am-fondo-caja);
+  border: 2px solid var(--am-borde);
+  padding: 6px 8px;
+}
+
+.am-flipadas-lista {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.am-grupo-flipada-cab,
+.am-titulo-bloque-flex {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1.5px solid var(--am-borde);
+  padding-bottom: 3px;
+  margin-bottom: 5px;
+  font-weight: 800;
+}
+
+.am-chips-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.am-chip-item {
+  display: inline-flex;
+  align-items: center;
+  border: 1.5px solid var(--am-borde);
+  background: var(--am-fondo-alt);
+  font-size: 0.86em;
+}
+
+.am-chip-flipada { border-left: 4px solid var(--am-verde); }
+.am-chip-tara-perm { border-left: 4px solid var(--am-rojo); }
+.am-chip-tara-temp { border-left: 4px solid var(--am-ambar); }
+
+.am-chip-usar {
+  background: transparent;
+  border: none;
+  color: var(--am-tinta);
+  padding: 2px 6px;
+  font-weight: 700;
+}
+
+.am-chip-usar:hover {
+  color: var(--am-rojo);
+}
+
+.am-chip-borrar {
+  background: transparent;
+  border: none;
+  color: var(--am-tinta-suave);
+  padding: 2px 5px;
+}
+
+.am-chip-borrar:hover {
+  color: var(--am-rojo);
+}
+
+/* ───────────────────────── Acordeón de las 18 Movidas ───────────────────────── */
+.am-acordeon {
+  border: 2px solid var(--am-borde);
+  background: var(--am-fondo-caja);
+  padding: 6px 8px;
+}
+
+.am-acordeon > summary {
+  font-family: var(--am-fuente-titular);
+  text-transform: uppercase;
+  cursor: pointer;
+  letter-spacing: 0.04em;
+}
+
+.am-movidas-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 5px;
+  margin-top: 6px;
+}
+
+.am-btn-movida {
+  background: var(--am-fondo-alt);
+  color: var(--am-tinta);
+  border: 1.5px solid var(--am-borde);
+  padding: 4px 6px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+}
+
+.am-btn-movida:hover {
+  background: var(--am-rojo);
+  color: #ffffff;
+}
+
+/* ───────────────────────── Inventario visual por huecos ───────────────────────── */
+.am-inventario-resumen {
+  display: grid;
+  grid-template-columns: 230px 1fr;
+  gap: 8px;
+  background: var(--am-fondo-alt);
+  border: 2px solid var(--am-borde);
+  padding: 8px;
+}
+
+.am-pasta-caja {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.am-pasta-caja input[type="number"] {
+  font-size: 1.25em;
+  font-weight: 900;
+  width: 100%;
+}
+
+.am-huecos-visual {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.am-huecos-barra {
+  display: flex;
+  gap: 3px;
+  flex-wrap: wrap;
+}
+
+.am-hueco-slot {
+  width: 22px;
+  height: 20px;
+  border: 1.5px solid var(--am-borde);
+  background: var(--am-fondo-caja);
+  font-size: 0.72em;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+}
+
+.am-hueco-slot.ocupado {
+  background: var(--am-verde);
+  color: #ffffff;
+}
+
+.am-hueco-slot.am-hueco-macuto.ocupado {
+  background: var(--am-ambar);
+  color: #111111;
+}
+
+.am-items-cabecera {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 2px solid var(--am-borde);
+  padding-bottom: 4px;
+}
+
+.am-items-lista {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.am-item-fila {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  background: var(--am-fondo-caja);
+  border: 1.5px solid var(--am-borde);
+  padding: 5px 8px;
+}
+
+.am-item-nombre {
+  cursor: pointer;
+  font-size: 1em;
+}
+
+.am-item-nombre:hover {
+  color: var(--am-rojo);
+}
+
+.am-item-meta {
+  display: flex;
+  gap: 6px;
+  font-size: 0.8em;
+  color: var(--am-tinta-suave);
+  flex-wrap: wrap;
+}
+
+.am-calidad-badge {
+  cursor: pointer;
+  color: var(--am-ambar);
+  font-weight: 800;
+}
+
+.am-tag-dano { background: var(--am-rojo); color: #ffffff; padding: 0 5px; font-weight: 700; }
+.am-tag-recarga { background: var(--am-tinta-base); color: #ffffff; padding: 0 5px; }
+.am-tag-prot { background: var(--am-verde); color: #ffffff; padding: 0 5px; font-weight: 700; }
+.am-tag-tara { background: var(--am-ambar); color: #111111; padding: 0 5px; font-weight: 700; }
+
+.am-item-controles {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+/* ───────────────────────── Botones estándar ───────────────────────── */
+.am-btn,
+.am-btn-mini {
+  border: 1.5px solid var(--am-borde);
+  background: var(--am-fondo-alt);
+  color: var(--am-tinta);
+  padding: 4px 8px;
+  font-weight: 700;
+}
+
+.am-btn-mini {
+  padding: 2px 6px;
+  font-size: 0.8em;
+}
+
+.am-btn-primario,
+.am-btn-atacar {
+  background: var(--am-rojo);
+  color: #ffffff;
+}
+
+.am-btn-exito {
+  background: var(--am-verde);
+  color: #ffffff;
+}
+
+.am-btn-aviso,
+.am-btn-puteo {
+  background: var(--am-ambar);
+  color: #111111;
+}
+
+.am-btn-peligro {
+  background: #8b1116;
+  color: #ffffff;
+}
+
+/* ───────────────────────── Tarjetas de Chat Interactivas ───────────────────────── */
+.am-tarjeta-chat {
+  background: var(--am-fondo);
+  color: var(--am-tinta);
+  border: 2.5px solid var(--am-borde);
+  padding: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-family: var(--am-fuente-cuerpo);
+}
+
+.am-chat-cabecera {
+  border-bottom: 2px solid var(--am-borde);
+  padding-bottom: 4px;
+}
+
+.am-chat-movida {
+  font-size: 1.1em;
+  color: var(--am-rojo);
+}
+
+.am-chat-sub {
+  font-size: 0.82em;
+  color: var(--am-tinta-suave);
+}
+
+.am-chat-dados-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 6px;
+}
+
+.am-chat-dado-caja {
+  border: 2px solid var(--am-borde);
+  padding: 5px;
+  text-align: center;
+  background: var(--am-fondo-caja);
+}
+
+.am-chat-dado-caja.am-ok { border-bottom: 4px solid var(--am-verde); }
+.am-chat-dado-caja.am-mal { border-bottom: 4px solid var(--am-rojo); }
+
+.am-dado-etiq {
+  font-size: 0.68em;
+  font-weight: 800;
+  display: block;
+}
+
+.am-dados-par {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  margin: 3px 0;
+}
+
+.am-d10 {
+  width: 26px;
+  height: 26px;
+  background: var(--am-tinta-base);
+  color: #ffffff;
+  font-weight: 900;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  clip-path: polygon(50% 0%, 95% 35%, 78% 95%, 22% 95%, 5% 35%);
+}
+
+.am-d10-uni {
+  background: var(--am-rojo);
+}
+
+.am-porcentaje {
+  font-size: 1.25em;
+  font-weight: 900;
+}
+
+.am-chat-resultado-banner {
+  text-align: center;
+  padding: 5px;
+  font-size: 1.2em;
+  color: #ffffff;
+  background: var(--am-tinta-base);
+}
+
+.am-res-acien .am-chat-resultado-banner,
+.am-chat-resultado-banner.am-res-acien { background: #1e7e34; border: 2px solid #ffd700; }
+.am-res-exito .am-chat-resultado-banner,
+.am-chat-resultado-banner.am-res-exito { background: var(--am-verde); }
+.am-res-casi .am-chat-resultado-banner,
+.am-chat-resultado-banner.am-res-casi { background: var(--am-ambar); color: #111111; }
+.am-res-ups .am-chat-resultado-banner,
+.am-chat-resultado-banner.am-res-ups { background: #495057; }
+.am-res-desastre .am-chat-resultado-banner,
+.am-chat-resultado-banner.am-res-desastre { background: var(--am-rojo); }
+
+.am-chat-alerta-involucion {
+  background: var(--am-ambar);
+  color: #111111;
+  border: 2px solid #111111;
+  padding: 4px 6px;
+  font-size: 0.85em;
+}
+
+.am-chat-texto-movida {
+  margin: 0;
+  font-size: 0.9em;
+  line-height: 1.35;
+}
+
+.am-chat-bloque {
+  border-top: 1.5px dashed var(--am-borde);
+  padding-top: 5px;
+}
+
+.am-chat-subtitulo {
+  font-size: 0.78em;
+  font-weight: 800;
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
+
+.am-chat-botones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.am-btn-chat {
+  flex: 1 1 auto;
+  border: 1.5px solid var(--am-borde);
+  background: var(--am-fondo-alt);
+  color: var(--am-tinta);
+  padding: 3px 6px;
+  font-size: 0.8em;
+  font-weight: 700;
+}
+
+.am-btn-chat:hover {
+  filter: brightness(1.08);
+}
+
+.am-chat-historial {
+  font-size: 0.76em;
+  background: var(--am-fondo-alt);
+  padding: 4px 6px;
+  border-left: 3px solid var(--am-borde);
+}
+
+/* ───────────────────────── Panel del Dejota y Comando ───────────────────────── */
+.am-panel-controles-top {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.am-control-caja {
+  background: var(--am-fondo-caja);
+  border: 2px solid var(--am-borde);
+  padding: 6px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 4px;
+}
+
+.am-control-titulo {
+  font-weight: 900;
+  font-size: 0.8em;
+  color: var(--am-rojo);
+}
+
+.am-numero-grande {
+  font-size: 1.6em;
+  font-weight: 900;
+  padding: 0 8px;
+}
+
+.am-reloj-botones {
+  display: flex;
+  gap: 3px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.am-reloj-botones .activo {
+  background: var(--am-rojo);
+  color: #ffffff;
+}
+
+.am-mesa-pj-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.am-mesa-pj-card {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--am-fondo-alt);
+  border: 1.5px solid var(--am-borde);
+  padding: 5px;
+}
+
+.am-mesa-pj-card img {
+  width: 46px;
+  height: 46px;
+  object-fit: cover;
+  border: 1.5px solid var(--am-borde);
+  cursor: pointer;
+}
+
+.am-mesa-pj-info {
+  flex: 1;
+  font-size: 0.82em;
+}
+
+.am-mesa-pj-inep {
+  display: flex;
+  gap: 5px;
+  font-weight: 700;
+  color: var(--am-tinta-suave);
+}
+
+.am-tabla-reglas {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.85em;
+}
+
+.am-tabla-reglas th,
+.am-tabla-reglas td {
+  border: 1px solid var(--am-borde);
+  padding: 4px 6px;
+  text-align: left;
+}
+
+.am-tabla-reglas th {
+  background: var(--am-tinta-base);
+  color: #ffffff;
+}
+
+.am-comando-lista12 {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.am-comando-check-fila {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px;
+  font-size: 0.82em;
+  padding: 2px 4px;
+  border-bottom: 1px dotted var(--am-borde);
+}
+
+.am-personal-fila {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr auto;
+  gap: 4px;
+  margin-bottom: 4px;
+}
+
+/* ───────────────────────── Modo Compacto (`mr-resumida`) y Container Queries ───────────────────────── */
+.mr-accion-mutante.mr-resumida .am-grid-trasfondo,
+.mr-accion-mutante.mr-resumida .am-campo-cita {
+  display: none;
+}
+
+@container (max-width: 620px) {
+  .am-banda-vital,
+  .am-dos-columnas,
+  .am-tres-columnas-comando,
+  .am-inventario-resumen,
+  .am-panel-controles-top {
+    grid-template-columns: 1fr;
+  }
+  .am-ineptitudes-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

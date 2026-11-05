@@ -1,0 +1,348 @@
+[
+  {
+    "_id": "CvDGJmzyQTd16Zfb",
+    "name": "Llamaja voladora RD500 (Gladiator edition)",
+    "type": "vehiculo",
+    "img": "systems/mr-accion-mutante/assets/iconos/cat-vehiculo.webp",
+    "system": {
+      "subtipo": "terrestre",
+      "precariedad": 5,
+      "lenazoParcial": 2,
+      "lenazoTotal": 4,
+      "salud": {
+        "value": 7,
+        "max": 7,
+        "marcadas": 0
+      },
+      "ocupantes": "1–2",
+      "calidad": 2,
+      "precio": 4500,
+      "flipadas": [
+        "Volar a ras",
+        "Giros precisos"
+      ],
+      "taras": [
+        "Remendada",
+        "Humo tóxico"
+      ],
+      "tripulacion": [],
+      "notas": "<p>Moto aerodeslizante de Donato el Mekes y sus gladiadores punkis (pág. 174).</p>"
+    },
+    "prototypeToken": {
+      "name": "Llamaja voladora RD500 (Gladiator edition)",
+      "displayName": 20,
+      "actorLink": false,
+      "disposition": 0,
+      "texture": {
+        "src": "systems/mr-accion-mutante/assets/iconos/cat-vehiculo.webp"
+      },
+      "bar1": {
+        "attribute": "salud"
+      },
+      "displayBars": 20
+    },
+    "items": [],
+    "effects": [],
+    "folder": null,
+    "flags": {
+      "mr-accion-mutante": {
+        "clave": "llamaja-gladiator"
+      }
+    },
+    "_stats": {
+      "systemId": "mr-accion-mutante",
+      "systemVersion": "1.0.0",
+      "coreVersion": "13",
+      "createdTime": 1762320000000,
+      "modifiedTime": 1762320000000
+    }
+  },
+  {
+    "_id": "5F21JyaL9aNrOL7v",
+    "name": "Furgoneta de reparto del Comando",
+    "type": "vehiculo",
+    "img": "systems/mr-accion-mutante/assets/iconos/cat-vehiculo.webp",
+    "system": {
+      "subtipo": "terrestre",
+      "precariedad": 5,
+      "lenazoParcial": 3,
+      "lenazoTotal": 5,
+      "salud": {
+        "value": 10,
+        "max": 10,
+        "marcadas": 0
+      },
+      "ocupantes": "1–8",
+      "calidad": 2,
+      "precio": 6000,
+      "flipadas": [
+        "Amplio maletero para bultos",
+        "Chasis duro"
+      ],
+      "taras": [
+        "Lenta en las curvas"
+      ],
+      "tripulacion": [],
+      "notas": "<p>Furgoneta abollada para llevar a toda la banda de misión (pág. 84).</p>"
+    },
+    "prototypeToken": {
+      "name": "Furgoneta de reparto del Comando",
+      "displayName": 20,
+      "actorLink": false,
+      "disposition": 0,
+      "texture": {
+        "src": "systems/mr-accion-mutante/assets/iconos/cat-vehiculo.webp"
+      },
+      "bar1": {
+        "attribute": "salud"
+      },
+      "displayBars": 20
+    },
+    "items": [],
+    "effects": [],
+    "folder": null,
+    "flags": {
+      "mr-accion-mutante": {
+        "clave": "furgoneta-comando"
+      }
+    },
+    "_stats": {
+      "systemId": "mr-accion-mutante",
+      "systemVersion": "1.0.0",
+      "coreVersion": "13",
+      "createdTime": 1762320000000,
+      "modifiedTime": 1762320000000
+    }
+  },
+  {
+    "_id": "dDwgX9jhyDe1R69G",
+    "name": "Lechera blindada de la Madera",
+    "type": "vehiculo",
+    "img": "systems/mr-accion-mutante/assets/iconos/cat-vehiculo.webp",
+    "system": {
+      "subtipo": "terrestre",
+      "precariedad": 4,
+      "lenazoParcial": 3,
+      "lenazoTotal": 6,
+      "salud": {
+        "value": 12,
+        "max": 12,
+        "marcadas": 0
+      },
+      "ocupantes": "1–10",
+      "calidad": 2,
+      "precio": 18000,
+      "flipadas": [
+        "Blindaje antidisturbios (Protección 2)",
+        "Sirena aturdidora"
+      ],
+      "taras": [
+        "Radio conectada a la central"
+      ],
+      "tripulacion": [],
+      "notas": "<p>Furgón policial acorazado de Neobilbao (pág. 85).</p>"
+    },
+    "prototypeToken": {
+      "name": "Lechera blindada de la Madera",
+      "displayName": 20,
+      "actorLink": false,
+      "disposition": 0,
+      "texture": {
+        "src": "systems/mr-accion-mutante/assets/iconos/cat-vehiculo.webp"
+      },
+      "bar1": {
+        "attribute": "salud"
+      },
+      "displayBars": 20
+    },
+    "items": [],
+    "effects": [],
+    "folder": null,
+    "flags": {
+      "mr-accion-mutante": {
+        "clave": "lechera-policial"
+      }
+    },
+    "_stats": {
+      "systemId": "mr-accion-mutante",
+      "systemVersion": "1.0.0",
+      "coreVersion": "13",
+      "createdTime": 1762320000000,
+      "modifiedTime": 1762320000000
+    }
+  },
+  {
+    "_id": "pZB8QuRI12VNPHBv",
+    "name": "Carguero ligero «Fitipaldi IV»",
+    "type": "vehiculo",
+    "img": "systems/mr-accion-mutante/assets/iconos/cat-nave.webp",
+    "system": {
+      "subtipo": "espacial",
+      "precariedad": 5,
+      "lenazoParcial": 2,
+      "lenazoTotal": 4,
+      "salud": {
+        "value": 10,
+        "max": 10,
+        "marcadas": 0
+      },
+      "ocupantes": "1–8",
+      "calidad": 2,
+      "precio": 300000,
+      "flipadas": [
+        "Remolque diésel acoplado",
+        "Bodega frigorífica",
+        "Cañoncito defensivo (daño +1)"
+      ],
+      "taras": [
+        "Olor perpetuo a tocino rancio",
+        "Condensador de refractancia temperamental"
+      ],
+      "tripulacion": [],
+      "notas": "<p>Carguero de segunda mano que ofrece la Lagañas en Sestao para viajar a Axturias (pág. 121 y 188).</p>"
+    },
+    "prototypeToken": {
+      "name": "Carguero ligero «Fitipaldi IV»",
+      "displayName": 20,
+      "actorLink": false,
+      "disposition": 0,
+      "texture": {
+        "src": "systems/mr-accion-mutante/assets/iconos/cat-nave.webp"
+      },
+      "bar1": {
+        "attribute": "salud"
+      },
+      "displayBars": 20
+    },
+    "items": [],
+    "effects": [],
+    "folder": null,
+    "flags": {
+      "mr-accion-mutante": {
+        "clave": "fitipaldi-iv"
+      }
+    },
+    "_stats": {
+      "systemId": "mr-accion-mutante",
+      "systemVersion": "1.0.0",
+      "coreVersion": "13",
+      "createdTime": 1762320000000,
+      "modifiedTime": 1762320000000
+    }
+  },
+  {
+    "_id": "0aaHRHTjP8tH03E9",
+    "name": "Caza espacial interceptor",
+    "type": "vehiculo",
+    "img": "systems/mr-accion-mutante/assets/iconos/cat-nave.webp",
+    "system": {
+      "subtipo": "espacial",
+      "precariedad": 3,
+      "lenazoParcial": 3,
+      "lenazoTotal": 6,
+      "salud": {
+        "value": 8,
+        "max": 8,
+        "marcadas": 0
+      },
+      "ocupantes": "1–2",
+      "calidad": 2,
+      "precio": 500000,
+      "flipadas": [
+        "Cañones láser gemelos (daño +2)",
+        "Propulsores de combate"
+      ],
+      "taras": [
+        "Sin bodega de carga"
+      ],
+      "tripulacion": [],
+      "notas": "<p>Nave de persecución empleada por mercenarios y piratas espaciales (pág. 122).</p>"
+    },
+    "prototypeToken": {
+      "name": "Caza espacial interceptor",
+      "displayName": 20,
+      "actorLink": false,
+      "disposition": 0,
+      "texture": {
+        "src": "systems/mr-accion-mutante/assets/iconos/cat-nave.webp"
+      },
+      "bar1": {
+        "attribute": "salud"
+      },
+      "displayBars": 20
+    },
+    "items": [],
+    "effects": [],
+    "folder": null,
+    "flags": {
+      "mr-accion-mutante": {
+        "clave": "caza-espacial"
+      }
+    },
+    "_stats": {
+      "systemId": "mr-accion-mutante",
+      "systemVersion": "1.0.0",
+      "coreVersion": "13",
+      "createdTime": 1762320000000,
+      "modifiedTime": 1762320000000
+    }
+  },
+  {
+    "_id": "32NilpW1CKIh8M4d",
+    "name": "Fragata recreativa turística",
+    "type": "vehiculo",
+    "img": "systems/mr-accion-mutante/assets/iconos/cat-nave.webp",
+    "system": {
+      "subtipo": "espacial",
+      "precariedad": 6,
+      "lenazoParcial": 2,
+      "lenazoTotal": 4,
+      "salud": {
+        "value": 12,
+        "max": 12,
+        "marcadas": 0
+      },
+      "ocupantes": "2–40",
+      "calidad": 2,
+      "precio": 600000,
+      "flipadas": [
+        "Bodega amplia donde colarse de polizón",
+        "Hilo musical"
+      ],
+      "taras": [
+        "Desarmada",
+        "Llena de chavales de viaje de fin de curso"
+      ],
+      "tripulacion": [],
+      "notas": "<p>Lanzadera comercial de la ruta Tierra–Axturias (pág. 187).</p>"
+    },
+    "prototypeToken": {
+      "name": "Fragata recreativa turística",
+      "displayName": 20,
+      "actorLink": false,
+      "disposition": 0,
+      "texture": {
+        "src": "systems/mr-accion-mutante/assets/iconos/cat-nave.webp"
+      },
+      "bar1": {
+        "attribute": "salud"
+      },
+      "displayBars": 20
+    },
+    "items": [],
+    "effects": [],
+    "folder": null,
+    "flags": {
+      "mr-accion-mutante": {
+        "clave": "fragata-recreativa"
+      }
+    },
+    "_stats": {
+      "systemId": "mr-accion-mutante",
+      "systemVersion": "1.0.0",
+      "coreVersion": "13",
+      "createdTime": 1762320000000,
+      "modifiedTime": 1762320000000
+    }
+  }
+]

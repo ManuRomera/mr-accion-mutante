@@ -1,0 +1,55 @@
+{
+  "TYPES": {
+    "Actor": {
+      "pejota": "Pejota (Mutante)",
+      "penejota": "Penejota / Grupo / Bicho",
+      "comando": "Comando de Acción Mutante",
+      "vehiculo": "Vehículo / Nave Espacial"
+    },
+    "Item": {
+      "arma": "Arma",
+      "explosivo": "Explosivo",
+      "armadura": "Armadura / Protección",
+      "equipo": "Útil / Herramienta",
+      "municion": "Munición",
+      "droga": "Droga / Estimulante",
+      "flipada": "Flipada",
+      "tara": "Tara",
+      "concepto": "Concepto"
+    }
+  },
+  "MRAM": {
+    "Sistema": "MR- Acción Mutante",
+    "Subtitulo": "El Juego de Rol Ranciapocalíptico",
+    "Ineptitudes": {
+      "torpeza": "Torpeza",
+      "debilidad": "Debilidad",
+      "estupidez": "Estupidez",
+      "asocialidad": "Asocialidad"
+    },
+    "Precariedad": "Precariedad",
+    "PF": "Precariedad Física (PF)",
+    "PM": "Precariedad Mental (PM)",
+    "Salud": "Salud",
+    "Puteo": "Puntos de Puteo",
+    "Proteccion": "Protección",
+    "Calidad": "Calidad",
+    "Ecus": "Ecus",
+    "PanelDejota": "Panel del Dejota",
+    "Asistente": "Creador de Pejotas",
+    "Chuleta": "Chuleta de Reglas",
+    "FinSesion": "Fin de Sesión (Caducidad de Puteo)",
+    "Reposo": "Descanso y Curación",
+    "Involucion": "Involucionar Pejota",
+    "Importar": "Importar campaña y escenas al mundo",
+    "ImportarAviso": "¿Quieres importar las 3 aventuras oficiales («Zirimiri», «Mi Pequeño Poni de los Cojones» y «Revelación Mariana»), los 6 pejotas de «Los de Fidelkastro», penejotas, escenas, planos y tablas al mundo? Los pejotas que ya existan en el mundo se respetarán.",
+    "BienvenidaTitulo": "MR- Acción Mutante · ¡A por ellos, que son muchos más y están mazados!",
+    "BienvenidaTexto": "Este mundo está recién creado. ¿Prefieres <b>importar todo al mundo</b> (los 6 pejotas de «Los de Fidelkastro», su Comando, penejotas, vehículos, escenas, mapas, diarios y las 3 aventuras organizadas en carpetas) o <b>dejarlo solo en los compendios</b> para ir sacando lo que necesites?",
+    "ImportarTodo": "Importar todo al mundo",
+    "SoloCompendios": "Dejar solo en los compendios",
+    "Importada": "MR- Acción Mutante · Campaña ranciapocalíptica, escenas y fichas importadas al mundo.",
+    "SoloCompendiosAviso": "MR- Acción Mutante · Contenido disponible en los compendios. Puedes importarlo cuando quieras desde Configuración.",
+    "Actualizar": "MR- Acción Mutante · Nueva versión disponible",
+    "ActualizarAviso": "Se ha instalado la versión {version} de MR- Acción Mutante. ¿Quieres actualizar las escenas, diarios y fichas de la campaña (respetando los pejotas de los jugadores)?"
+  }
+}
