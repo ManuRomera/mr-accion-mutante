@@ -34,8 +34,8 @@ jobs:
 
       - run: npm ci
       - run: npm test
-      - run: npm run check
       - run: npm run build
+      - run: npm run check
 
       - name: Verificar archivos clave en el ZIP
         run: |

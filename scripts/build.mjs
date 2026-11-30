@@ -90,6 +90,7 @@ const INCLUIR = [
   "mr-accion-mutante.mjs",
   "module",
   "styles",
+  "templates",
   "lang",
   "packs",
   "assets",
