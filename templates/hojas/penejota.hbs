@@ -1,0 +1,68 @@
+<div class="am-hoja am-penejota">
+  <header class="am-cabecera">
+    <div class="am-retrato" data-action="retrato" data-tooltip="Encuadrar el retrato"><img src="{{actor.img}}" alt="{{actor.name}}" data-retrato="{{actor.id}}"></div>
+    <div class="am-ident">
+      <textarea class="am-nombre" name="name" rows="1" aria-label="Nombre">{{actor.name}}</textarea>
+      <label><span class="am-etiqueta">Cita</span><input class="am-linea" type="text" name="system.cita" value="{{system.cita}}" placeholder="Algo que diría este penejota"></label>
+      <div class="am-ident-fila">
+        <label class="am-inep-marca" style="color:#d8cfc1"><input class="am-casilla" type="checkbox" name="system.grupo" {{checked system.grupo}} style="border-color:#f2eee4"> Grupo (cada punto de daño, uno que cae)</label>
+        {{#if system.pagina}}<span class="am-etiqueta">Manual, pág. {{system.pagina}}</span>{{/if}}
+      </div>
+    </div>
+    <div class="am-contadores">
+      <div class="am-chapa am-negra" data-tooltip="Bonus de puteo: el dejota lo suma a su reserva, solo para putear con este penejota">
+        <span class="am-chapa-etq">Puteo</span><input class="am-chapa-input" type="number" name="system.puteo" value="{{system.puteo}}" min="0" max="10" aria-label="Bonus de puteo"><span class="am-chapa-etq">bonus</span>
+      </div>
+    </div>
+  </header>
+  <div class="am-cuerpo">
+    <div class="am-seccion">
+      <h2 class="am-banda"><i class="fa-solid fa-skull-crossbones" inert></i> Como amenaza<span class="am-banda-extra">el dejota no tira: los pejotas chequean contra su P</span></h2>
+      <div class="am-precariedades">
+        {{#each precs}}
+        <div class="am-prec">
+          <div class="am-prec-num"><input type="number" name="system.{{clave}}.valor" value="{{valor}}" min="1" max="10" aria-label="{{titulo}}"></div>
+          <div class="am-prec-titulo">{{titulo}}</div>
+          <div class="am-prec-grado">{{grado}}</div>
+          <div class="am-prec-dano">Daño parcial <input class="am-numero" type="number" name="system.{{clave}}.parcial" value="{{parcial}}" min="0"> total <input class="am-numero" type="number" name="system.{{clave}}.total" value="{{total}}" min="0"></div>
+          <div class="am-fila-botones"><button type="button" class="am-boton am-mini" data-action="contra" data-prec="{{clave}}" data-tooltip="Un pejota (el tuyo o el seleccionado) hace un chequeo contra esta P"><i class="fa-solid fa-dice-d10" inert></i><span>Chequeo de un pejota contra {{corto}}</span></button></div>
+        </div>
+        {{/each}}
+      </div>
+      {{#if system.tarasMarcadas}}<div class="am-estado-aviso"><i class="fa-solid fa-biohazard" inert></i> {{system.tarasMarcadas}} tara(s) marcada(s): +{{system.bonoTaras}} a su P hasta que acabe su próxima acción.
+        <button type="button" class="am-boton am-mini am-claro" data-action="limpiarTaras" style="margin-left:auto;color:#fff;box-shadow:inset 0 0 0 2px #fff"><span>Ya ha actuado</span></button></div>{{/if}}
+      {{#if system.defensaTotal}}<div class="am-estado-aviso"><i class="fa-solid fa-shield" inert></i> Solo se defiende: –2 a su P, pero no puede afectar a los pejotas de otro modo.</div>{{/if}}
+    </div>
+    <div class="am-dos-columnas">
+      <div class="am-seccion">
+        <h2 class="am-banda"><i class="fa-solid fa-biohazard" inert></i> Taras<span class="am-banda-extra">1 de puteo: +2 a su P (+1 por cada otra)</span></h2>
+        <div class="am-chips">
+          {{#each system.taras}}<span class="am-chip am-tara"><button type="button" class="am-icono-boton" data-action="marcarTara" data-tooltip="Marcar (el puteo pasa al dejota)"><i class="fa-solid fa-crosshairs" inert></i></button>{{this}}<button type="button" class="am-icono-boton" data-action="quitarTexto" data-lista="system.taras" data-indice="{{@index}}" aria-label="Quitar"><i class="fa-solid fa-xmark" inert></i></button></span>{{/each}}
+          {{#each system.tarasTemporales}}<span class="am-chip am-tara am-temporal"><button type="button" class="am-icono-boton" data-action="marcarTara" data-tooltip="Marcar"><i class="fa-solid fa-crosshairs" inert></i></button>{{this}}<button type="button" class="am-icono-boton" data-action="quitarTexto" data-lista="system.tarasTemporales" data-indice="{{@index}}" aria-label="Quitar"><i class="fa-solid fa-xmark" inert></i></button></span>{{/each}}
+          <span class="am-chip-nuevo"><input class="am-linea" type="text" name="nuevo.tara" data-nuevo="system.taras" placeholder="+ tara permanente"></span>
+          <span class="am-chip-nuevo"><input class="am-linea" type="text" name="nuevo.temporal" data-nuevo="system.tarasTemporales" data-max="2" placeholder="+ tara temporal (máx. 2)"></span>
+        </div>
+        <h2 class="am-banda" style="margin-top:.8rem"><i class="fa-solid fa-bolt" inert></i> Flipadas<span class="am-banda-extra">empeoran la tirada del pejota</span></h2>
+        <div class="am-chips">
+          {{#each system.flipadas}}<span class="am-chip">{{this}}<button type="button" class="am-icono-boton" data-action="quitarTexto" data-lista="system.flipadas" data-indice="{{@index}}" aria-label="Quitar"><i class="fa-solid fa-xmark" inert></i></button></span>{{/each}}
+          <span class="am-chip-nuevo"><input class="am-linea" type="text" name="nuevo.flipada" data-nuevo="system.flipadas" placeholder="+ flipada"></span>
+        </div>
+      </div>
+      <div class="am-seccion">
+        <h2 class="am-banda"><i class="fa-solid fa-heart-crack" inert></i> {{#if system.grupo}}Miembros{{else}}Salud{{/if}}<span class="am-banda-extra">{{system.saludRestante}}/{{system.salud.max}}</span></h2>
+        <div class="am-casillas">{{#each salud}}<button type="button" class="am-caja {{#if marcada}}am-marcada{{/if}}" data-action="saludPnj" data-n="{{n}}" aria-label="Casilla {{n}}"></button>{{/each}}</div>
+        <div class="am-mini-datos" style="margin-top:.5rem">
+          <label><span class="am-etiqueta">Casillas</span><input class="am-numero" type="number" name="system.salud.max" value="{{system.salud.max}}" min="1"></label>
+          <label><span class="am-etiqueta">Protección</span><input class="am-numero" type="number" name="system.proteccion" value="{{system.proteccion}}" min="0"></label>
+          <label class="am-inep-marca"><input class="am-casilla" type="checkbox" name="system.defensaTotal" {{checked system.defensaTotal}}> Solo se defiende</label>
+        </div>
+        {{#if system.kaput}}<div class="am-estado-aviso"><i class="fa-solid fa-skull" inert></i> {{#if system.grupo}}Todo el grupo ha caído.{{else}}Fuera de combate.{{/if}}</div>
+        {{else if mitad}}<div class="am-estado-aviso"><i class="fa-solid fa-person-running" inert></i> Han caído más de la mitad: lo normal es que el grupo se pire.</div>{{/if}}
+      </div>
+    </div>
+    <div class="am-seccion">
+      <h2 class="am-banda"><i class="fa-solid fa-pen" inert></i> Notas del dejota</h2>
+      {{#if editable}}<prose-mirror name="system.notas" value="{{system.notas}}" toggled>{{{notas}}}</prose-mirror>{{else}}<div class="am-prosa">{{{notas}}}</div>{{/if}}
+    </div>
+  </div>
+</div>

@@ -19,7 +19,7 @@ import {
   aplicarInvolucion
 } from "../module/reglas.mjs";
 
-test("Tabla de Amenazas y daño parcial/total según Precariedad (pág. 20 y 204)", () => {
+test("Tabla de Amenazas y daño parcial/total según Precariedad", () => {
   // P 9-10: Insignificante (0 / 1)
   assert.equal(infoAmenaza(9).grado, "Insignificante");
   assert.equal(infoAmenaza(9).parcial, 0);
@@ -46,14 +46,14 @@ test("Tabla de Amenazas y daño parcial/total según Precariedad (pág. 20 y 204
   assert.equal(infoAmenaza(1).total, 8);
 });
 
-test("Bonificador a la Precariedad por Taras de Penejota (pág. 34)", () => {
+test("Bonificador a la Precariedad por Taras de Penejota", () => {
   assert.equal(bonificadorTarasPnj(0), 0);
   assert.equal(bonificadorTarasPnj(1), 2);
   assert.equal(bonificadorTarasPnj(2), 3);
   assert.equal(bonificadorTarasPnj(3), 4);
 });
 
-test("Cálculo de Precariedad: P efectiva fluctúa pero daño base permanece en P inicial (pág. 25)", () => {
+test("Cálculo de Precariedad: P efectiva fluctúa pero daño base permanece en P inicial", () => {
   const res = calcularPrecariedad({
     precariedadBase: 5, // Arriesgada -> daño 2 / 4
     ineptitud: "torpeza",
@@ -68,7 +68,7 @@ test("Cálculo de Precariedad: P efectiva fluctúa pero daño base permanece en 
   assert.equal(res.danoTotalBase, 4);
 });
 
-test("Lectura del d100 y Cero a la izquierda (pág. 21)", () => {
+test("Lectura del d100 y Cero a la izquierda", () => {
   // 00 = 100% («¡A cien!»), valorUnidades = 10
   const cien = interpretarDados(0, 0);
   assert.equal(cien.porcentaje, 100);
@@ -88,7 +88,7 @@ test("Lectura del d100 y Cero a la izquierda (pág. 21)", () => {
   assert.equal(setenta.valorUnidades, 10);
 });
 
-test("Evaluación de chequeo y Movidas Generales (págs. 22 y 61–63)", () => {
+test("Evaluación de chequeo y Movidas Generales", () => {
   // Ineptitud 50%, Precariedad efectiva 6 (P base 6 -> daño 1/3):
   // Para superar Ineptitud hay que sacar > 50%. Para superar Amenaza hay que sacar unidades <= P (6).
 
@@ -146,11 +146,11 @@ test("Evaluación de chequeo y Movidas Generales (págs. 22 y 61–63)", () => {
   });
   assert.equal(desastre.resultado, "desastre");
   assert.equal(desastre.marcaInvolucion, true);
-  assert.equal(desastre.danoRecibido, 4);
-  assert.equal(desastre.exigeTaraOCalidad, true);
+  assert.equal(desastre.danoRecibido, 2); // en combate, daño parcial de una amenaza cercana
+  assert.equal(desastre.taraFija, "Desorientado");
 });
 
-test("Darle la vuelta a la tortilla y Tercer dado (pág. 28)", () => {
+test("Darle la vuelta a la tortilla y Tercer dado", () => {
   // 28 invertido pasa a 82
   const inv = vueltaALaTortilla(2, 8);
   assert.equal(inv.porcentaje, 82);
@@ -170,7 +170,7 @@ test("Darle la vuelta a la tortilla y Tercer dado (pág. 28)", () => {
   assert.equal(mejor.evaluacion.resultado, "exito");
 });
 
-test("Salud de Pejota, Convalidación por Tara temporal y Reposo (págs. 66–69)", () => {
+test("Salud de Pejota, Convalidación por Tara temporal y Reposo", () => {
   // Recibir 7 de daño con Protección 1 -> 6 neto: llena 5 Leves y 1 Grave
   const d1 = aplicarDanoPejota({ leve: { actual: 0, max: 5 }, grave: { actual: 0, max: 4 }, critico: { actual: 0, max: 3 } }, 7, 1);
   assert.equal(d1.danoNeto, 6);
@@ -187,10 +187,10 @@ test("Salud de Pejota, Convalidación por Tara temporal y Reposo (págs. 66–69
   });
   assert.equal(conv.ok, true);
   assert.equal(conv.convertidaAPermanente, "Cojera");
-  assert.equal(conv.tarasTemporales.length, 3);
+  assert.equal(conv.tarasTemporales.length, 2);
   assert.equal(conv.tarasPermanentes.length, 2);
 
-  // Reposo por horas: al recuperar la última casilla de daño Grave, borra automáticamente todo el daño Leve (pág. 69)
+  // Reposo por horas: al recuperar la última casilla de daño Grave, borra automáticamente todo el daño Leve
   const rep = aplicarReposo({
     salud: d1.salud,
     tarasTemporales: [],
@@ -213,18 +213,18 @@ test("Inventario, Calidad de equipo, Caducidad de Puteo, Iniciativa e Involució
   assert.equal(inv.tieneMacuto, true);
   assert.equal(inv.penalizacionTorpeza, -1);
 
-  // Precio por calidad (pág. 75): Calidad 1 = x0.5, Calidad 2 = x1, Calidad 3 = x2
+  // Precio por calidad: Calidad 1 = x0.5, Calidad 2 = x1, Calidad 3 = x2
   assert.equal(calcularPrecioPorCalidad(100, 1), 50);
   assert.equal(calcularPrecioPorCalidad(100, 2), 100);
   assert.equal(calcularPrecioPorCalidad(100, 3), 200);
 
-  // Caducidad de Puteo (pág. 35): límite = numPejotas + 1; el exceso pasa al Dejota en la siguiente sesión
+  // Caducidad de Puteo: límite = numPejotas + 1; el exceso pasa al Dejota en la siguiente sesión
   const cad = calcularCaducidadPuteo({ puteosActualesPejotas: [3, 2, 2], numPejotas: 3 });
   assert.equal(cad.limite, 4);
   assert.equal(cad.excesoParaDejota, 3);
   assert.equal(cad.puteoDejotaProximaSesion, 6);
 
-  // Iniciativa (pág. 65): actúa antes el valor MÁS BAJO; empate favorece a Penejota y luego a menor % de Torpeza
+  // Iniciativa: actúa antes el valor MÁS BAJO; empate favorece a Penejota y luego a menor % de Torpeza
   const cola = ordenarColaIniciativa([
     { id: "lento", iniciativa: 8, tipo: "pejota", torpeza: 40 },
     { id: "rapido", iniciativa: 2, tipo: "pejota", torpeza: 60 },
@@ -233,7 +233,7 @@ test("Inventario, Calidad de equipo, Caducidad de Puteo, Iniciativa e Involució
   ]);
   assert.deepEqual(cola.map(c => c.id), ["rapido", "empatePNJ", "empatePJ", "lento"]);
 
-  // Involución (pág. 36): con las 4 marcas de Cero a la izquierda, sube +5% una ineptitud (<90%) y limpia marcas
+  // Involución: con las 4 marcas de Cero a la izquierda, sube +5% una ineptitud (<90%) y limpia marcas
   const invol = aplicarInvolucion({
     ineptitudes: { torpeza: 55, debilidad: 50, estupidez: 45, asocialidad: 40 },
     marcasInvolucion: { torpeza: true, debilidad: true, estupidez: true, asocialidad: true },

@@ -1,1604 +1,1097 @@
 [
-  {
-    "_id": "5ENQ0vDkLXl2rYHB",
-    "name": "Fidel",
-    "type": "pejota",
-    "img": "systems/mr-accion-mutante/assets/retratos/fidel.webp",
-    "system": {
-      "mote": "Fidelkastro",
-      "concepto": "Exconvicto vengativo y líder revolucionario",
-      "cita": "¡La revolución no se televisa, se dispara en toda la jeta!",
-      "lugarNacimiento": "Barakaldo",
-      "residencia": "Piso franco en Rekalde (Neobilbao)",
-      "quieresCargarte": "A la familia Orujo y al juez que nos metió en Basauri",
-      "jugariasPellejo": "Por mis muchachos del comando",
-      "funcionComando": "Líder indiscutible y estratega",
-      "ineptitudes": {
-        "torpeza": 50,
-        "debilidad": 45,
-        "estupidez": 55,
-        "asocialidad": 45
-      },
-      "marcasInvolucion": {
-        "torpeza": false,
-        "debilidad": false,
-        "estupidez": false,
-        "asocialidad": false
-      },
-      "flipadas": {
-        "torpeza": [
-          "Disparar con el puro en la boca"
-        ],
-        "debilidad": [
-          "Pelea sucia de patio de cárcel"
-        ],
-        "estupidez": [
-          "Planificar golpes y fugas"
-        ],
-        "asocialidad": [
-          "Arenga revolucionaria",
-          "Mirada de psicópata"
-        ]
-      },
-      "tarasPermanentes": [
-        "Tuerto",
-        "Obsesión con el Comandante"
-      ],
-      "tarasTemporales": [],
-      "salud": {
-        "value": 13,
-        "max": 13,
-        "leve": {
-          "actual": 0,
-          "max": 5
-        },
-        "grave": {
-          "actual": 0,
-          "max": 5
-        },
-        "critico": {
-          "actual": 0,
-          "max": 3
-        },
-        "estabilizado": true
-      },
-      "puteo": {
-        "value": 1,
-        "max": 1
-      },
-      "proteccion": {
-        "actual": 1,
-        "max": 1,
-        "cobertura": 0
-      },
-      "pasta": 1200,
-      "oportunidadUps": false,
-      "bonoACien3d10": false,
-      "extras": [
-        "Reducir un 5 % Asocialidad",
-        "Salud adicional (+1 Grave)"
-      ],
-      "biografia": "<p>Fundador y cabecilla de «Los de Fidelkastro». Acaba de salir del penal de Basauri con sus compañeros y unos viejos planos de la mansión Orujo bajo el brazo.</p>",
-      "notas": ""
-    },
-    "prototypeToken": {
-      "name": "Fidelkastro",
-      "displayName": 40,
-      "actorLink": true,
-      "disposition": 1,
-      "texture": {
-        "src": "systems/mr-accion-mutante/assets/tokens/fidel.webp"
-      },
-      "bar1": {
-        "attribute": "salud"
-      },
-      "bar2": {
-        "attribute": "puteo"
-      },
-      "displayBars": 40
-    },
-    "items": [
-      {
-        "_id": "crhNutXiwel8qE9h",
-        "name": "Pistola semiautomática",
-        "type": "arma",
-        "img": "systems/mr-accion-mutante/assets/iconos/cat-arma-fuego.webp",
-        "system": {
-          "calidad": 2,
-          "espacios": 1,
-          "precio": 400,
-          "cantidad": 1,
-          "ubicacion": "encima",
-          "tara": "",
-          "flipada": "",
-          "descripcion": "Arma corta fiable de 9 mm. Daño 2, Recarga 3.",
-          "subtipo": "distancia",
-          "ineptitud": "torpeza",
-          "dano": 2,
-          "recarga": 3,
-          "recargaActual": 3
-        },
-        "effects": [],
-        "folder": null,
-        "flags": {
-          "mr-accion-mutante": {
-            "clave": "pistola-estandar"
-          }
-        },
-        "_stats": {
-          "systemId": "mr-accion-mutante",
-          "systemVersion": "1.0.0",
-          "coreVersion": "13",
-          "createdTime": 1762320000000,
-          "modifiedTime": 1762320000000
-        }
-      },
-      {
-        "_id": "2ZyGHXPlvaq0MoXc",
-        "name": "Machete / Hacha de carnicero",
-        "type": "arma",
-        "img": "systems/mr-accion-mutante/assets/iconos/cat-arma-cuerpo.webp",
-        "system": {
-          "calidad": 2,
-          "espacios": 2,
-          "precio": 200,
-          "cantidad": 1,
-          "ubicacion": "encima",
-          "tara": "",
-          "flipada": "",
-          "descripcion": "Hoja pesada para despiezar opresores. Daño +2 (total 3 en cuerpo a cuerpo).",
-          "subtipo": "cuerpo",
-          "ineptitud": "debilidad",
-          "dano": 2,
-          "recarga": 0,
-          "recargaActual": 0
-        },
-        "effects": [],
-        "folder": null,
-        "flags": {
-          "mr-accion-mutante": {
-            "clave": "machete-hacha"
-          }
-        },
-        "_stats": {
-          "systemId": "mr-accion-mutante",
-          "systemVersion": "1.0.0",
-          "coreVersion": "13",
-          "createdTime": 1762320000000,
-          "modifiedTime": 1762320000000
-        }
-      },
-      {
-        "_id": "zW3Vh11Jq5MIiHh4",
-        "name": "Chupa de cuero con tachuelas (Ligera)",
-        "type": "armadura",
-        "img": "systems/mr-accion-mutante/assets/iconos/cat-armadura.webp",
-        "system": {
-          "calidad": 2,
-          "espacios": 1,
-          "precio": 200,
-          "cantidad": 1,
-          "ubicacion": "encima",
-          "tara": "",
-          "flipada": "",
-          "descripcion": "Protección 1.",
-          "proteccion": 1,
-          "proteccionMax": 1,
-          "equipada": true
-        },
-        "effects": [],
-        "folder": null,
-        "flags": {
-          "mr-accion-mutante": {
-            "clave": "chupa-cuero"
-          }
-        },
-        "_stats": {
-          "systemId": "mr-accion-mutante",
-          "systemVersion": "1.0.0",
-          "coreVersion": "13",
-          "createdTime": 1762320000000,
-          "modifiedTime": 1762320000000
-        }
-      },
-      {
-        "_id": "7pGX9vGFzjjt5O3z",
-        "name": "Cargador de munición ligera (Pistola / Subfusil)",
-        "type": "municion",
-        "img": "systems/mr-accion-mutante/assets/iconos/cat-municion.webp",
-        "system": {
-          "calidad": 2,
-          "espacios": 1,
-          "precio": 40,
-          "cantidad": 1,
-          "ubicacion": "encima",
-          "tara": "",
-          "flipada": "",
-          "descripcion": "3 recargas.",
-          "usos": 3,
-          "usosMax": 3,
-          "calibre": "ligera"
-        },
-        "effects": [],
-        "folder": null,
-        "flags": {
-          "mr-accion-mutante": {
-            "clave": "municion-ligera"
-          }
-        },
-        "_stats": {
-          "systemId": "mr-accion-mutante",
-          "systemVersion": "1.0.0",
-          "coreVersion": "13",
-          "createdTime": 1762320000000,
-          "modifiedTime": 1762320000000
-        }
-      }
+ {
+  "_id": "jHBPesEBPycxExnv",
+  "name": "Los de Fidelkastro",
+  "type": "Actor",
+  "sorting": "m",
+  "sort": 1,
+  "color": "#b3191f",
+  "folder": null,
+  "flags": {},
+  "description": "",
+  "_carpeta": true
+ },
+ {
+  "_id": "tOm9V2LaTa0eYhee",
+  "name": "Fidelkastro",
+  "type": "pejota",
+  "img": "systems/mr-accion-mutante/assets/retratos/fidelkastro.webp",
+  "system": {
+   "mote": "Fidelkastro",
+   "nombreReal": "Gregorio Aldeiturriaga",
+   "concepto": "Guerrillero de la Causa (líder del comando)",
+   "cita": "De verdad que lo siento, hombre. No veníamos aquí a hacer daño. Deja que te cuente…",
+   "lugarNacimiento": "San Sebastián",
+   "residencia": "",
+   "quieresCargarte": "El Imperio Orujo",
+   "jugariasPellejo": "Los líderes de Acción Mutante",
+   "ineptitudes": {
+    "torpeza": 30,
+    "debilidad": 55,
+    "estupidez": 73,
+    "asocialidad": 42
+   },
+   "flipadas": {
+    "torpeza": [
+     "Disparar a las piernas"
     ],
-    "effects": [],
-    "folder": null,
-    "flags": {
-      "mr-accion-mutante": {
-        "clave": "fidel",
-        "tipo": "pj",
-        "figura": "systems/mr-accion-mutante/assets/figuras/fidel.webp"
-      }
-    },
-    "_stats": {
-      "systemId": "mr-accion-mutante",
-      "systemVersion": "1.0.0",
-      "coreVersion": "13",
-      "createdTime": 1762320000000,
-      "modifiedTime": 1762320000000
-    }
-  },
-  {
-    "_id": "TuN3G2SMPs7QNCWg",
-    "name": "Jennifer López de Heredia",
-    "type": "pejota",
-    "img": "systems/mr-accion-mutante/assets/retratos/la-jenny.webp",
-    "system": {
-      "mote": "La Jenny",
-      "concepto": "Gladiadora punki y macarra de barrio",
-      "cita": "¿Me estás mirando el chándal o quieres que te arranque la tráquea?",
-      "lugarNacimiento": "Santutxu",
-      "residencia": "Gimnasio abandonado en Rekalde",
-      "quieresCargarte": "A los promotores pijos de la Arena Sangrienta",
-      "jugariasPellejo": "Por mi moto y por Fidel",
-      "funcionComando": "Músculo de choque y conductora",
-      "ineptitudes": {
-        "torpeza": 40,
-        "debilidad": 35,
-        "estupidez": 65,
-        "asocialidad": 55
-      },
-      "marcasInvolucion": {
-        "torpeza": false,
-        "debilidad": false,
-        "estupidez": false,
-        "asocialidad": false
-      },
-      "flipadas": {
-        "torpeza": [
-          "Conducir motos y furgonetas a lo loco"
-        ],
-        "debilidad": [
-          "Mamporro de campeonato",
-          "Aguantar de pie sangrando"
-        ],
-        "estupidez": [
-          "Trucos sucios de la Arena Sangrienta"
-        ],
-        "asocialidad": [
-          "Intimidar escupiendo al suelo"
-        ]
-      },
-      "tarasPermanentes": [
-        "Mal perder explosivo",
-        "Cicatrices de la Arena"
-      ],
-      "tarasTemporales": [],
-      "salud": {
-        "value": 13,
-        "max": 13,
-        "leve": {
-          "actual": 0,
-          "max": 5
-        },
-        "grave": {
-          "actual": 0,
-          "max": 5
-        },
-        "critico": {
-          "actual": 0,
-          "max": 3
-        },
-        "estabilizado": true
-      },
-      "puteo": {
-        "value": 1,
-        "max": 1
-      },
-      "proteccion": {
-        "actual": 2,
-        "max": 2,
-        "cobertura": 0
-      },
-      "pasta": 900,
-      "oportunidadUps": false,
-      "bonoACien3d10": false,
-      "extras": [
-        "Reducir un 5 % Debilidad",
-        "Salud adicional (+1 Grave)"
-      ],
-      "biografia": "<p>Exluchadora de la Arena Sangrienta de Neobilbao. Reparte estopa primero y ni siquiera pregunta después.</p>",
-      "notas": ""
-    },
-    "prototypeToken": {
-      "name": "La Jenny",
-      "displayName": 40,
-      "actorLink": true,
-      "disposition": 1,
-      "texture": {
-        "src": "systems/mr-accion-mutante/assets/tokens/la-jenny.webp"
-      },
-      "bar1": {
-        "attribute": "salud"
-      },
-      "bar2": {
-        "attribute": "puteo"
-      },
-      "displayBars": 40
-    },
-    "items": [
-      {
-        "_id": "BjUzFloKy0pcrGDu",
-        "name": "Escopeta recortada",
-        "type": "arma",
-        "img": "systems/mr-accion-mutante/assets/iconos/cat-arma-fuego.webp",
-        "system": {
-          "calidad": 2,
-          "espacios": 2,
-          "precio": 500,
-          "cantidad": 1,
-          "ubicacion": "encima",
-          "tara": "",
-          "flipada": "Disparo a bocajarro",
-          "descripcion": "Causa estragos a corta distancia. Daño 3, Recarga 1.",
-          "subtipo": "distancia",
-          "ineptitud": "torpeza",
-          "dano": 3,
-          "recarga": 1,
-          "recargaActual": 1
-        },
-        "effects": [],
-        "folder": null,
-        "flags": {
-          "mr-accion-mutante": {
-            "clave": "escopeta-recortada"
-          }
-        },
-        "_stats": {
-          "systemId": "mr-accion-mutante",
-          "systemVersion": "1.0.0",
-          "coreVersion": "13",
-          "createdTime": 1762320000000,
-          "modifiedTime": 1762320000000
-        }
-      },
-      {
-        "_id": "pl0luVc2NyMPRHrk",
-        "name": "Puño americano / Porra",
-        "type": "arma",
-        "img": "systems/mr-accion-mutante/assets/iconos/cat-arma-cuerpo.webp",
-        "system": {
-          "calidad": 2,
-          "espacios": 1,
-          "precio": 80,
-          "cantidad": 1,
-          "ubicacion": "encima",
-          "tara": "",
-          "flipada": "",
-          "descripcion": "Contundente y callejero. Daño +1 (total 2 en cuerpo a cuerpo).",
-          "subtipo": "cuerpo",
-          "ineptitud": "debilidad",
-          "dano": 1,
-          "recarga": 0,
-          "recargaActual": 0
-        },
-        "effects": [],
-        "folder": null,
-        "flags": {
-          "mr-accion-mutante": {
-            "clave": "puno-americano"
-          }
-        },
-        "_stats": {
-          "systemId": "mr-accion-mutante",
-          "systemVersion": "1.0.0",
-          "coreVersion": "13",
-          "createdTime": 1762320000000,
-          "modifiedTime": 1762320000000
-        }
-      },
-      {
-        "_id": "F4uRjlWBo2nuvv7g",
-        "name": "Chaleco antibalas / Armadura de gladiador (Media)",
-        "type": "armadura",
-        "img": "systems/mr-accion-mutante/assets/iconos/cat-armadura.webp",
-        "system": {
-          "calidad": 2,
-          "espacios": 2,
-          "precio": 600,
-          "cantidad": 1,
-          "ubicacion": "encima",
-          "tara": "",
-          "flipada": "",
-          "descripcion": "Protección 2.",
-          "proteccion": 2,
-          "proteccionMax": 2,
-          "equipada": true
-        },
-        "effects": [],
-        "folder": null,
-        "flags": {
-          "mr-accion-mutante": {
-            "clave": "chaleco-antibalas"
-          }
-        },
-        "_stats": {
-          "systemId": "mr-accion-mutante",
-          "systemVersion": "1.0.0",
-          "coreVersion": "13",
-          "createdTime": 1762320000000,
-          "modifiedTime": 1762320000000
-        }
-      },
-      {
-        "_id": "Jh0CJdypYXONZILl",
-        "name": "Caja de cartuchos de posta (Escopeta)",
-        "type": "municion",
-        "img": "systems/mr-accion-mutante/assets/iconos/cat-municion.webp",
-        "system": {
-          "calidad": 2,
-          "espacios": 1,
-          "precio": 50,
-          "cantidad": 1,
-          "ubicacion": "encima",
-          "tara": "",
-          "flipada": "",
-          "descripcion": "3 recargas.",
-          "usos": 3,
-          "usosMax": 3,
-          "calibre": "escopeta"
-        },
-        "effects": [],
-        "folder": null,
-        "flags": {
-          "mr-accion-mutante": {
-            "clave": "cartuchos-escopeta"
-          }
-        },
-        "_stats": {
-          "systemId": "mr-accion-mutante",
-          "systemVersion": "1.0.0",
-          "coreVersion": "13",
-          "createdTime": 1762320000000,
-          "modifiedTime": 1762320000000
-        }
-      }
+    "debilidad": [
+     "Aguantar el sueño"
     ],
-    "effects": [],
-    "folder": null,
-    "flags": {
-      "mr-accion-mutante": {
-        "clave": "la-jenny",
-        "tipo": "pj",
-        "figura": "systems/mr-accion-mutante/assets/figuras/la-jenny.webp"
-      }
-    },
-    "_stats": {
-      "systemId": "mr-accion-mutante",
-      "systemVersion": "1.0.0",
-      "coreVersion": "13",
-      "createdTime": 1762320000000,
-      "modifiedTime": 1762320000000
-    }
-  },
-  {
-    "_id": "pyqrDUkVeSRRtHl6",
-    "name": "Mbaka Fataki",
-    "type": "pejota",
-    "img": "systems/mr-accion-mutante/assets/retratos/mbaka-fataki.webp",
-    "system": {
-      "mote": "El Pum",
-      "concepto": "Artificiero chalado y activista radical",
-      "cita": "¡Si no huele a amonal por la mañana, no es un buen día!",
-      "lugarNacimiento": "Suburbios de Eurovegas",
-      "residencia": "Sótano lleno de cables en Rekalde",
-      "quieresCargarte": "Cualquier edificio de más de tres plantas donde vivan pijos",
-      "jugariasPellejo": "Por una buena explosión en hora punta",
-      "funcionComando": "Experto en explosivos y demoliciones",
-      "ineptitudes": {
-        "torpeza": 45,
-        "debilidad": 55,
-        "estupidez": 40,
-        "asocialidad": 55
-      },
-      "marcasInvolucion": {
-        "torpeza": false,
-        "debilidad": false,
-        "estupidez": false,
-        "asocialidad": false
-      },
-      "flipadas": {
-        "torpeza": [
-          "Implante Acelerón (anticipación en iniciativa)",
-          "Lanzar granadas al hueco exacto"
-        ],
-        "debilidad": [
-          "Soportar ondas expansivas"
-        ],
-        "estupidez": [
-          "Fabricar y manipular explosivos",
-          "Sabotear sistemas eléctricos"
-        ],
-        "asocialidad": [
-          "Risa desquiciada"
-        ]
-      },
-      "tarasPermanentes": [
-        "Sordo de un oído por los petardazos",
-        "Dedos chamuscados"
-      ],
-      "tarasTemporales": [],
-      "salud": {
-        "value": 12,
-        "max": 12,
-        "leve": {
-          "actual": 0,
-          "max": 5
-        },
-        "grave": {
-          "actual": 0,
-          "max": 4
-        },
-        "critico": {
-          "actual": 0,
-          "max": 3
-        },
-        "estabilizado": true
-      },
-      "puteo": {
-        "value": 1,
-        "max": 1
-      },
-      "proteccion": {
-        "actual": 1,
-        "max": 1,
-        "cobertura": 0
-      },
-      "pasta": 1100,
-      "oportunidadUps": false,
-      "bonoACien3d10": false,
-      "extras": [
-        "Reducir un 5 % Estupidez",
-        "Material a elegir (Explosivos)"
-      ],
-      "biografia": "<p>Artificiero oficial de «Los de Fidelkastro». Siempre lleva encima suficientes petardos como para poner en órbita medio barrio.</p>",
-      "notas": ""
-    },
-    "prototypeToken": {
-      "name": "El Pum",
-      "displayName": 40,
-      "actorLink": true,
-      "disposition": 1,
-      "texture": {
-        "src": "systems/mr-accion-mutante/assets/tokens/mbaka-fataki.webp"
-      },
-      "bar1": {
-        "attribute": "salud"
-      },
-      "bar2": {
-        "attribute": "puteo"
-      },
-      "displayBars": 40
-    },
-    "items": [
-      {
-        "_id": "crDSPNQJxmfLjltg",
-        "name": "Pistola precaria / Pipeta casera",
-        "type": "arma",
-        "img": "systems/mr-accion-mutante/assets/iconos/cat-arma-fuego.webp",
-        "system": {
-          "calidad": 1,
-          "espacios": 1,
-          "precio": 150,
-          "cantidad": 1,
-          "ubicacion": "encima",
-          "tara": "Se encasquilla al mirarla",
-          "flipada": "",
-          "descripcion": "Arma de fuego barata de fabricación casera. Daño 1, Recarga 2.",
-          "subtipo": "distancia",
-          "ineptitud": "torpeza",
-          "dano": 1,
-          "recarga": 2,
-          "recargaActual": 2
-        },
-        "effects": [],
-        "folder": null,
-        "flags": {
-          "mr-accion-mutante": {
-            "clave": "pistola-precaria"
-          }
-        },
-        "_stats": {
-          "systemId": "mr-accion-mutante",
-          "systemVersion": "1.0.0",
-          "coreVersion": "13",
-          "createdTime": 1762320000000,
-          "modifiedTime": 1762320000000
-        }
-      },
-      {
-        "_id": "HAEo9lQAh4cooNa7",
-        "name": "Granada de mano / Dinamita (Medio)",
-        "type": "explosivo",
-        "img": "systems/mr-accion-mutante/assets/iconos/cat-explosivo.webp",
-        "system": {
-          "calidad": 2,
-          "espacios": 1,
-          "precio": 250,
-          "cantidad": 1,
-          "ubicacion": "encima",
-          "tara": "",
-          "flipada": "",
-          "descripcion": "Estabilidad 6 · Daño 3/5.",
-          "potencia": "medio",
-          "estabilidad": 6,
-          "danoParcial": 3,
-          "danoTotal": 5
-        },
-        "effects": [],
-        "folder": null,
-        "flags": {
-          "mr-accion-mutante": {
-            "clave": "granada-fragmentacion"
-          }
-        },
-        "_stats": {
-          "systemId": "mr-accion-mutante",
-          "systemVersion": "1.0.0",
-          "coreVersion": "13",
-          "createdTime": 1762320000000,
-          "modifiedTime": 1762320000000
-        }
-      },
-      {
-        "_id": "fWgBE5BrfMTUY60B",
-        "name": "Carga de amonal / C4 (Pesado)",
-        "type": "explosivo",
-        "img": "systems/mr-accion-mutante/assets/iconos/cat-explosivo.webp",
-        "system": {
-          "calidad": 2,
-          "espacios": 2,
-          "precio": 600,
-          "cantidad": 1,
-          "ubicacion": "macuto",
-          "tara": "",
-          "flipada": "",
-          "descripcion": "Estabilidad 5 · Daño 4/8.",
-          "potencia": "pesado",
-          "estabilidad": 5,
-          "danoParcial": 4,
-          "danoTotal": 8
-        },
-        "effects": [],
-        "folder": null,
-        "flags": {
-          "mr-accion-mutante": {
-            "clave": "carga-amonal"
-          }
-        },
-        "_stats": {
-          "systemId": "mr-accion-mutante",
-          "systemVersion": "1.0.0",
-          "coreVersion": "13",
-          "createdTime": 1762320000000,
-          "modifiedTime": 1762320000000
-        }
-      },
-      {
-        "_id": "ByVNweGRL7f46BN1",
-        "name": "Cóctel molotov / Petardo casero (Ligero)",
-        "type": "explosivo",
-        "img": "systems/mr-accion-mutante/assets/iconos/cat-explosivo.webp",
-        "system": {
-          "calidad": 1,
-          "espacios": 1,
-          "precio": 50,
-          "cantidad": 1,
-          "ubicacion": "encima",
-          "tara": "",
-          "flipada": "",
-          "descripcion": "Estabilidad 7 · Daño 1/2.",
-          "potencia": "ligero",
-          "estabilidad": 7,
-          "danoParcial": 1,
-          "danoTotal": 2
-        },
-        "effects": [],
-        "folder": null,
-        "flags": {
-          "mr-accion-mutante": {
-            "clave": "petardo-casero"
-          }
-        },
-        "_stats": {
-          "systemId": "mr-accion-mutante",
-          "systemVersion": "1.0.0",
-          "coreVersion": "13",
-          "createdTime": 1762320000000,
-          "modifiedTime": 1762320000000
-        }
-      },
-      {
-        "_id": "PkW81YMYkNbP8CL7",
-        "name": "Caja de herramientas",
-        "type": "equipo",
-        "img": "systems/mr-accion-mutante/assets/iconos/cat-equipo.webp",
-        "system": {
-          "calidad": 2,
-          "espacios": 2,
-          "precio": 300,
-          "cantidad": 1,
-          "ubicacion": "macuto",
-          "tara": "",
-          "flipada": "",
-          "descripcion": "Llaves inglesas, alicates y cinta americana para Reparar objetos.",
-          "usos": 0,
-          "usosMax": 0,
-          "bonificadorP": 0
-        },
-        "effects": [],
-        "folder": null,
-        "flags": {
-          "mr-accion-mutante": {
-            "clave": "caja-herramientas"
-          }
-        },
-        "_stats": {
-          "systemId": "mr-accion-mutante",
-          "systemVersion": "1.0.0",
-          "coreVersion": "13",
-          "createdTime": 1762320000000,
-          "modifiedTime": 1762320000000
-        }
-      }
+    "estupidez": [
+     "Ojo en la nuca"
     ],
-    "effects": [],
-    "folder": null,
-    "flags": {
-      "mr-accion-mutante": {
-        "clave": "mbaka-fataki",
-        "tipo": "pj",
-        "figura": "systems/mr-accion-mutante/assets/figuras/mbaka-fataki.webp"
-      }
+    "asocialidad": [
+     "Discursos imbatibles"
+    ]
+   },
+   "taras": {
+    "torpeza": [],
+    "debilidad": [],
+    "estupidez": [],
+    "asocialidad": [
+     "Intensito"
+    ]
+   },
+   "salud": {
+    "leve": {
+     "actual": 0,
+     "max": 5
     },
-    "_stats": {
-      "systemId": "mr-accion-mutante",
-      "systemVersion": "1.0.0",
-      "coreVersion": "13",
-      "createdTime": 1762320000000,
-      "modifiedTime": 1762320000000
-    }
+    "grave": {
+     "actual": 0,
+     "max": 4
+    },
+    "critico": {
+     "actual": 0,
+     "max": 3
+    },
+    "estabilizado": true
+   },
+   "puteo": {
+    "value": 1,
+    "max": 1
+   },
+   "pasta": 300,
+   "extras": "Fusil tuneado (daño 4/5, inventario 4, recarga 6, Calidad 2). Chaqueta policial robada (Protección 1). Puedes reparar ambos objetos gratis antes de cada nueva aventura.",
+   "aspecto": "<p>Tu expresión oscila entre la serenidad zen y el ligero mosqueo, y tu manera de hablar es un epítome de la expresividad vasca. Tienes roña perpetua bajo las uñas y ojos en la nuca. Bueno, solo uno, y bastante asqueroso (parece un grano infectado), pero sirve para que no te sorprendan, aunque a veces puede despistarte si lo que pasa por detrás reclama más su atención que lo que tienes por delante. Cuando necesitas usar tu tercer ojo te pones la visera de tu gorra de camionero hacia delante.</p>",
+   "personalidad": "<p>Eres un tipo intensito, con argumentos para todo y capaz de poner en jaque al más pintado en una conversación de bar. Te haces el duro, pero prefieres dialogar a darte de puñetazos a la primera de cambio. Sueles colar anécdotas a discreción e irte por los cerros de Úbeda.</p>",
+   "biografia": "<p>Desconoces si tu tercer ojo mutó de manera natural o si fue fruto de una manipulación genética. Por lo poco que has podido averiguar, tus progenitores desaparecieron durante un viaje del Imserso, por lo que supone que fuiste un hijo muy tardío o fruto de algún tipo de terapia de fecundación asistida. Tras eso, fuiste dado en adopción. La frustración sobre tu pasado se convirtió en rebeldía y pronto te hiciste simpatizante de la Causa Mutante. Fuiste uno de los primeros radicales que revolotearon alrededor del comando de Acción Mutante original. Estabas listo para pasar a la acción cuando las noticias hablaron de la muerte de Yarritu. Tras llorar por la desaparición de tus héroes, pero con la esperanza de que la Causa sobreviviera, seguiste con los planes previstos. Bueno, planes reales había pocos, pero tenías una libreta repleta de ideas para propagar la lucha de Acción Mutante. Después de llevar algunas a cabo, comenzaste a ganarte un nombre entre los mutantes… y la atención de la policía, que estuvo a punto de atraparte y que te obligó a abandonar tu tierra para esconderte en los desiertos del sur, concretamente en Almería, donde pasaste unos cuantos años trabajando en invernaderos de reprotomates y reactivando tu militancia a pequeña escala. No ha sido fácil, pero has montado una célula bastante maja con la que pretendes liarla cada vez más gorda.</p>",
+   "notas": ""
   },
-  {
-    "_id": "Jfa48RO8MdjO8C4i",
-    "name": "Higinio",
-    "type": "pejota",
-    "img": "systems/mr-accion-mutante/assets/retratos/el-mierdas.webp",
+  "items": [
+   {
+    "_id": "jBscKqZodChkFnG5",
+    "name": "Fusil tuneado",
+    "type": "arma",
+    "img": "systems/mr-accion-mutante/assets/iconos/fusil.webp",
     "system": {
-      "mote": "El Mierdas",
-      "concepto": "Rata de alcantarilla y despojo escurridizo",
-      "cita": "¡No me peguéis en la cara, que vivo de mi cuerpo!",
-      "lugarNacimiento": "Cloacas de la Ría de Neobilbao",
-      "residencia": "Alcantarilla 14-B",
-      "quieresCargarte": "A los maderos que me quitaron el carrito del chatarreo",
-      "jugariasPellejo": "Por una lata de albóndigas sin caducar",
-      "funcionComando": "Infiltración, robo y canario chivato",
-      "ineptitudes": {
-        "torpeza": 35,
-        "debilidad": 65,
-        "estupidez": 50,
-        "asocialidad": 45
-      },
-      "marcasInvolucion": {
-        "torpeza": false,
-        "debilidad": false,
-        "estupidez": false,
-        "asocialidad": false
-      },
-      "flipadas": {
-        "torpeza": [
-          "Escurrirse por cualquier agujero",
-          "Forzar cerraduras y birlar carteras"
-        ],
-        "debilidad": [
-          "Hacerse el muerto"
-        ],
-        "estupidez": [
-          "Canario chivato (detectar emboscadas)",
-          "Orientarse por las cloacas"
-        ],
-        "asocialidad": [
-          "Dar pena y asco a partes iguales"
-        ]
-      },
-      "tarasPermanentes": [
-        "Olor a vertedero",
-        "Cobarde patológico"
-      ],
-      "tarasTemporales": [],
-      "salud": {
-        "value": 12,
-        "max": 12,
-        "leve": {
-          "actual": 0,
-          "max": 5
-        },
-        "grave": {
-          "actual": 0,
-          "max": 4
-        },
-        "critico": {
-          "actual": 0,
-          "max": 3
-        },
-        "estabilizado": true
-      },
-      "puteo": {
-        "value": 2,
-        "max": 2
-      },
-      "proteccion": {
-        "actual": 0,
-        "max": 0,
-        "cobertura": 0
-      },
-      "pasta": 650,
-      "oportunidadUps": false,
-      "bonoACien3d10": false,
-      "extras": [
-        "Reducir un 5 % Torpeza",
-        "Punto de puteo adicional"
-      ],
-      "biografia": "<p>Pequeño, maloliente y traicionero, pero nadie se cuela mejor por una rejilla de ventilación ni huele antes a la madera.</p>",
-      "notas": ""
+     "pasta": 0,
+     "inventario": 4,
+     "calidad": {
+      "valor": 2,
+      "max": 2
+     },
+     "ubicacion": "encima",
+     "tara": "",
+     "nota": "Se repara gratis antes de cada nueva aventura.",
+     "danoParcial": 4,
+     "danoTotal": 5,
+     "cuerpo": false,
+     "recarga": 6,
+     "recargaActual": 6,
+     "descripcion": "<p>daño 4/5, inventario 4, recarga 6, Calidad 2.</p>"
     },
-    "prototypeToken": {
-      "name": "El Mierdas",
-      "displayName": 40,
-      "actorLink": true,
-      "disposition": 1,
-      "texture": {
-        "src": "systems/mr-accion-mutante/assets/tokens/el-mierdas.webp"
-      },
-      "bar1": {
-        "attribute": "salud"
-      },
-      "bar2": {
-        "attribute": "puteo"
-      },
-      "displayBars": 40
-    },
-    "items": [
-      {
-        "_id": "Igo3O5oqLjC0kvOQ",
-        "name": "Navaja de muelle / Pincho",
-        "type": "arma",
-        "img": "systems/mr-accion-mutante/assets/iconos/cat-arma-cuerpo.webp",
-        "system": {
-          "calidad": 2,
-          "espacios": 0,
-          "precio": 50,
-          "cantidad": 1,
-          "ubicacion": "encima",
-          "tara": "",
-          "flipada": "",
-          "descripcion": "Objeto minúsculo fácil de esconder. Daño +1 (+1 adicional por ataque cuerpo a cuerpo = 2).",
-          "subtipo": "cuerpo",
-          "ineptitud": "debilidad",
-          "dano": 1,
-          "recarga": 0,
-          "recargaActual": 0
-        },
-        "effects": [],
-        "folder": null,
-        "flags": {
-          "mr-accion-mutante": {
-            "clave": "navaja-muelle"
-          }
-        },
-        "_stats": {
-          "systemId": "mr-accion-mutante",
-          "systemVersion": "1.0.0",
-          "coreVersion": "13",
-          "createdTime": 1762320000000,
-          "modifiedTime": 1762320000000
-        }
-      },
-      {
-        "_id": "Kup05npmFg89NbBk",
-        "name": "Juego de ganzúas",
-        "type": "equipo",
-        "img": "systems/mr-accion-mutante/assets/iconos/cat-equipo.webp",
-        "system": {
-          "calidad": 2,
-          "espacios": 0,
-          "precio": 150,
-          "cantidad": 1,
-          "ubicacion": "encima",
-          "tara": "",
-          "flipada": "",
-          "descripcion": "Objeto minúsculo para abrir cerraduras mecánicas.",
-          "usos": 0,
-          "usosMax": 0,
-          "bonificadorP": 0
-        },
-        "effects": [],
-        "folder": null,
-        "flags": {
-          "mr-accion-mutante": {
-            "clave": "ganzuas"
-          }
-        },
-        "_stats": {
-          "systemId": "mr-accion-mutante",
-          "systemVersion": "1.0.0",
-          "coreVersion": "13",
-          "createdTime": 1762320000000,
-          "modifiedTime": 1762320000000
-        }
-      },
-      {
-        "_id": "Vj05X1wxH3uBGnrX",
-        "name": "Cuerda con garfio (15 m)",
-        "type": "equipo",
-        "img": "systems/mr-accion-mutante/assets/iconos/cat-equipo.webp",
-        "system": {
-          "calidad": 2,
-          "espacios": 2,
-          "precio": 100,
-          "cantidad": 1,
-          "ubicacion": "macuto",
-          "tara": "",
-          "flipada": "",
-          "descripcion": "Para escalar o amarrar prisioneros.",
-          "usos": 0,
-          "usosMax": 0,
-          "bonificadorP": 0
-        },
-        "effects": [],
-        "folder": null,
-        "flags": {
-          "mr-accion-mutante": {
-            "clave": "cuerda-garfio"
-          }
-        },
-        "_stats": {
-          "systemId": "mr-accion-mutante",
-          "systemVersion": "1.0.0",
-          "coreVersion": "13",
-          "createdTime": 1762320000000,
-          "modifiedTime": 1762320000000
-        }
-      }
-    ],
     "effects": [],
     "folder": null,
+    "sort": 0,
+    "ownership": {
+     "default": 0
+    },
     "flags": {
-      "mr-accion-mutante": {
-        "clave": "el-mierdas",
-        "tipo": "pj",
-        "figura": "systems/mr-accion-mutante/assets/figuras/el-mierdas.webp"
-      }
+     "mr-accion-mutante": {
+      "clave": "pj-fidelkastro-fusil-tuneado"
+     }
     },
     "_stats": {
-      "systemId": "mr-accion-mutante",
-      "systemVersion": "1.0.0",
-      "coreVersion": "13",
-      "createdTime": 1762320000000,
-      "modifiedTime": 1762320000000
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
     }
+   },
+   {
+    "_id": "s48QqvIGOqBgHYZb",
+    "name": "Chaqueta policial robada",
+    "type": "armadura",
+    "img": "systems/mr-accion-mutante/assets/iconos/ropa-reforzada.webp",
+    "system": {
+     "pasta": 0,
+     "inventario": 0,
+     "calidad": {
+      "valor": 2,
+      "max": 2
+     },
+     "ubicacion": "encima",
+     "tara": "",
+     "nota": "",
+     "proteccion": 1,
+     "proteccionMax": 1,
+     "equipada": true,
+     "descripcion": ""
+    },
+    "effects": [],
+    "folder": null,
+    "sort": 0,
+    "ownership": {
+     "default": 0
+    },
+    "flags": {
+     "mr-accion-mutante": {
+      "clave": "pj-fidelkastro-chaqueta-policial-robada"
+     }
+    },
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   }
+  ],
+  "effects": [],
+  "folder": "jHBPesEBPycxExnv",
+  "sort": 0,
+  "ownership": {
+   "default": 0
   },
-  {
-    "_id": "lw8IpvpG9YPu6dF5",
-    "name": "Paqui y Paca",
-    "type": "pejota",
-    "img": "systems/mr-accion-mutante/assets/retratos/paqui-y-paca.webp",
-    "system": {
-      "mote": "Las Mellizas",
-      "concepto": "Siamesas matonas y curritas explotadas",
-      "cita": "Paqui: ¡Te voy a partir las piernas! — Paca: ¡Y yo los brazos, imbécil!",
-      "lugarNacimiento": "Maternidad clandestina de Sestao",
-      "residencia": "Piso franco en Rekalde",
-      "quieresCargarte": "A los médicos genetistas del DCD y los trillizos Gordobil",
-      "jugariasPellejo": "La una por la otra (no nos queda más remedio)",
-      "funcionComando": "Fuerza bruta pesada e intimidación doble",
-      "ineptitudes": {
-        "torpeza": 60,
-        "debilidad": 30,
-        "estupidez": 55,
-        "asocialidad": 50
-      },
-      "marcasInvolucion": {
-        "torpeza": false,
-        "debilidad": false,
-        "estupidez": false,
-        "asocialidad": false
-      },
-      "flipadas": {
-        "torpeza": [
-          "Cuatro ojos ven más que dos"
-        ],
-        "debilidad": [
-          "Fuerza descomunal a cuatro manos",
-          "Aguante de tanque"
-        ],
-        "estupidez": [
-          "Discutir hasta volver loco al rival"
-        ],
-        "asocialidad": [
-          "Intimidación en estéreo"
-        ]
-      },
-      "tarasPermanentes": [
-        "Siamesas mal avenidas",
-        "Bocachancla (Paca no se calla nunca)"
-      ],
-      "tarasTemporales": [],
-      "salud": {
-        "value": 14,
-        "max": 14,
-        "leve": {
-          "actual": 0,
-          "max": 5
-        },
-        "grave": {
-          "actual": 0,
-          "max": 5
-        },
-        "critico": {
-          "actual": 0,
-          "max": 4
-        },
-        "estabilizado": true
-      },
-      "puteo": {
-        "value": 1,
-        "max": 1
-      },
-      "proteccion": {
-        "actual": 2,
-        "max": 2,
-        "cobertura": 0
-      },
-      "pasta": 1000,
-      "oportunidadUps": false,
-      "bonoACien3d10": false,
-      "extras": [
-        "Salud adicional (+1 Grave)",
-        "Salud adicional (+1 Crítico)"
-      ],
-      "biografia": "<p>Dos cabezas y un solo cuerpo de pura mala hostia proletaria. Discuten por todo salvo cuando toca machacar cráneos pijos.</p>",
-      "notas": ""
-    },
-    "prototypeToken": {
-      "name": "Las Mellizas",
-      "displayName": 40,
-      "actorLink": true,
-      "disposition": 1,
-      "texture": {
-        "src": "systems/mr-accion-mutante/assets/tokens/paqui-y-paca.webp"
-      },
-      "bar1": {
-        "attribute": "salud"
-      },
-      "bar2": {
-        "attribute": "puteo"
-      },
-      "displayBars": 40
-    },
-    "items": [
-      {
-        "_id": "iiPLX8snyfzJ0Ong",
-        "name": "Llave inglesa tocha / Tubería",
-        "type": "arma",
-        "img": "systems/mr-accion-mutante/assets/iconos/cat-arma-cuerpo.webp",
-        "system": {
-          "calidad": 2,
-          "espacios": 2,
-          "precio": 100,
-          "cantidad": 1,
-          "ubicacion": "encima",
-          "tara": "",
-          "flipada": "",
-          "descripcion": "Herramienta pesada para abrir cabezas. Daño +2 (total 3 en cuerpo a cuerpo).",
-          "subtipo": "cuerpo",
-          "ineptitud": "debilidad",
-          "dano": 2,
-          "recarga": 0,
-          "recargaActual": 0
-        },
-        "effects": [],
-        "folder": null,
-        "flags": {
-          "mr-accion-mutante": {
-            "clave": "llave-inglesa-tocha"
-          }
-        },
-        "_stats": {
-          "systemId": "mr-accion-mutante",
-          "systemVersion": "1.0.0",
-          "coreVersion": "13",
-          "createdTime": 1762320000000,
-          "modifiedTime": 1762320000000
-        }
-      },
-      {
-        "_id": "NHiyapcdvLhSJR2t",
-        "name": "Escopeta de corredera",
-        "type": "arma",
-        "img": "systems/mr-accion-mutante/assets/iconos/cat-arma-fuego.webp",
-        "system": {
-          "calidad": 2,
-          "espacios": 3,
-          "precio": 700,
-          "cantidad": 1,
-          "ubicacion": "encima",
-          "tara": "",
-          "flipada": "",
-          "descripcion": "Escopeta policial de repetición. Daño 3, Recarga 2.",
-          "subtipo": "distancia",
-          "ineptitud": "torpeza",
-          "dano": 3,
-          "recarga": 2,
-          "recargaActual": 2
-        },
-        "effects": [],
-        "folder": null,
-        "flags": {
-          "mr-accion-mutante": {
-            "clave": "escopeta-corredera"
-          }
-        },
-        "_stats": {
-          "systemId": "mr-accion-mutante",
-          "systemVersion": "1.0.0",
-          "coreVersion": "13",
-          "createdTime": 1762320000000,
-          "modifiedTime": 1762320000000
-        }
-      },
-      {
-        "_id": "6OkYNNcEFj1EXIKO",
-        "name": "Chaleco antibalas / Armadura de gladiador (Media)",
-        "type": "armadura",
-        "img": "systems/mr-accion-mutante/assets/iconos/cat-armadura.webp",
-        "system": {
-          "calidad": 2,
-          "espacios": 2,
-          "precio": 600,
-          "cantidad": 1,
-          "ubicacion": "encima",
-          "tara": "",
-          "flipada": "",
-          "descripcion": "Protección 2.",
-          "proteccion": 2,
-          "proteccionMax": 2,
-          "equipada": true
-        },
-        "effects": [],
-        "folder": null,
-        "flags": {
-          "mr-accion-mutante": {
-            "clave": "chaleco-antibalas"
-          }
-        },
-        "_stats": {
-          "systemId": "mr-accion-mutante",
-          "systemVersion": "1.0.0",
-          "coreVersion": "13",
-          "createdTime": 1762320000000,
-          "modifiedTime": 1762320000000
-        }
-      },
-      {
-        "_id": "ST8mPl1kn1ugzLcs",
-        "name": "Caja de cartuchos de posta (Escopeta)",
-        "type": "municion",
-        "img": "systems/mr-accion-mutante/assets/iconos/cat-municion.webp",
-        "system": {
-          "calidad": 2,
-          "espacios": 1,
-          "precio": 50,
-          "cantidad": 1,
-          "ubicacion": "encima",
-          "tara": "",
-          "flipada": "",
-          "descripcion": "3 recargas.",
-          "usos": 3,
-          "usosMax": 3,
-          "calibre": "escopeta"
-        },
-        "effects": [],
-        "folder": null,
-        "flags": {
-          "mr-accion-mutante": {
-            "clave": "cartuchos-escopeta"
-          }
-        },
-        "_stats": {
-          "systemId": "mr-accion-mutante",
-          "systemVersion": "1.0.0",
-          "coreVersion": "13",
-          "createdTime": 1762320000000,
-          "modifiedTime": 1762320000000
-        }
-      }
-    ],
-    "effects": [],
-    "folder": null,
-    "flags": {
-      "mr-accion-mutante": {
-        "clave": "paqui-y-paca",
-        "tipo": "pj",
-        "figura": "systems/mr-accion-mutante/assets/figuras/paqui-y-paca.webp"
-      }
-    },
-    "_stats": {
-      "systemId": "mr-accion-mutante",
-      "systemVersion": "1.0.0",
-      "coreVersion": "13",
-      "createdTime": 1762320000000,
-      "modifiedTime": 1762320000000
-    }
+  "prototypeToken": {
+   "name": "Fidelkastro",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/tokens/fidelkastro.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 1,
+   "height": 1,
+   "disposition": 1,
+   "actorLink": true,
+   "sight": {
+    "enabled": true
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
   },
-  {
-    "_id": "PvLrCJ6rxNVDMsgF",
-    "name": "Sor Citroëna",
-    "type": "pejota",
-    "img": "systems/mr-accion-mutante/assets/retratos/sor-citroena.webp",
-    "system": {
-      "mote": "La Monja",
-      "concepto": "Exmonja sanitaria y jáquer autodidacta",
-      "cita": "Que Yisus 2.0 te perdone, hijo mío, porque yo te voy a meter 220 voltios.",
-      "lugarNacimiento": "Convento de Santa Teodosia (Burgus)",
-      "residencia": "Piso franco en Rekalde",
-      "quieresCargarte": "A Sor Teodosia y a los jerarcas de la Orden de Carlsagan",
-      "jugariasPellejo": "Por los niños puteados y los desfavorecidos",
-      "funcionComando": "Médica de campaña y jáquer del comando",
-      "ineptitudes": {
-        "torpeza": 50,
-        "debilidad": 60,
-        "estupidez": 35,
-        "asocialidad": 50
-      },
-      "marcasInvolucion": {
-        "torpeza": false,
-        "debilidad": false,
-        "estupidez": false,
-        "asocialidad": false
-      },
-      "flipadas": {
-        "torpeza": [
-          "Conducir furgonetas como alma que lleva el diablo"
-        ],
-        "debilidad": [
-          "Fe inquebrantable"
-        ],
-        "estupidez": [
-          "Cirugía y primeros auxilios de urgencia",
-          "Jaquear ordenadores y androides"
-        ],
-        "asocialidad": [
-          "Apariencia de monjita inocente"
-        ]
-      },
-      "tarasPermanentes": [
-        "Hábito monjil inconfundible",
-        "Sermoneadora"
-      ],
-      "tarasTemporales": [],
-      "salud": {
-        "value": 12,
-        "max": 12,
-        "leve": {
-          "actual": 0,
-          "max": 5
-        },
-        "grave": {
-          "actual": 0,
-          "max": 4
-        },
-        "critico": {
-          "actual": 0,
-          "max": 3
-        },
-        "estabilizado": true
-      },
-      "puteo": {
-        "value": 2,
-        "max": 2
-      },
-      "proteccion": {
-        "actual": 1,
-        "max": 1,
-        "cobertura": 0
-      },
-      "pasta": 1400,
-      "oportunidadUps": false,
-      "bonoACien3d10": false,
-      "extras": [
-        "Reducir un 5 % Estupidez",
-        "Punto de puteo adicional"
-      ],
-      "biografia": "<p>Renegó de Las Esclavas de la Santa Pupa cuando vio el percal. Ahora cose tripas mutantes y piratea cajeros para la Causa.</p>",
-      "notas": ""
-    },
-    "prototypeToken": {
-      "name": "La Monja",
-      "displayName": 40,
-      "actorLink": true,
-      "disposition": 1,
-      "texture": {
-        "src": "systems/mr-accion-mutante/assets/tokens/sor-citroena.webp"
-      },
-      "bar1": {
-        "attribute": "salud"
-      },
-      "bar2": {
-        "attribute": "puteo"
-      },
-      "displayBars": 40
-    },
-    "items": [
-      {
-        "_id": "vyRsSI5Pt1kzfDyD",
-        "name": "Maletín médico profesional",
-        "type": "equipo",
-        "img": "systems/mr-accion-mutante/assets/iconos/cat-equipo.webp",
-        "system": {
-          "calidad": 2,
-          "espacios": 2,
-          "precio": 800,
-          "cantidad": 1,
-          "ubicacion": "encima",
-          "tara": "",
-          "flipada": "",
-          "descripcion": "Instrumental quirúrgico (+1 a la P en Curar).",
-          "usos": 5,
-          "usosMax": 5,
-          "bonificadorP": 1
-        },
-        "effects": [],
-        "folder": null,
-        "flags": {
-          "mr-accion-mutante": {
-            "clave": "maletin-medico"
-          }
-        },
-        "_stats": {
-          "systemId": "mr-accion-mutante",
-          "systemVersion": "1.0.0",
-          "coreVersion": "13",
-          "createdTime": 1762320000000,
-          "modifiedTime": 1762320000000
-        }
-      },
-      {
-        "_id": "paVEvlyJWpQdyrRy",
-        "name": "Ordenador portátil",
-        "type": "equipo",
-        "img": "systems/mr-accion-mutante/assets/iconos/cat-equipo.webp",
-        "system": {
-          "calidad": 2,
-          "espacios": 1,
-          "precio": 1000,
-          "cantidad": 1,
-          "ubicacion": "encima",
-          "tara": "",
-          "flipada": "",
-          "descripcion": "Permite conectarse al ultranet y Jaquear sistemas.",
-          "usos": 0,
-          "usosMax": 0,
-          "bonificadorP": 0
-        },
-        "effects": [],
-        "folder": null,
-        "flags": {
-          "mr-accion-mutante": {
-            "clave": "ordenador-portatil"
-          }
-        },
-        "_stats": {
-          "systemId": "mr-accion-mutante",
-          "systemVersion": "1.0.0",
-          "coreVersion": "13",
-          "createdTime": 1762320000000,
-          "modifiedTime": 1762320000000
-        }
-      },
-      {
-        "_id": "0dDVwncBIXZPZsHc",
-        "name": "Porra eléctrica antidisturbios",
-        "type": "arma",
-        "img": "systems/mr-accion-mutante/assets/iconos/cat-arma-cuerpo.webp",
-        "system": {
-          "calidad": 2,
-          "espacios": 1,
-          "precio": 450,
-          "cantidad": 1,
-          "ubicacion": "encima",
-          "tara": "",
-          "flipada": "",
-          "descripcion": "Reglamentaria de la madera. Daño +2 (total 3 en cuerpo a cuerpo), Recarga 4.",
-          "subtipo": "cuerpo",
-          "ineptitud": "debilidad",
-          "dano": 2,
-          "recarga": 4,
-          "recargaActual": 4
-        },
-        "effects": [],
-        "folder": null,
-        "flags": {
-          "mr-accion-mutante": {
-            "clave": "porra-electrica"
-          }
-        },
-        "_stats": {
-          "systemId": "mr-accion-mutante",
-          "systemVersion": "1.0.0",
-          "coreVersion": "13",
-          "createdTime": 1762320000000,
-          "modifiedTime": 1762320000000
-        }
-      },
-      {
-        "_id": "RPbCJbVbnyZjbEUl",
-        "name": "Pistola semiautomática",
-        "type": "arma",
-        "img": "systems/mr-accion-mutante/assets/iconos/cat-arma-fuego.webp",
-        "system": {
-          "calidad": 2,
-          "espacios": 1,
-          "precio": 400,
-          "cantidad": 1,
-          "ubicacion": "encima",
-          "tara": "",
-          "flipada": "",
-          "descripcion": "Arma corta fiable de 9 mm. Daño 2, Recarga 3.",
-          "subtipo": "distancia",
-          "ineptitud": "torpeza",
-          "dano": 2,
-          "recarga": 3,
-          "recargaActual": 3
-        },
-        "effects": [],
-        "folder": null,
-        "flags": {
-          "mr-accion-mutante": {
-            "clave": "pistola-estandar"
-          }
-        },
-        "_stats": {
-          "systemId": "mr-accion-mutante",
-          "systemVersion": "1.0.0",
-          "coreVersion": "13",
-          "createdTime": 1762320000000,
-          "modifiedTime": 1762320000000
-        }
-      }
-    ],
-    "effects": [],
-    "folder": null,
-    "flags": {
-      "mr-accion-mutante": {
-        "clave": "sor-citroena",
-        "tipo": "pj",
-        "figura": "systems/mr-accion-mutante/assets/figuras/sor-citroena.webp"
-      }
-    },
-    "_stats": {
-      "systemId": "mr-accion-mutante",
-      "systemVersion": "1.0.0",
-      "coreVersion": "13",
-      "createdTime": 1762320000000,
-      "modifiedTime": 1762320000000
-    }
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "pj-fidelkastro",
+    "pagina": 38
+   }
   },
-  {
-    "_id": "YGQkCYFnJ4SEA2Co",
-    "name": "Comando «Los de Fidelkastro»",
-    "type": "comando",
-    "img": "systems/mr-accion-mutante/assets/iconos/cat-comando.webp",
-    "system": {
-      "lema": "¡Patria, Kalimotxo o Muerte!",
-      "saludoSecreto": "Encender un puro invisible y rascarse la entrepierna",
-      "baseOperaciones": "Trastienda húmeda en el barrio de Rekalde (Neobilbao)",
-      "pastaComun": 1500,
-      "factorIra": 2,
-      "personal": [
-        {
-          "nombre": "Fidel «Fidelkastro»",
-          "rol": "Líder y estratega",
-          "actorUuid": "Actor.5ENQ0vDkLXl2rYHB"
-        },
-        {
-          "nombre": "La Jenny",
-          "rol": "Músculo de choque y conductora",
-          "actorUuid": "Actor.TuN3G2SMPs7QNCWg"
-        },
-        {
-          "nombre": "Mbaka Fataki",
-          "rol": "Experto en explosivos",
-          "actorUuid": "Actor.pyqrDUkVeSRRtHl6"
-        },
-        {
-          "nombre": "El Mierdas",
-          "rol": "Infiltración y canario chivato",
-          "actorUuid": "Actor.Jfa48RO8MdjO8C4i"
-        },
-        {
-          "nombre": "Paqui y Paca",
-          "rol": "Fuerza bruta pesada",
-          "actorUuid": "Actor.lw8IpvpG9YPu6dF5"
-        },
-        {
-          "nombre": "Sor Citroëna",
-          "rol": "Médica y jáquer",
-          "actorUuid": "Actor.PvLrCJ6rxNVDMsgF"
-        }
-      ],
-      "basesIdeologicas": [
-        "Marxismo-Yarritismo ortodoxo",
-        "Redistribución violenta de los ecus ajenos"
-      ],
-      "gentuzaConocida": [
-        "Álex Abadíe y Patricia Pecado (Comando Agapimú)",
-        "Un traficante de armas del puerto espacial La Paloma"
-      ],
-      "accionesObjetivos": [
-        "Dar un golpe en la mansión de la familia Orujo",
-        "Desmantelar el gran plan secreto del Club Gilderberg"
-      ],
-      "rasgosUsados": [],
-      "notas": "<p>Recién salidos del penal de Basauri con los viejos planos de la mansión Orujo que les legó un anciano compañero de celda.</p>"
-    },
-    "prototypeToken": {
-      "name": "Los de Fidelkastro",
-      "displayName": 40,
-      "actorLink": true,
-      "disposition": 1,
-      "texture": {
-        "src": "systems/mr-accion-mutante/assets/iconos/cat-comando.webp"
-      }
-    },
-    "items": [],
-    "effects": [],
-    "folder": null,
-    "flags": {
-      "mr-accion-mutante": {
-        "clave": "comando-fidelkastro"
-      }
-    },
-    "_stats": {
-      "systemId": "mr-accion-mutante",
-      "systemVersion": "1.0.0",
-      "coreVersion": "13",
-      "createdTime": 1762320000000,
-      "modifiedTime": 1762320000000
-    }
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
   }
+ },
+ {
+  "_id": "07uDq5cTXfKIJn4F",
+  "name": "Mantécora",
+  "type": "pejota",
+  "img": "systems/mr-accion-mutante/assets/retratos/mantecora.webp",
+  "system": {
+   "mote": "Mantécora",
+   "nombreReal": "Olga Garaikoechea",
+   "concepto": "Pija renegada (y repartidora de mantecaos)",
+   "cita": "¿Estás diciendo que este suéter no me cabe? ¡¿Es eso lo que estás diciendo?!",
+   "lugarNacimiento": "Vitoria-Gasteiz",
+   "residencia": "",
+   "quieresCargarte": "A Vanesa Gordobil y a sus laboratorios Elbete",
+   "jugariasPellejo": "Las víctimas de experimentos",
+   "ineptitudes": {
+    "torpeza": 41,
+    "debilidad": 20,
+    "estupidez": 64,
+    "asocialidad": 75
+   },
+   "flipadas": {
+    "torpeza": [
+     "Fuego de cobertura"
+    ],
+    "debilidad": [
+     "Brazos titánicos"
+    ],
+    "estupidez": [
+     "Título universitario"
+    ],
+    "asocialidad": [
+     "Intimidante"
+    ]
+   },
+   "taras": {
+    "torpeza": [],
+    "debilidad": [],
+    "estupidez": [],
+    "asocialidad": [
+     "Paciencia nula"
+    ]
+   },
+   "salud": {
+    "leve": {
+     "actual": 0,
+     "max": 5
+    },
+    "grave": {
+     "actual": 0,
+     "max": 5
+    },
+    "critico": {
+     "actual": 0,
+     "max": 3
+    },
+    "estabilizado": true
+   },
+   "puteo": {
+    "value": 1,
+    "max": 1
+   },
+   "pasta": 1000,
+   "extras": "Fusil láser, al que llamas Cimbrel (daño 4/6, inventario 6, recarga 8, Calidad 2; puedes repararlo gratis antes de cada próxima aventura). +1 a Salud (aplicado).",
+   "aspecto": "<p>Cerca de metro ochenta de mujer, con un desproporcionado pecho palomo musculado y brazos enormes. Tienes problemas para encontrar ropa, así que haces lo que puedes con tops y suéteres elásticos. De cintura para abajo sigues conservando la silueta pijeril que te hubiera correspondido de no ser por lo de las hormonas. Como tienes problemas de equilibrio, usas botas de caña alta o de montaña varias tallas más grandes. Sueles pintarte una franja negra a la altura de los ojos para darle a tu carita de niña guapa una apariencia más intimidante.</p>",
+   "personalidad": "<p>Bravucona en apariencia pero niña en el fondo. Coleccionas revistas o recortes de moda. Sueltas titánicos eructos involuntarios cada vez que bebes algo con gas o te sienta mal la comida.</p>",
+   "biografia": "<p>Provienes de una familia pija a la que se le fue la mano con los suplementos hormonales. Viendo que su hermosa hija estaba creciendo a un ritmo ligeramente más lento que los niños de su edad, decidieron utilizar uno de los nuevos y revolucionarios tratamientos de los laboratorios Elbete. Los efectos secundarios tardaron un par de años en manifestarse, pero cuando llegaron fueron imparables. En cuanto tus padres quisieron reclamar, los abogados de Elbete Inc. les cerraron la boca rápidamente. Todavía no estás segura de si les callaron a base de dinero o violencia, pero sabes que acabaste peregrinando entre centros médicos y laboratorios hasta que dijiste basta. Conseguiste contactar con algunos rebeldes a través del ultranet y Fidelkastro acudió a tu llamada. Desde entonces has encontrado en la Causa Mutante un motivo para canalizar tu ira y un apoyo a tus ansias de venganza.</p>",
+   "notas": ""
+  },
+  "items": [
+   {
+    "_id": "YKNssv126By5SuMi",
+    "name": "Fusil láser",
+    "type": "arma",
+    "img": "systems/mr-accion-mutante/assets/iconos/fusil.webp",
+    "system": {
+     "pasta": 0,
+     "inventario": 6,
+     "calidad": {
+      "valor": 2,
+      "max": 2
+     },
+     "ubicacion": "encima",
+     "tara": "",
+     "nota": "Se repara gratis antes de cada nueva aventura.",
+     "danoParcial": 4,
+     "danoTotal": 6,
+     "cuerpo": false,
+     "recarga": 8,
+     "recargaActual": 8,
+     "descripcion": "<p>daño 4/6, inventario 6, recarga 8, Calidad 2; puedes repararlo gratis antes de cada próxima aventura.</p>"
+    },
+    "effects": [],
+    "folder": null,
+    "sort": 0,
+    "ownership": {
+     "default": 0
+    },
+    "flags": {
+     "mr-accion-mutante": {
+      "clave": "pj-mantecora-fusil-laser"
+     }
+    },
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   }
+  ],
+  "effects": [],
+  "folder": "jHBPesEBPycxExnv",
+  "sort": 1,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Mantécora",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/tokens/mantecora.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 1,
+   "height": 1,
+   "disposition": 1,
+   "actorLink": true,
+   "sight": {
+    "enabled": true
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "pj-mantecora",
+    "pagina": 39
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "1yv6RVGebZP5gX1p",
+  "name": "HDemeí",
+  "type": "pejota",
+  "img": "systems/mr-accion-mutante/assets/retratos/hdemei.webp",
+  "system": {
+   "mote": "HDemeí",
+   "nombreReal": "Heráclito Menéndez",
+   "concepto": "Experto (electrocomunicaciones)",
+   "cita": "Pero entonces de follar nada, ¿o sí?",
+   "lugarNacimiento": "Hardcorecón (Madrí)",
+   "residencia": "",
+   "quieresCargarte": "A los modernos",
+   "jugariasPellejo": "Tus viejos y el negocio familiar",
+   "ineptitudes": {
+    "torpeza": 53,
+    "debilidad": 70,
+    "estupidez": 35,
+    "asocialidad": 42
+   },
+   "flipadas": {
+    "torpeza": [
+     "Sabotear tecnología"
+    ],
+    "debilidad": [
+     "Resistir descargas"
+    ],
+    "estupidez": [
+     "Jaquear sistemas"
+    ],
+    "asocialidad": [
+     "Ligoteo a discreción"
+    ]
+   },
+   "taras": {
+    "torpeza": [],
+    "debilidad": [
+     "Extremidades inferiores atrofiadas"
+    ],
+    "estupidez": [],
+    "asocialidad": []
+   },
+   "salud": {
+    "leve": {
+     "actual": 0,
+     "max": 5
+    },
+    "grave": {
+     "actual": 0,
+     "max": 4
+    },
+    "critico": {
+     "actual": 0,
+     "max": 3
+    },
+    "estabilizado": true
+   },
+   "puteo": {
+    "value": 1,
+    "max": 1
+   },
+   "pasta": 1000,
+   "extras": "Cacharro aerodeslizador (tu Yegua): lo has ido armando desde pequeño y es único en su especie. Es un trasto imprevisible que da tantos sustos como alegrías, pero te permite gravitar alrededor de la zona de operaciones y hacer de soporte a los tuyos desde la distancia. Puedes reparar gratis los puntos de Estructura perdida antes de cada nueva aventura. La Yegua Precariedad 6 Leñazo 3 Estructura 6 Flipadas Turbinas de suspensión Pantalla de camuflaje: Te permite fusionarte con el entorno como un camaleón, pero consume mogollón de energía y apenas puede usarse unos segundos, a menos que esté conectada a una red eléctrica. Ordenador de a bordo con conexiones analógicas. Taras Filtros chungos: Las turbinas pillan polvo cada dos por tres. Batería regulera: Debe conectarse a la corriente al menos durante cinco horas al día.",
+   "aspecto": "<p>Tu referente estético siempre ha sido el rollo makinero de finales de los ochenta. Naciste con una atrofia en las extremidades inferiores, pero tuviste la suerte de que eso no afectara a tu aparato genital, que mantiene un vigor indiscutible.</p>",
+   "personalidad": "<p>Eres un superviviente, un vividor y un holgazán. Sueles escuchar música machacona de finales de los ochenta a todo volumen y reservas los mejores temazos para los momentos de combate. Tienes tendencia a derivar marrones cada vez que puedes. Tus bromitas y tu incapacidad de tomarte en serio casi nada suelen causar problemas en momentos críticos de las misiones. Y tus ganas de echar un polvo en los momentos más inapropiados, también.</p>",
+   "biografia": "<p>Tus padres eran técnicos y chapuzas electrónicos, así que te criaste entre, placas de potencia, fusibles y marañas de cables. Pero cuando el ayuntamiento comenzó a tocar las pelotas con temas de riesgos laborales, el negocio comenzó a irse a pique. Tu madre siguió chapuceando de manera clandestina y tu padre se dedicó al socorrido arte del hurto. La cosa no acabó muy bien y tú pasaste gran parte de tu adolescencia solo en el taller, mientras tus padres entraban y salían del trullo. Poco a poco fuiste conociendo a otros personajes cabreados del barrio, con los que montaste tus primeros pollos insurgentes. Cuando Fidelkastro pasó unas semanas en Madrí intentando encontrar apoyo para la Causa Mutante, no tardaste en simpatizar con él y sumarte a su equipo.</p>",
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "jHBPesEBPycxExnv",
+  "sort": 2,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "HDemeí",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/tokens/hdemei.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 1,
+   "height": 1,
+   "disposition": 1,
+   "actorLink": true,
+   "sight": {
+    "enabled": true
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "pj-hdemei",
+    "pagina": 40
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "J2teFfC1mGHkq9ck",
+  "name": "Golum",
+  "type": "pejota",
+  "img": "systems/mr-accion-mutante/assets/retratos/golum.webp",
+  "system": {
+   "mote": "Golum",
+   "nombreReal": "Pau Calamarsa",
+   "concepto": "Experto en explosivos",
+   "cita": "Lo que necesita este plan es más trilita.",
+   "lugarNacimiento": "Tarragona",
+   "residencia": "",
+   "quieresCargarte": "A los que mataron a tu padre",
+   "jugariasPellejo": "Los polis decentes",
+   "ineptitudes": {
+    "torpeza": 47,
+    "debilidad": 52,
+    "estupidez": 33,
+    "asocialidad": 68
+   },
+   "flipadas": {
+    "torpeza": [
+     "Piel legamosa"
+    ],
+    "debilidad": [
+     "Subidote (cuando algo arde o explota)"
+    ],
+    "estupidez": [
+     "Preparar artefactos explosivos"
+    ],
+    "asocialidad": [
+     "Intimidante"
+    ]
+   },
+   "taras": {
+    "torpeza": [],
+    "debilidad": [],
+    "estupidez": [],
+    "asocialidad": [
+     "Aspecto repugnante"
+    ]
+   },
+   "salud": {
+    "leve": {
+     "actual": 0,
+     "max": 5
+    },
+    "grave": {
+     "actual": 0,
+     "max": 4
+    },
+    "critico": {
+     "actual": 0,
+     "max": 3
+    },
+    "estabilizado": true
+   },
+   "puteo": {
+    "value": 1,
+    "max": 1
+   },
+   "pasta": 1000,
+   "extras": "Caja de herramientas premium (+1 a P en movidas para reparar o escoñar objetos, inventario 8). Explosivo medio casero (inventario 3, Estabilidad 5, daño 3/5; puedes reponerlo gratis antes de cada nueva aventura).",
+   "aspecto": "<p>Cuesta acostumbrarse a tu repugnante aspecto de batracio, pero eres más escurridizo que un boquerón engrasado. Tienes cuarenta y pocos años y mides alrededor de metro sesenta, pero al ser tan delgado y andar encorvado pareces más pequeño y más viejo. Cuando te quedas en bañador, tu look ideal, pueden verse sobre tu piel innumerables muescas de metralla y otros daños derivados de explosivos, aunque milagrosamente has conservado todas sus extremidades.</p>",
+   "personalidad": "<p>Eres un tipo tirando a hosco y solitario, aunque te conviertes en el alma de la fiesta cuando cuentan contigo para destrozar algo (eres un tanto pirómano). Te comportas como la versión adulta del niño que usa los petardos para ver cómo revientan las cosas. Y en cuanto alguien te da confianza, te quedas en gayumbos (bueno, usas un bañador slip), porque así es como te sientes cómodo. Estás convencido de que pueden existir polis buenos como tu padre y eso te lleva a frecuentes discusiones con tus colegas del comando. A veces has filtrado algún aviso para prevenir a ciertas personas (que consideras majas) de un inminente ataque terrorista.</p>",
+   "biografia": "<p>Tu padre fue un artificiero de la policía que no acabó sus días de servicio demasiado íntegro por culpa de la incompetencia de sus altos mandos. Tu madre te crio en el odio hacia el sistema que se había cargado a su marido y, cuando fuiste mayor, te entregó el diario de notas de tu padre, donde se explican mil y una maneras de tratar con explosivos. Lástima que tu padre no fuera un hombre demasiado elocuente al escribir ni diestro al dibujar; has tenido que descubrir algunas cosas mediante prueba y error, lo cual ha sido traumático y entretenido por igual. Conociste a Fidelkastro y Güiliver en una noche de fiesta valenciana.</p>",
+   "notas": ""
+  },
+  "items": [
+   {
+    "_id": "4qBEgP4GhiGnHsmo",
+    "name": "Explosivo medio casero",
+    "type": "explosivo",
+    "img": "systems/mr-accion-mutante/assets/iconos/explosivo-medio.webp",
+    "system": {
+     "pasta": 0,
+     "inventario": 3,
+     "calidad": {
+      "valor": 0,
+      "max": 0
+     },
+     "ubicacion": "encima",
+     "tara": "",
+     "nota": "",
+     "estabilidad": 5,
+     "danoParcial": 3,
+     "danoTotal": 5,
+     "casero": true,
+     "descripcion": "<p>inventario 3, Estabilidad 5, daño 3/5; puedes reponerlo gratis antes de cada nueva aventura.</p>"
+    },
+    "effects": [],
+    "folder": null,
+    "sort": 0,
+    "ownership": {
+     "default": 0
+    },
+    "flags": {
+     "mr-accion-mutante": {
+      "clave": "pj-golum-explosivo-medio-casero"
+     }
+    },
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "XxPctblePDCLTFWi",
+    "name": "Caja de herramientas premium",
+    "type": "equipo",
+    "img": "systems/mr-accion-mutante/assets/iconos/caja-herramientas-basica.webp",
+    "system": {
+     "pasta": 0,
+     "inventario": 8,
+     "calidad": {
+      "valor": 2,
+      "max": 2
+     },
+     "ubicacion": "encima",
+     "tara": "",
+     "nota": "",
+     "bonusP": 1,
+     "descripcion": "<p>+1 a P en movidas para reparar o escoñar objetos.</p>"
+    },
+    "effects": [],
+    "folder": null,
+    "sort": 0,
+    "ownership": {
+     "default": 0
+    },
+    "flags": {
+     "mr-accion-mutante": {
+      "clave": "pj-golum-caja-de-herramientas-premium"
+     }
+    },
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   }
+  ],
+  "effects": [],
+  "folder": "jHBPesEBPycxExnv",
+  "sort": 3,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Golum",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/tokens/golum.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 1,
+   "height": 1,
+   "disposition": 1,
+   "actorLink": true,
+   "sight": {
+    "enabled": true
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "pj-golum",
+    "pagina": 41
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "V6odQ13Iq0sDLbZ4",
+  "name": "Juliana",
+  "type": "pejota",
+  "img": "systems/mr-accion-mutante/assets/retratos/juliana.webp",
+  "system": {
+   "mote": "Juliana",
+   "nombreReal": "Julia Saray Castro Solozábal",
+   "concepto": "Enfermera asesina",
+   "cita": "[Mirada de aterradora indiferencia.]",
+   "lugarNacimiento": "Calatayud",
+   "residencia": "",
+   "quieresCargarte": "A los malos. Los malos son los que hacen cosas malas. Tu baremo para decidir eso solo lo conoces tú",
+   "jugariasPellejo": "Los buenos. Y tu familia del comando, mientras sean buenos",
+   "ineptitudes": {
+    "torpeza": 25,
+    "debilidad": 40,
+    "estupidez": 50,
+    "asocialidad": 85
+   },
+   "flipadas": {
+    "torpeza": [
+     "Lanzar cuchillos"
+    ],
+    "debilidad": [
+     "Muere, malo, muere"
+    ],
+    "estupidez": [
+     "Curas providenciales"
+    ],
+    "asocialidad": [
+     "Hablar con la mirada"
+    ]
+   },
+   "taras": {
+    "torpeza": [],
+    "debilidad": [],
+    "estupidez": [],
+    "asocialidad": [
+     "Muda. Puede que también tengas un trastorno autista"
+    ]
+   },
+   "salud": {
+    "leve": {
+     "actual": 0,
+     "max": 5
+    },
+    "grave": {
+     "actual": 0,
+     "max": 4
+    },
+    "critico": {
+     "actual": 0,
+     "max": 3
+    },
+    "estabilizado": true
+   },
+   "puteo": {
+    "value": 1,
+    "max": 1
+   },
+   "pasta": 300,
+   "extras": "Colección original de cuchillos Ginsu: conservas los diez del set original. Sueles lanzar dos a la vez en el mismo turno (daño 2/3, inventario 3, Calidad 2). Siempre los acabas recuperando antes de la siguiente aventura. Kit de enfermería deluxe (+1 a P en movidas para curar).",
+   "aspecto": "<p>Tienes la piel cetrina, un cuerpo esbelto y una larga melena morena. A partir de ahí comienzan los detalles inquietantes: un rostro totalmente inexpresivo, incontables cicatrices y montones de cacharros clínicos punzantes y afilados colgándote de la ropa. Nadie querría estar a tu lado si no fuera porque eres un puto ángel curativo con aquellas personas que consideras tus amigos. Pero es habitual que tengan que mantenerte al margen cada vez que se requiere algo de tacto social.</p>",
+   "personalidad": "<p>Te quita el sueño cuando no puedes ubicar a alguien en uno de los lados de tu espectro moral de buenas a primeras. Por eso no descansas, ni le quitas el ojo de encima a nadie, hasta que lo has catalogado como «bueno» o «malo». Sueles corregir bruscamente cualquier comportamiento perjudicial para la salud (tu capón para recordarle a Golum que debe mantener la espalda recta es mítico).</p>",
+   "biografia": "<p>Desconocido. Los demás saben que te llamas Julia porque lo llevas escrito en el bolsillo de tu bata de enfermera. Te sumaste al equipo de Fidelkastro tras atenderles en un hospital clandestino de Calatayud.</p>",
+   "notas": ""
+  },
+  "items": [
+   {
+    "_id": "PvtyKuiz4uJOL1Gp",
+    "name": "Sueles lanzar dos a la vez en el mismo turno",
+    "type": "arma",
+    "img": "systems/mr-accion-mutante/assets/iconos/navaja.webp",
+    "system": {
+     "pasta": 0,
+     "inventario": 3,
+     "calidad": {
+      "valor": 2,
+      "max": 2
+     },
+     "ubicacion": "encima",
+     "tara": "",
+     "nota": "Se repara gratis antes de cada nueva aventura.",
+     "danoParcial": 2,
+     "danoTotal": 3,
+     "cuerpo": false,
+     "recarga": 0,
+     "recargaActual": 0,
+     "descripcion": "<p>daño 2/3, inventario 3, Calidad 2.</p>"
+    },
+    "effects": [],
+    "folder": null,
+    "sort": 0,
+    "ownership": {
+     "default": 0
+    },
+    "flags": {
+     "mr-accion-mutante": {
+      "clave": "pj-juliana-sueles-lanzar-dos-a-la-vez-en-el-mismo-t"
+     }
+    },
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "V57eHQSzSeT7lGfX",
+    "name": "Kit de enfermería deluxe",
+    "type": "equipo",
+    "img": "systems/mr-accion-mutante/assets/iconos/caja-herramientas-basica.webp",
+    "system": {
+     "pasta": 0,
+     "inventario": 1,
+     "calidad": {
+      "valor": 2,
+      "max": 2
+     },
+     "ubicacion": "encima",
+     "tara": "",
+     "nota": "",
+     "bonusP": 1,
+     "descripcion": "<p>+1 a P en movidas para curar.</p>"
+    },
+    "effects": [],
+    "folder": null,
+    "sort": 0,
+    "ownership": {
+     "default": 0
+    },
+    "flags": {
+     "mr-accion-mutante": {
+      "clave": "pj-juliana-kit-de-enfermeria-deluxe"
+     }
+    },
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   }
+  ],
+  "effects": [],
+  "folder": "jHBPesEBPycxExnv",
+  "sort": 4,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Juliana",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/tokens/juliana.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 1,
+   "height": 1,
+   "disposition": 1,
+   "actorLink": true,
+   "sight": {
+    "enabled": true
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "pj-juliana",
+    "pagina": 42
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "2cyJoKnYAbaXd9No",
+  "name": "Güiliver",
+  "type": "pejota",
+  "img": "systems/mr-accion-mutante/assets/retratos/guiliver.webp",
+  "system": {
+   "mote": "Güiliver",
+   "nombreReal": "Desconocido",
+   "concepto": "Señor Lobo (arreglador)",
+   "cita": "¡Sí!, me parezco a la novia de Chucky, ¿verdad? Ja, ja, ja. Me lo dicen mucho antes de morir. [Disparo a bocajarro.]",
+   "lugarNacimiento": "Valencia",
+   "residencia": "",
+   "quieresCargarte": "A la peña que se ríe de gente como tú",
+   "jugariasPellejo": "Tu libertad e independencia",
+   "ineptitudes": {
+    "torpeza": 58,
+    "debilidad": 65,
+    "estupidez": 35,
+    "asocialidad": 42
+   },
+   "flipadas": {
+    "torpeza": [
+     "Conducción de riesgo"
+    ],
+    "debilidad": [
+     "Ataque inesperado"
+    ],
+    "estupidez": [
+     "Improvisar planes destructivos"
+    ],
+    "asocialidad": [
+     "Mortadelo (improvisar disfraces)"
+    ]
+   },
+   "taras": {
+    "torpeza": [],
+    "debilidad": [
+     "Enanismo"
+    ],
+    "estupidez": [],
+    "asocialidad": []
+   },
+   "salud": {
+    "leve": {
+     "actual": 0,
+     "max": 5
+    },
+    "grave": {
+     "actual": 0,
+     "max": 4
+    },
+    "critico": {
+     "actual": 0,
+     "max": 3
+    },
+    "estabilizado": true
+   },
+   "puteo": {
+    "value": 1,
+    "max": 1
+   },
+   "pasta": 1000,
+   "extras": "Tu coche, un antiguo Seat Supermirafiori Turbo (página 82) modificado para que puedas conducirlo. Pistola Chaskatuétanos (daño 2/4, inventario 1, recarga 2, Calidad 2).",
+   "aspecto": "<p>Eres una persona enana hermafrodita. Hablas con una voz aflautada y rasposa al mismo tiempo. Cuando no andas con algún disfraz, calzas unas botas negras con tachuelas, unos leggings de esos que simulan la tela tejana y camisetas de tus grupos favoritos.</p>",
+   "personalidad": "<p>Tienes la cabeza bien amueblada, tal vez seas la persona más inteligente del comando. Sabes analizar las posibilidades respecto a los recursos, pero también crees en el poder de la improvisación, el caos y el instinto (y en meterte un buen lingotazo en cuanto surge la ocasión). Sueles ser rebelde y cuestionar las cosas, casi como un deporte, con lo que pretendes promover la imprevisibilidad entre los tuyos. Cambias de atuendo y aspecto cada dos por tres. Tu orientación sexual te trae un poco de cabeza: no es que te guste el pollo y el bacalao a la vez, es que a veces te apetece mucho una cosa y otras veces otra, sin término medio. Y, aunque de cara a la galería pareces haber superado tu complejo de inferioridad física, lo cierto es que no te mola nada tener que estar mirando desde abajo al personal. Tu inteligencia te gana la confianza de los tuyos, en especial cuando se trata de elaborar planes; por eso la gente se pone nerviosa cuando luego, en mitad del fregao, pretendes cambiarlos e improvisar. Eso suele irritar a tus compañeros.</p>",
+   "biografia": "<p>Una vecina te crio como pudo cuando tus padres se marcharon del piso clandestino que ocupaban a las afueras de Valencia. Tras soportar una primera infancia de humillaciones, y descubriendo cierta ventaja intelectual respecto a la mayoría de gente de tu entorno, comenzaste a conspirar y a liarla parda, castigando a los que te trataban mal. Tan bien lo hiciste que pronto comenzaste a realizar trabajitos para otros que querían valerse de tu ingenio y tu capacidad de improvisación para causar problemas. Cuando conociste a Fidelkastro y los suyos, tu fama ya había hecho la mitad del trabajo. Te reclutaron.</p>",
+   "notas": ""
+  },
+  "items": [
+   {
+    "_id": "1kOYKgAiQR15ScFD",
+    "name": "Pistola Chaskatuétanos",
+    "type": "arma",
+    "img": "systems/mr-accion-mutante/assets/iconos/pistola-automatica.webp",
+    "system": {
+     "pasta": 0,
+     "inventario": 1,
+     "calidad": {
+      "valor": 2,
+      "max": 2
+     },
+     "ubicacion": "encima",
+     "tara": "",
+     "nota": "Se repara gratis antes de cada nueva aventura.",
+     "danoParcial": 2,
+     "danoTotal": 4,
+     "cuerpo": false,
+     "recarga": 2,
+     "recargaActual": 2,
+     "descripcion": "<p>daño 2/4, inventario 1, recarga 2, Calidad 2.</p>"
+    },
+    "effects": [],
+    "folder": null,
+    "sort": 0,
+    "ownership": {
+     "default": 0
+    },
+    "flags": {
+     "mr-accion-mutante": {
+      "clave": "pj-guiliver-pistola-chaskatuetanos"
+     }
+    },
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   }
+  ],
+  "effects": [],
+  "folder": "jHBPesEBPycxExnv",
+  "sort": 5,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Güiliver",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/tokens/guiliver.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 1,
+   "height": 1,
+   "disposition": 1,
+   "actorLink": true,
+   "sight": {
+    "enabled": true
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "pj-guiliver",
+    "pagina": 43
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "idGqaCGg6Y0tTNwj",
+  "name": "Los de Fidelkastro",
+  "type": "comando",
+  "img": "systems/mr-accion-mutante/assets/iconos/emblema-am.webp",
+  "system": {
+   "funciones": [
+    {
+     "nombre": "Fidelkastro",
+     "funcion": "Líder del comando",
+     "actorUuid": "Actor.tOm9V2LaTa0eYhee"
+    },
+    {
+     "nombre": "Mantécora",
+     "funcion": "",
+     "actorUuid": "Actor.07uDq5cTXfKIJn4F"
+    },
+    {
+     "nombre": "HDemeí",
+     "funcion": "",
+     "actorUuid": "Actor.1yv6RVGebZP5gX1p"
+    },
+    {
+     "nombre": "Golum",
+     "funcion": "",
+     "actorUuid": "Actor.J2teFfC1mGHkq9ck"
+    },
+    {
+     "nombre": "Juliana",
+     "funcion": "",
+     "actorUuid": "Actor.V6odQ13Iq0sDLbZ4"
+    },
+    {
+     "nombre": "Güiliver",
+     "funcion": "",
+     "actorUuid": "Actor.2cyJoKnYAbaXd9No"
+    }
+   ],
+   "saludo": "",
+   "bases": [],
+   "gentuza": [],
+   "objetivos": [],
+   "inventario": [],
+   "pasta": 0,
+   "notas": "<p>El comando de ejemplo del manual. El nombre viene del mote que le pusieron a Fidel en el cole por sus arrebatos comunistas («Los de Fidelkastro, así, con ka»).</p>"
+  },
+  "items": [],
+  "effects": [],
+  "folder": "jHBPesEBPycxExnv",
+  "sort": 9,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Los de Fidelkastro",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/iconos/emblema-am.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 1,
+   "height": 1,
+   "disposition": 1,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "comando-fidelkastro"
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ }
 ]

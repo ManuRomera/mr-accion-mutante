@@ -1,0 +1,232 @@
+[
+ {
+  "categoria": "Miembro tullido",
+  "ineptitud": "torpeza",
+  "descripcion": "Has perdido el movimiento de una parte del cuerpo o directamente esa parte entera. Decide cuál. Te desenvuelves bastante bien sin ella, sea compensándolo con otras partes de tu cuerpo o con ingenios ortopédicos, pero a veces ni con esas.",
+  "ejemplos": [
+   "Tres dedos menos",
+   "Manca",
+   "Cojera",
+   "Pierna tullida",
+   "Brazo tullido",
+   "Piernas asimétricas"
+  ]
+ },
+ {
+  "categoria": "Tembleques y convulsiones",
+  "ineptitud": "torpeza",
+  "descripcion": "Puede que te tiemble (mucho) el pulso, que tengas calambres esporádicos, rampas o convulsiones inesperadas de origen incierto. O tal vez te afecte un tic en los momentos más inoportunos.",
+  "ejemplos": [
+   "Pulso precario",
+   "Manos de mantequilla",
+   "Impaciente",
+   "¡No puedo pisar las líneas!",
+   "Convulsiones aleatorias"
+  ]
+ },
+ {
+  "categoria": "Malformaciones varias",
+  "ineptitud": "torpeza",
+  "descripcion": "Una parte de tu anatomía está retorcida, deformada o atrofiada. Puede ser algo más o menos funcional o un pingajo que intentas mantener quieto mientras tratas de llevar una vida normal.",
+  "ejemplos": [
+   "Muñones",
+   "Hipertrofia",
+   "Dedos como berenjenas",
+   "Pie deforme",
+   "Tetas mastodónticas",
+   "Cola vestigial descontrolada",
+   "Barriga cervecera"
+  ]
+ },
+ {
+  "categoria": "Secreciones chungas",
+  "ineptitud": "torpeza",
+  "descripcion": "En ocasiones, tu cuerpo secreta algo de manera involuntaria que suele acabar derramándose sobre tus pies o aquello que estás manipulando, poniéndote las cosas difíciles.",
+  "ejemplos": [
+   "Piel resbaladiza",
+   "Mar de sudor",
+   "Babeo",
+   "Derrames purulentos"
+  ]
+ },
+ {
+  "categoria": "Habilidades patéticas",
+  "ineptitud": "torpeza",
+  "descripcion": "Puede que siempre hayas sido torpe con ciertas cosas o que no tengas ni idea sobre cierta habilidad que suele ser fundamental para los demás.",
+  "ejemplos": [
+   "No he cogido una herramienta en mi vida",
+   "Los cacharros eléctricos me odian",
+   "Si es frágil, lo rompo",
+   "Equilibrio nefasto"
+  ]
+ },
+ {
+  "categoria": "Lisiado",
+  "ineptitud": "debilidad",
+  "descripcion": "Una herida mal curada. Huesos desgastados. Esa hernia o úlcera que aparece cuando menos te lo esperas. Estás algo estropeado y los dolores te lo recuerdan de vez en cuando.",
+  "ejemplos": [
+   "Espalda molida",
+   "Hernia discal",
+   "Úlcera gástrica",
+   "Pulmones podridos",
+   "Herida mal curada",
+   "Cervicales trituradas"
+  ]
+ },
+ {
+  "categoria": "Reacciones chungas",
+  "ineptitud": "debilidad",
+  "descripcion": "Puede que sufras una o varias alergias o alguna reacción debilitante incontrolada. Sea lo que sea, cuando aparece, te quedas muy flojeras.",
+  "ejemplos": [
+   "Cagalera nerviosa",
+   "Alergias desconocidas",
+   "Eso me da dentera",
+   "Catálogo andante de enfermedades",
+   "Miedo a las alturas",
+   "Erección involuntaria debilitante",
+   "Tos chunga"
+  ]
+ },
+ {
+  "categoria": "Esmirriado",
+  "ineptitud": "debilidad",
+  "descripcion": "Da igual lo que te esfuerces y las horas de gimnasio que le eches, das penica. Seguramente eres delgado hasta extremos alarmantes, pero también podrías ser del tipo lozano que tiene cartílagos en vez de huesos.",
+  "ejemplos": [
+   "Sedentaria",
+   "Escuálido",
+   "Tirillas",
+   "Blandengue"
+  ]
+ },
+ {
+  "categoria": "Déficit de algo",
+  "ineptitud": "debilidad",
+  "descripcion": "Tu cuerpo tiene problemas para generar algún componente (calcio, hierro, cosas así) o puede que duermas mal. Sueles corregirlo con medicación o tomando un descanso cuando toca, pero a veces la bajona te pilla en mitad del fregao.",
+  "ejemplos": [
+   "Famélico crónico",
+   "Anemia chunga",
+   "No duermo dos horas seguidas"
+  ]
+ },
+ {
+  "categoria": "Monazo",
+  "ineptitud": "debilidad",
+  "descripcion": "Que sí, que tú controlas, ya lo sabemos. Pero a veces el cuerpo reclama su dosis, te pilla en mal momento y te quedas pajarito.",
+  "ejemplos": [
+   "¿Dónde está mi petaca?",
+   "Dame veneno",
+   "La bajona de María",
+   "§"
+  ]
+ },
+ {
+  "categoria": "Disfunciones y trastornos",
+  "ineptitud": "estupidez",
+  "descripcion": "No eres un enfermo, eres una persona con una enfermedad. Pero, joder, cuando la enfermedad toma las riendas, te jode bien la vida.",
+  "ejemplos": [
+   "Es que me pegaban de pequeño",
+   "Pánico a los niños",
+   "Me siguen los GAL",
+   "Si cierro los ojos dejará de existir",
+   "Manía compulsiva (contar las cosas, lavarte las manos, repetir lo mismo una y otra vez…)"
+  ]
+ },
+ {
+  "categoria": "Justo de neuronas",
+  "ineptitud": "estupidez",
+  "descripcion": "No pillas la mitad de las cosas. No eres absolutamente tonto, pero sí en un porcentaje preocupante. Y cuando la cosa depende de pillar algo rápido, llegan los problemas.",
+  "ejemplos": [
+   "¡Si no lo hago así, no me sale!",
+   "Analfabeta",
+   "Lerdo",
+   "No lo pillo"
+  ]
+ },
+ {
+  "categoria": "Lagunas mentales",
+  "ineptitud": "estupidez",
+  "descripcion": "A veces te quedas en blanco, con cara de imbécil. Y suele pasarte cuando más necesitas darle al coco.",
+  "ejemplos": [
+   "Me falla la RAM",
+   "Ha sido un lapsus",
+   "No sé de qué me hablas"
+  ]
+ },
+ {
+  "categoria": "Sentido atrofiado",
+  "ineptitud": "estupidez",
+  "descripcion": "Tal vez estás sordo como una tapia o cegato. Puede que perdieras el sentido del tacto y no sepas diferenciar una granada de la mano de tu sobrino o que seas incapaz de disfrutar del olor del napalm por la mañana.",
+  "ejemplos": [
+   "Sordo como una tapia",
+   "Cegarruta",
+   "Olfato y gusto atrofiados"
+  ]
+ },
+ {
+  "categoria": "Enterao",
+  "ineptitud": "estupidez",
+  "descripcion": "Crees que sabes más que nadie, pero sabes menos de lo que piensas. Sueles creer que estás en lo cierto y te niegas a reconocer ninguna otra opción. Solo una de cada diez veces tienes razón, pero a ti te vale.",
+  "ejemplos": [
+   "Puedo hablar con los bichos (y me lo creo)",
+   "Eso es así y punto",
+   "Cuñadismo",
+   "§"
+  ]
+ },
+ {
+  "categoria": "Escamochado",
+  "ineptitud": "asocialidad",
+  "descripcion": "Debido a un fuerte leñazo, accidente o pelea del pasado, tu carrocería quedó maltrecha. Puede ser una fea cicatriz, que te falte una oreja, la punta de tres dedos o la nariz. No afecta a tus movimientos, pero te da un aspecto singular.",
+  "ejemplos": [
+   "Fea",
+   "Como el de Los Goonies",
+   "Difícil de mirar"
+  ]
+ },
+ {
+  "categoria": "Bicho raro",
+  "ineptitud": "asocialidad",
+  "descripcion": "No es algo que hayas decidido, te sale así de libre. Puede ser tu manera de vestir, de hablar o de comportarte, pero pareces rarito a ojos de los demás, incluso entre la fauna ranciapocalíptica.",
+  "ejemplos": [
+   "Asilvestrao",
+   "Pinta chunga",
+   "Bicho raro",
+   "De otro planeta"
+  ]
+ },
+ {
+  "categoria": "Efluvios tóxicos",
+  "ineptitud": "asocialidad",
+  "descripcion": "Hueles mal. Sudas a mares. Se te cae el moco. Te sale una borra grasienta de todos los pliegues del cuerpo. O puede que un poco de todo eso. Mucho te tiene que querer alguien para permanecer a tu lado más de lo imprescindible.",
+  "ejemplos": [
+   "Olor a perro mojado",
+   "Sudor crónico",
+   "Mugrienta",
+   "Cascada de mocos"
+  ]
+ },
+ {
+  "categoria": "Carácter de mierda",
+  "ineptitud": "asocialidad",
+  "descripcion": "Puede que seas un puto cascarrabias o un triste, pero a veces no hay quien te soporte.",
+  "ejemplos": [
+   "Intensito",
+   "Crispante",
+   "Sangre de horchata",
+   "Tacto en el culo",
+   "Paciencia nula"
+  ]
+ },
+ {
+  "categoria": "Discapacidad comunicativa",
+  "ineptitud": "asocialidad",
+  "descripcion": "Sordo, mudo, sordomudo, sordociego… Te tocó la lotería y el premio fue una barrera importante entre el mundo de los sentidos y tú. Si dispones de tiempo, y si la gente le echa voluntad, puedes entenderte, pero a veces es un calvario, oigan.",
+  "ejemplos": [
+   "Tartaja",
+   "Dislexia masiva",
+   "Hablar como el culo",
+   "Voz ridícula",
+   "Justica de idiomas"
+  ]
+ }
+]

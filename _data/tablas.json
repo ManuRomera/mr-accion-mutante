@@ -1,448 +1,4363 @@
 [
-  {
-    "_id": "02qRXjtnj4mijv9G",
-    "name": "Seguridad de la Mansión Orujo (1d10)",
-    "description": "<p><b>Origen:</b> Capítulo 6 · Mi Pequeño Poni de los Cojones (pág. 180)</p>",
-    "img": "systems/mr-accion-mutante/assets/iconos/emblema-am.webp",
-    "formula": "1d10",
-    "replacement": true,
-    "displayRoll": true,
-    "results": [
-      {
-        "_id": "Kkyo4hu8LUXzZz09",
-        "type": "text",
-        "name": "Patrulla de drones de combate",
-        "description": "Patrulla de drones de combate: Dos drones sobrevuelan el jardín con focos infrarrojos (PF 6, Salud 2).",
-        "img": "systems/mr-accion-mutante/assets/iconos/emblema-am.webp",
-        "weight": 2,
-        "range": [
-          1,
-          2
-        ],
-        "drawn": false,
-        "flags": {}
-      },
-      {
-        "_id": "AVeeZLXQPFVArPPu",
-        "type": "text",
-        "name": "Láseres de movimiento en el pasillo",
-        "description": "Láseres de movimiento en el pasillo: Red de haces invisibles conectada a torreta aturdidora (daño 2/4).",
-        "img": "systems/mr-accion-mutante/assets/iconos/emblema-am.webp",
-        "weight": 2,
-        "range": [
-          3,
-          4
-        ],
-        "drawn": false,
-        "flags": {}
-      },
-      {
-        "_id": "hoYwmKqMcJyNvO1K",
-        "type": "text",
-        "name": "Androide S-TIR-A2 de guardia",
-        "description": "Androide S-TIR-A2 de guardia: Vigila el acceso con bandeja y táser integrado (PF 7, PM 8).",
-        "img": "systems/mr-accion-mutante/assets/iconos/emblema-am.webp",
-        "weight": 2,
-        "range": [
-          5,
-          6
-        ],
-        "drawn": false,
-        "flags": {}
-      },
-      {
-        "_id": "AsZLJh3P37csPFCf",
-        "type": "text",
-        "name": "Cerradura biométrica Orujo",
-        "description": "Cerradura biométrica Orujo: Exige huella/contraseña de Patricia o jaquear a P5.",
-        "img": "systems/mr-accion-mutante/assets/iconos/emblema-am.webp",
-        "weight": 2,
-        "range": [
-          7,
-          8
-        ],
-        "drawn": false,
-        "flags": {}
-      },
-      {
-        "_id": "lpWxWcrSSzsqhofJ",
-        "type": "text",
-        "name": "Perros dóberman cibernéticos",
-        "description": "Perros dóberman cibernéticos: Dos canes con mandíbulas de titanio sueltos por la planta baja (PF 5, daño 2/4, Salud 4).",
-        "img": "systems/mr-accion-mutante/assets/iconos/emblema-am.webp",
-        "weight": 2,
-        "range": [
-          9,
-          10
-        ],
-        "drawn": false,
-        "flags": {}
-      }
+ {
+  "_id": "bCLVLISPl671SfVe",
+  "name": "Puertas del zigurat",
+  "img": "systems/mr-accion-mutante/assets/iconos/cat-tabla.webp",
+  "description": "<p>Revelación Mariana. Cada vez que los pejotas abren una puerta de la planta 3 (puede salir el mismo resultado varias veces). El 0 cuenta como 10.</p>",
+  "results": [
+   {
+    "_id": "5MG8NPtkz7D6KgR1",
+    "type": "text",
+    "description": "<p>Un osario. Varios esqueletos de mineros muertos y de víctimas de sus correrías se acumulan en un cuartillo minúsculo y se desparraman sobre los pejotas dándoles un susto de muerte (1 punto de daño mental, al menos la primera vez que les pase).</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     9,
+     10
     ],
-    "folder": null,
-    "flags": {
-      "mr-accion-mutante": {
-        "clave": "seguridad-mansion-orujo"
-      }
-    },
+    "drawn": false,
+    "flags": {},
     "_stats": {
-      "systemId": "mr-accion-mutante",
-      "systemVersion": "1.0.0",
-      "coreVersion": "13",
-      "createdTime": 1762320000000,
-      "modifiedTime": 1762320000000
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
     }
+   },
+   {
+    "_id": "ujxZbM3FVboCFxfQ",
+    "type": "text",
+    "description": "<p>Niño castigado. Un niño lleno de tizne y más mosqueado que asustado ha sido encerrado en un cuartucho que solo puede abrirse desde fuera. LA TRAMpA HIDRÁULICA El niño tiene algún tipo de deformidad que hace pensar en mutaciones chungas (tres orejas, siete dedos en cada mano…). Es uno de los niños puteados de los que te hablaremos más adelante. Su primera impresión será confundir a los pejotas con mineros locos, pero, si le tratan bien, podría ser de ayuda más adelante.</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     7,
+     8
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "MedK4sjbZinPbirg",
+    "type": "text",
+    "description": "<p>Despensa. Un pequeño cuartucho con comida diversa: latas de fabada, nata en spray de Chin-1RIA, cigarillos Condados, gaseosa y una lata de Cat-chaw. Esta lata sirve como flipada a la hora de defenderse de los bichos esmayaos.</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     5,
+     6
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "HooNiYCyBARMX9t0",
+    "type": "text",
+    "description": "<p>Bichos esmayaos. Consulta la sección del mismo nombre, un poco más adelante, pero ten en cuenta que el bicho les saltará a los pejotas a la cara, a lo alien, en cuanto abran la puerta.</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     3,
+     4
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "OySyhL36EGFqJCXz",
+    "type": "text",
+    "description": "<p>Equipo molón. Mira qué suerte. Vuelve a tirar el dado. Con un 7-10 encuentran una caja de munición del arma de fuego más pequeña que tengan; con un 4-6, una caja de munición del arma de fuego más grande; con un 2-3, tres granadas caseras (explosivos menores), y con un 1, dos revientatúneles (explosivos medios). Los niños puteados En los puntos marcados en el mapa hay pequeños grupos de niños que manipulan la marigualda para extraer la resina y acelerar el secado de las hojas y los cogollos. Cerca de ellos siempre hay algún minero loco de guardia (también marcado en el mapa), que se encarga de que hagan su trabajo. De estas zonas sale el humo que afecta el zigurat. Los niños han sido raptados de pueblos y asentamientos mineros axturianos y forzados a trabajar en la preparación de la droga. Si los pejotas les ayudan y les prometen la libertad, tendrán unos interesantes aliados en lo que resta de aventura. Por cada grupo liberado, los pejotas obtienen 1 punto de puteo que pueden poner en un fondo común. Cada vez que usen uno de estos puntos, conseguirán que un grupete de niños aparezca y putee al enemigo de turno con alguna de sus taras. Si los pejotas llegan chungos de salud a esta parte de la aventura, puedes ofrecerles alguna ayudita más por parte de los niños puteados en caso de que se hayan portado bien con ellos: tres cajas de marigualda especial, que actúa como un calmante «Relax» (ver página 72). La marigualda Cuando la Virgen del Carmen se estrelló en esta zona, uno de sus tres condensadores de refractancia petó y liberó gran cantidad de mierda radiactiva que, aún hoy, afecta al lugar. Uno de los efectos de aquello fue la mutación de una especie de marihuana silvestre autóctona que crecía por la zona, que pasó de ser de color verde a un amarillo dorado la mar de chulo. Coloca más o menos lo mismo, pero a los pijos les vuelve locos eso de fumar hierba dorada y se está cotizando a precios astronómicos.</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     1,
+     2
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   }
+  ],
+  "formula": "1d10",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+   "default": 0
   },
-  {
-    "_id": "1TpFzkrROIQQS4aP",
-    "name": "Reacción al Globazo en la Fiesta (1d10)",
-    "description": "<p><b>Origen:</b> Capítulo 6 · Mi Pequeño Poni de los Cojones (pág. 182)</p>",
-    "img": "systems/mr-accion-mutante/assets/iconos/emblema-am.webp",
-    "formula": "1d10",
-    "replacement": true,
-    "displayRoll": true,
-    "results": [
-      {
-        "_id": "gdpxwA2K9jQx5oBY",
-        "type": "text",
-        "name": "Potada monumental",
-        "description": "Potada monumental: Vomita encima del vestido de diseño de una marquesa pija; todo el salón le mira.",
-        "img": "systems/mr-accion-mutante/assets/iconos/emblema-am.webp",
-        "weight": 2,
-        "range": [
-          1,
-          2
-        ],
-        "drawn": false,
-        "flags": {}
-      },
-      {
-        "_id": "nSeRYWhxaqku4laM",
-        "type": "text",
-        "name": "Exaltación terrorista",
-        "description": "Exaltación terrorista: Se sube a la mesa del bufé a cantar el himno de Acción Mutante a grito pelado.",
-        "img": "systems/mr-accion-mutante/assets/iconos/emblema-am.webp",
-        "weight": 2,
-        "range": [
-          3,
-          4
-        ],
-        "drawn": false,
-        "flags": {}
-      },
-      {
-        "_id": "22tzB3D8K8tUUGYc",
-        "type": "text",
-        "name": "Paranoia aguda",
-        "description": "Paranoia aguda: Cree que los sirvientes morenitos son reptiles alienígenas e intenta placar al más cercano.",
-        "img": "systems/mr-accion-mutante/assets/iconos/emblema-am.webp",
-        "weight": 2,
-        "range": [
-          5,
-          6
-        ],
-        "drawn": false,
-        "flags": {}
-      },
-      {
-        "_id": "0cNLMaxaVviagEKe",
-        "type": "text",
-        "name": "Amor robótico",
-        "description": "Amor robótico: Se enamora perdidamente de un androide S-TIR-A2 y trata de morrearlo en la pista.",
-        "img": "systems/mr-accion-mutante/assets/iconos/emblema-am.webp",
-        "weight": 2,
-        "range": [
-          7,
-          8
-        ],
-        "drawn": false,
-        "flags": {}
-      },
-      {
-        "_id": "ZacW6pZUvaw2X7jE",
-        "type": "text",
-        "name": "Coma etílico selectivo",
-        "description": "Coma etílico selectivo: Se desploma debajo de la mesa de canapés durante media hora (oculto pero inconsciente).",
-        "img": "systems/mr-accion-mutante/assets/iconos/emblema-am.webp",
-        "weight": 2,
-        "range": [
-          9,
-          10
-        ],
-        "drawn": false,
-        "flags": {}
-      }
-    ],
-    "folder": null,
-    "flags": {
-      "mr-accion-mutante": {
-        "clave": "reaccion-globazo"
-      }
-    },
-    "_stats": {
-      "systemId": "mr-accion-mutante",
-      "systemVersion": "1.0.0",
-      "coreVersion": "13",
-      "createdTime": 1762320000000,
-      "modifiedTime": 1762320000000
-    }
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "puertas-zigurat"
+   }
   },
-  {
-    "_id": "bCLVLISPl671SfVe",
-    "name": "Puertas de la Trampa Hidráulica del Zigurat (1d10)",
-    "description": "<p><b>Origen:</b> Capítulo 6 · Revelación Mariana (pág. 197)</p>",
-    "img": "systems/mr-accion-mutante/assets/iconos/emblema-am.webp",
-    "formula": "1d10",
-    "replacement": true,
-    "displayRoll": true,
-    "results": [
-      {
-        "_id": "YSVIOVudLZDjJbPU",
-        "type": "text",
-        "name": "Se abre la Puerta 1 (Norte) y se cierra la 3",
-        "description": "Se abre la Puerta 1 (Norte) y se cierra la 3: El flujo hidráulico empuja hacia el pasillo exterior.",
-        "img": "systems/mr-accion-mutante/assets/iconos/emblema-am.webp",
-        "weight": 2,
-        "range": [
-          1,
-          2
-        ],
-        "drawn": false,
-        "flags": {}
-      },
-      {
-        "_id": "OR6Cbad5IJeI8kwj",
-        "type": "text",
-        "name": "Se abre la Puerta 2 (Este) y se cierra la 4",
-        "description": "Se abre la Puerta 2 (Este) y se cierra la 4: Queda despejado el acceso hacia el nivel intermedio de celdas.",
-        "img": "systems/mr-accion-mutante/assets/iconos/emblema-am.webp",
-        "weight": 2,
-        "range": [
-          3,
-          4
-        ],
-        "drawn": false,
-        "flags": {}
-      },
-      {
-        "_id": "7Qq1wDK3AujL09Mz",
-        "type": "text",
-        "name": "Se abren las Puertas 3 y 5 simultáneamente",
-        "description": "Se abren las Puertas 3 y 5 simultáneamente: Sale un bicho esmayao hambriento del conducto lateral.",
-        "img": "systems/mr-accion-mutante/assets/iconos/emblema-am.webp",
-        "weight": 2,
-        "range": [
-          5,
-          6
-        ],
-        "drawn": false,
-        "flags": {}
-      },
-      {
-        "_id": "KvYPw9M6yGOSGPb6",
-        "type": "text",
-        "name": "Se abre la Puerta 4 (Oeste) hacia la rampa superior",
-        "description": "Se abre la Puerta 4 (Oeste) hacia la rampa superior: Chorro de vapor hirviente (P6 o 1 daño).",
-        "img": "systems/mr-accion-mutante/assets/iconos/emblema-am.webp",
-        "weight": 2,
-        "range": [
-          7,
-          8
-        ],
-        "drawn": false,
-        "flags": {}
-      },
-      {
-        "_id": "DSKjowGk36ZSmzMe",
-        "type": "text",
-        "name": "Cortocircuito hidráulico",
-        "description": "Cortocircuito hidráulico: Todas las compuertas del anillo quedan medio abiertas un turno (Torpeza P7 para pasar).",
-        "img": "systems/mr-accion-mutante/assets/iconos/emblema-am.webp",
-        "weight": 2,
-        "range": [
-          9,
-          10
-        ],
-        "drawn": false,
-        "flags": {}
-      }
-    ],
-    "folder": null,
-    "flags": {
-      "mr-accion-mutante": {
-        "clave": "puertas-zigurat"
-      }
-    },
-    "_stats": {
-      "systemId": "mr-accion-mutante",
-      "systemVersion": "1.0.0",
-      "coreVersion": "13",
-      "createdTime": 1762320000000,
-      "modifiedTime": 1762320000000
-    }
-  },
-  {
-    "_id": "TnafGDD0twdnSMOD",
-    "name": "Generador Ranciapocalíptico de Planetas (1d10)",
-    "description": "<p><b>Origen:</b> Capítulo 4 · El Sistema Lácteo (págs. 128–137)</p>",
-    "img": "systems/mr-accion-mutante/assets/iconos/emblema-am.webp",
-    "formula": "1d10",
-    "replacement": true,
-    "displayRoll": true,
-    "results": [
-      {
-        "_id": "67CLVZPXqzybTkDQ",
-        "type": "text",
-        "name": "Planeta minero desértico (estilo Axturias)",
-        "description": "Planeta minero desértico (estilo Axturias): Polvo rojo, cero mujeres y mineros desquiciados con escopetas.",
-        "img": "systems/mr-accion-mutante/assets/iconos/emblema-am.webp",
-        "weight": 1,
-        "range": [
-          1,
-          1
-        ],
-        "drawn": false,
-        "flags": {}
-      },
-      {
-        "_id": "oZLKeddji29THUJb",
-        "type": "text",
-        "name": "Colonia balneario para megarricos (estilo Salina Silver)",
-        "description": "Colonia balneario para megarricos (estilo Salina Silver): Cúpulas de cristal, clínicas estéticas y seguridad letal.",
-        "img": "systems/mr-accion-mutante/assets/iconos/emblema-am.webp",
-        "weight": 1,
-        "range": [
-          2,
-          2
-        ],
-        "drawn": false,
-        "flags": {}
-      },
-      {
-        "_id": "2zwEzwJM7bOqMTMX",
-        "type": "text",
-        "name": "Mundo santuario teocrático (estilo Carlsagan)",
-        "description": "Mundo santuario teocrático (estilo Carlsagan): Catedrales parabólicas y prohibición total de ser feo.",
-        "img": "systems/mr-accion-mutante/assets/iconos/emblema-am.webp",
-        "weight": 1,
-        "range": [
-          3,
-          3
-        ],
-        "drawn": false,
-        "flags": {}
-      },
-      {
-        "_id": "VE67ahfiElyQZ5if",
-        "type": "text",
-        "name": "Vertedero orbital industrial",
-        "description": "Vertedero orbital industrial: Montañas de chatarra espacial, lluvia ácida y basureros caníbales.",
-        "img": "systems/mr-accion-mutante/assets/iconos/emblema-am.webp",
-        "weight": 1,
-        "range": [
-          4,
-          4
-        ],
-        "drawn": false,
-        "flags": {}
-      },
-      {
-        "_id": "PfMrfm7pKp5mwDuz",
-        "type": "text",
-        "name": "Colonia agrícola de carne sintética",
-        "description": "Colonia agrícola de carne sintética: Cubas clónicas con olor a tocino rancio y capataces con látigo láser.",
-        "img": "systems/mr-accion-mutante/assets/iconos/emblema-am.webp",
-        "weight": 1,
-        "range": [
-          5,
-          5
-        ],
-        "drawn": false,
-        "flags": {}
-      },
-      {
-        "_id": "Ljx3ncgnhLK8R1Vk",
-        "type": "text",
-        "name": "Prisión planetaria de máxima seguridad",
-        "description": "Prisión planetaria de máxima seguridad: Cantera helada para los mutantes más peligrosos.",
-        "img": "systems/mr-accion-mutante/assets/iconos/emblema-am.webp",
-        "weight": 1,
-        "range": [
-          6,
-          6
-        ],
-        "drawn": false,
-        "flags": {}
-      },
-      {
-        "_id": "mgnWtYXFaSXd62bv",
-        "type": "text",
-        "name": "Estación de peaje y aduanas (estilo Enlace Burgus)",
-        "description": "Estación de peaje y aduanas (estilo Enlace Burgus): Burocracia infinita y contrabando en cada hangar.",
-        "img": "systems/mr-accion-mutante/assets/iconos/emblema-am.webp",
-        "weight": 1,
-        "range": [
-          7,
-          7
-        ],
-        "drawn": false,
-        "flags": {}
-      },
-      {
-        "_id": "xhGrMwYh4ZMZovca",
-        "type": "text",
-        "name": "Paraíso fiscal y narcocolonia",
-        "description": "Paraíso fiscal y narcocolonia: Rascacielos de neón barato gobernados por el Club Gilderberg.",
-        "img": "systems/mr-accion-mutante/assets/iconos/emblema-am.webp",
-        "weight": 1,
-        "range": [
-          8,
-          8
-        ],
-        "drawn": false,
-        "flags": {}
-      },
-      {
-        "_id": "4lPphTu6alks2pAc",
-        "type": "text",
-        "name": "Planeta jungla mutágeno",
-        "description": "Planeta jungla mutágeno: Flora carnívora radiactiva y un laboratorio secreto del DCD en ruinas.",
-        "img": "systems/mr-accion-mutante/assets/iconos/emblema-am.webp",
-        "weight": 1,
-        "range": [
-          9,
-          9
-        ],
-        "drawn": false,
-        "flags": {}
-      },
-      {
-        "_id": "7iwPqM6E5zQMHeao",
-        "type": "text",
-        "name": "Asteroide taberna del Circuito Undercósmico",
-        "description": "Asteroide taberna del Circuito Undercósmico: Refugio de piratas espaciales y peleas en gravedad baja.",
-        "img": "systems/mr-accion-mutante/assets/iconos/emblema-am.webp",
-        "weight": 1,
-        "range": [
-          10,
-          10
-        ],
-        "drawn": false,
-        "flags": {}
-      }
-    ],
-    "folder": null,
-    "flags": {
-      "mr-accion-mutante": {
-        "clave": "generador-planetas"
-      }
-    },
-    "_stats": {
-      "systemId": "mr-accion-mutante",
-      "systemVersion": "1.0.0",
-      "coreVersion": "13",
-      "createdTime": 1762320000000,
-      "modifiedTime": 1762320000000
-    }
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
   }
+ },
+ {
+  "_id": "1TpFzkrROIQQS4aP",
+  "name": "Reacción chunga al globazo",
+  "img": "systems/mr-accion-mutante/assets/iconos/cat-tabla.webp",
+  "description": "<p>Movida: resistir globazo (Revelación Mariana). En un desastre, el pejota queda incapacitado para su próxima acción por esta reacción (en el libro: 0-5, 6-8, 9-10).</p>",
+  "results": [
+   {
+    "_id": "34SjMlItXsndIAWz",
+    "type": "text",
+    "description": "<p>Escalofríos y tembleques.</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     1,
+     5
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "OGA5ZrXd0uEUuzdC",
+    "type": "text",
+    "description": "<p>Vómito a chorro.</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     6,
+     8
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "aq1TcL1ObJaja397",
+    "type": "text",
+    "description": "<p>Cagalera incontenible.</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     9,
+     10
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   }
+  ],
+  "formula": "1d10",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "reaccion-globazo"
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "AJVN1yPvUTppLdAx",
+  "name": "Taras temporales (ideas del manual)",
+  "img": "systems/mr-accion-mutante/assets/iconos/cat-tabla.webp",
+  "description": "<p>Ejemplos de taras temporales del manual. No es una lista cerrada.</p>",
+  "results": [
+   {
+    "_id": "ZnXP8bT251prUGnd",
+    "type": "text",
+    "description": "<p>Acojone</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     1,
+     1
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "oAOfj4UDF1fixdV7",
+    "type": "text",
+    "description": "<p>Aturdimiento</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     2,
+     2
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "7llMhRRdxAcNdm3d",
+    "type": "text",
+    "description": "<p>Cabreo</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     3,
+     3
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "n7UdP8OYjnADWNHp",
+    "type": "text",
+    "description": "<p>Ceguera</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     4,
+     4
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "WBZxkWWQlFYC2z41",
+    "type": "text",
+    "description": "<p>Confusión</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     5,
+     5
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "wixJfJJrtuCuEsI3",
+    "type": "text",
+    "description": "<p>Depresión</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     6,
+     6
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "EI88fBd0vkGCM5oc",
+    "type": "text",
+    "description": "<p>Dolor</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     7,
+     7
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "eKypzXV4Z2A0uDn2",
+    "type": "text",
+    "description": "<p>Duda</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     8,
+     8
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "0AdyC3xDoqzZZHFr",
+    "type": "text",
+    "description": "<p>Fatiga</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     9,
+     9
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "1OSMDH12U2Dbdo3T",
+    "type": "text",
+    "description": "<p>Fractura</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     10,
+     10
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "aa8ZHJQWGsXNc6EC",
+    "type": "text",
+    "description": "<p>Envenenamiento</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     11,
+     11
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "qNhWWS5pltnLC9mk",
+    "type": "text",
+    "description": "<p>Hemorragia</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     12,
+     12
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "oeTCOsLsu3u0glll",
+    "type": "text",
+    "description": "<p>Horror</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     13,
+     13
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "Egk2LqIIR9uaRQ8a",
+    "type": "text",
+    "description": "<p>Humillación</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     14,
+     14
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "BXjsc26e4gSZDKW4",
+    "type": "text",
+    "description": "<p>Inflamación</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     15,
+     15
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "MJ1WXUTV4A3XjpU1",
+    "type": "text",
+    "description": "<p>Inseguridad</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     16,
+     16
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "UdgfijoIhnXWgtZ9",
+    "type": "text",
+    "description": "<p>Irritación</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     17,
+     17
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "JLzx9GET3AjGAcOj",
+    "type": "text",
+    "description": "<p>Mareo</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     18,
+     18
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "zfYpaxgsKY6kxRD1",
+    "type": "text",
+    "description": "<p>Pinzamiento</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     19,
+     19
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "1KZLsj0kXxKws1Wg",
+    "type": "text",
+    "description": "<p>Rampa</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     20,
+     20
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   }
+  ],
+  "formula": "1d20",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "taras-temporales"
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "afucLU0UaSM5wP0v",
+  "name": "Taras de Torpeza (ideas)",
+  "img": "systems/mr-accion-mutante/assets/iconos/cat-tabla.webp",
+  "description": "",
+  "results": [
+   {
+    "_id": "iCIqCNxlIP5jQDxB",
+    "type": "text",
+    "description": "<p>Tres dedos menos</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     1,
+     1
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "5MfQXGWFmMmOoS70",
+    "type": "text",
+    "description": "<p>Manca</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     2,
+     2
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "qFMZ1to15WQizWlm",
+    "type": "text",
+    "description": "<p>Cojera</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     3,
+     3
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "1FilaM38iSaR9K49",
+    "type": "text",
+    "description": "<p>Pierna tullida</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     4,
+     4
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "omCijekieJJfrMnQ",
+    "type": "text",
+    "description": "<p>Brazo tullido</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     5,
+     5
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "tTjSPmeWsBCLdEGd",
+    "type": "text",
+    "description": "<p>Piernas asimétricas</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     6,
+     6
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "yjiLoTMLjRIfUHxC",
+    "type": "text",
+    "description": "<p>Pulso precario</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     7,
+     7
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "kZKWg30qioZIL1uv",
+    "type": "text",
+    "description": "<p>Manos de mantequilla</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     8,
+     8
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "1JG1krLYnuBw3ow4",
+    "type": "text",
+    "description": "<p>Impaciente</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     9,
+     9
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "hkXv9dCaQsJ9JHjv",
+    "type": "text",
+    "description": "<p>¡No puedo pisar las líneas!</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     10,
+     10
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "fymEiLYeTOWLjEaD",
+    "type": "text",
+    "description": "<p>Convulsiones aleatorias</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     11,
+     11
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "4JQvTmFeRqwePxzh",
+    "type": "text",
+    "description": "<p>Muñones</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     12,
+     12
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "f4deOLwyp4LrcdaV",
+    "type": "text",
+    "description": "<p>Hipertrofia</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     13,
+     13
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "mfzP38gD9A1BeuVt",
+    "type": "text",
+    "description": "<p>Dedos como berenjenas</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     14,
+     14
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "oUFXQpVzQutj9CnT",
+    "type": "text",
+    "description": "<p>Pie deforme</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     15,
+     15
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "eFG3aKKJ0p3dhhm7",
+    "type": "text",
+    "description": "<p>Tetas mastodónticas</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     16,
+     16
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "yTGdiqJAULQwkW6o",
+    "type": "text",
+    "description": "<p>Cola vestigial descontrolada</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     17,
+     17
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "OUMsCP3g1LdGYm6Q",
+    "type": "text",
+    "description": "<p>Barriga cervecera</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     18,
+     18
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "83X30DRntMc6EEil",
+    "type": "text",
+    "description": "<p>Piel resbaladiza</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     19,
+     19
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "fN1lIBTNK64y06mf",
+    "type": "text",
+    "description": "<p>Mar de sudor</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     20,
+     20
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "qUB2E0ZB9kxEWzL5",
+    "type": "text",
+    "description": "<p>Babeo</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     21,
+     21
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "Te6uMz0cwR8ySGVg",
+    "type": "text",
+    "description": "<p>Derrames purulentos</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     22,
+     22
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "0moLZfsZl1dQzIZ2",
+    "type": "text",
+    "description": "<p>No he cogido una herramienta en mi vida</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     23,
+     23
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "u0ukgD2EQxg4AmAc",
+    "type": "text",
+    "description": "<p>Los cacharros eléctricos me odian</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     24,
+     24
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "Z9qq2qh7ZExes1lf",
+    "type": "text",
+    "description": "<p>Si es frágil, lo rompo</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     25,
+     25
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "8JHxiH3J8DdQGX8k",
+    "type": "text",
+    "description": "<p>Equilibrio nefasto</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     26,
+     26
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   }
+  ],
+  "formula": "1d26",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "taras-torpeza"
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "6YQStt6EapmvHVCp",
+  "name": "Flipadas de Torpeza (ideas)",
+  "img": "systems/mr-accion-mutante/assets/iconos/cat-tabla.webp",
+  "description": "",
+  "results": [
+   {
+    "_id": "O3rzP38Ay2X6QfYv",
+    "type": "text",
+    "description": "<p>Antebrazo con pinchos</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     1,
+     1
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "E8SZGyYdi6aIf0C9",
+    "type": "text",
+    "description": "<p>Injerto aerodeslizador</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     2,
+     2
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "46UUTPEr4AiwYf39",
+    "type": "text",
+    "description": "<p>Andador con ultrasuspensión</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     3,
+     3
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "RUiwyQOyQLaHhE3x",
+    "type": "text",
+    "description": "<p>Férula explosiva</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     4,
+     4
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "D4rvN9ai6XcBUDNJ",
+    "type": "text",
+    "description": "<p>Lapo tóxico/ácido/eléctrico/etcétera</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     5,
+     5
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "70nre5rUshCZlNVt",
+    "type": "text",
+    "description": "<p>Disparar a las piernas</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     6,
+     6
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "gcRyBrnmGsdJrDDC",
+    "type": "text",
+    "description": "<p>Fuego de cobertura</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     7,
+     7
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "zMaUL4YG6eDJQQFS",
+    "type": "text",
+    "description": "<p>Zancadilla gitana</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     8,
+     8
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "7sGoJ1nsr1urup6S",
+    "type": "text",
+    "description": "<p>Petar cerraduras y candados</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     9,
+     9
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "R6nSoFQJKFYavYrz",
+    "type": "text",
+    "description": "<p>Zanjar y vallar</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     10,
+     10
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "0ieLju8tnU5j4YKg",
+    "type": "text",
+    "description": "<p>Arreglar cacharros</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     11,
+     11
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "tP2DowB7ebt4gvb1",
+    "type": "text",
+    "description": "<p>Trepar como un mono</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     12,
+     12
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "84IhnQWlxJLPekOn",
+    "type": "text",
+    "description": "<p>Escabullirse</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     13,
+     13
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "t0CwayS7obQQNd7R",
+    "type": "text",
+    "description": "<p>Vaciar bolsillos</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     14,
+     14
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "w8mBJPvYH8QUq4pt",
+    "type": "text",
+    "description": "<p>Puntería del copón</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     15,
+     15
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "eRhnuNLQ9tsrLsmD",
+    "type": "text",
+    "description": "<p>Salto de gacela</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     16,
+     16
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "8g8qewIiqJr3Ifso",
+    "type": "text",
+    "description": "<p>Reptar y gatear</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     17,
+     17
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "sZIXgvikLVh2IJPc",
+    "type": "text",
+    "description": "<p>Caer de pie</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     18,
+     18
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "OzH4DzvG6TUMN844",
+    "type": "text",
+    "description": "<p>Esconderse</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     19,
+     19
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "fc92yy7TdhCR4Dv1",
+    "type": "text",
+    "description": "<p>Conducción de riesgo</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     20,
+     20
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "fDlC87Dcw3Yx3gVE",
+    "type": "text",
+    "description": "<p>§</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     21,
+     21
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   }
+  ],
+  "formula": "1d21",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "flipadas-torpeza"
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "opHoHxQDaES5ptY2",
+  "name": "Taras de Debilidad (ideas)",
+  "img": "systems/mr-accion-mutante/assets/iconos/cat-tabla.webp",
+  "description": "",
+  "results": [
+   {
+    "_id": "tNuyCba96NbFDh3o",
+    "type": "text",
+    "description": "<p>Espalda molida</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     1,
+     1
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "Y0u9b1NY5e4oYuQg",
+    "type": "text",
+    "description": "<p>Hernia discal</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     2,
+     2
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "M3wENRz63onwrUxF",
+    "type": "text",
+    "description": "<p>Úlcera gástrica</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     3,
+     3
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "8pH2F38XbWptl7Tg",
+    "type": "text",
+    "description": "<p>Pulmones podridos</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     4,
+     4
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "kMsTpFr4CcKUndWt",
+    "type": "text",
+    "description": "<p>Herida mal curada</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     5,
+     5
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "24l971yhaAT6ezXE",
+    "type": "text",
+    "description": "<p>Cervicales trituradas</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     6,
+     6
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "RAiZAj863gPOW1jY",
+    "type": "text",
+    "description": "<p>Cagalera nerviosa</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     7,
+     7
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "sA15BsFdrcLwPiAd",
+    "type": "text",
+    "description": "<p>Alergias desconocidas</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     8,
+     8
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "5LgWcon8A9n4IWY9",
+    "type": "text",
+    "description": "<p>Eso me da dentera</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     9,
+     9
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "R85UsczkQnsthU8h",
+    "type": "text",
+    "description": "<p>Catálogo andante de enfermedades</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     10,
+     10
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "U6th4uyzmWjbg41r",
+    "type": "text",
+    "description": "<p>Miedo a las alturas</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     11,
+     11
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "az1V38F3dySzS5RG",
+    "type": "text",
+    "description": "<p>Erección involuntaria debilitante</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     12,
+     12
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "w0w9F7wb5ZzZ706c",
+    "type": "text",
+    "description": "<p>Tos chunga</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     13,
+     13
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "aZR9flJNvUiHrbr3",
+    "type": "text",
+    "description": "<p>Sedentaria</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     14,
+     14
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "HPqr0EiXwgp3X4a1",
+    "type": "text",
+    "description": "<p>Escuálido</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     15,
+     15
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "v9Xsg2iTv9aW7Nks",
+    "type": "text",
+    "description": "<p>Tirillas</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     16,
+     16
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "fAizDQu0ldU1apog",
+    "type": "text",
+    "description": "<p>Blandengue</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     17,
+     17
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "9WwYuuhicTdHEXFG",
+    "type": "text",
+    "description": "<p>Famélico crónico</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     18,
+     18
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "DEZtvelMeK8gF2KZ",
+    "type": "text",
+    "description": "<p>Anemia chunga</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     19,
+     19
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "RbFi5GLcuJ2TEJiT",
+    "type": "text",
+    "description": "<p>No duermo dos horas seguidas</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     20,
+     20
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "p8ZXViomRfWGTz2e",
+    "type": "text",
+    "description": "<p>¿Dónde está mi petaca?</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     21,
+     21
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "1nMDCjkLl8ilj3Nh",
+    "type": "text",
+    "description": "<p>Dame veneno</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     22,
+     22
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "cWOchYwdNpGjHxpC",
+    "type": "text",
+    "description": "<p>La bajona de María</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     23,
+     23
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "oa5YzJBWTiaDSZNt",
+    "type": "text",
+    "description": "<p>§</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     24,
+     24
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   }
+  ],
+  "formula": "1d24",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "taras-debilidad"
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "ghUxEALAwAHb1eIW",
+  "name": "Flipadas de Debilidad (ideas)",
+  "img": "systems/mr-accion-mutante/assets/iconos/cat-tabla.webp",
+  "description": "",
+  "results": [
+   {
+    "_id": "Ovyaq2ePUDX8Uv3K",
+    "type": "text",
+    "description": "<p>Dedo meñique de acero</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     1,
+     1
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "PT6N3M2KO8ep06fB",
+    "type": "text",
+    "description": "<p>Colmillos biónicos de Drácula</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     2,
+     2
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "B2F3aqHLZ5Tj2vpY",
+    "type": "text",
+    "description": "<p>Coderas rompetochas</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     3,
+     3
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "XY5lelkq0QWuZav2",
+    "type": "text",
+    "description": "<p>Subidote (cuando tomo eso)</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     4,
+     4
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "RnMRRJyZUwCwi5ai",
+    "type": "text",
+    "description": "<p>No me calientes que me hundo</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     5,
+     5
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "myc3B0gFyGd6jtYf",
+    "type": "text",
+    "description": "<p>De aquí no te mueves</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     6,
+     6
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "qAxD1qSGphFEcW83",
+    "type": "text",
+    "description": "<p>Mordisco caníbal</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     7,
+     7
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "LZDgdhNzxVWpYsfh",
+    "type": "text",
+    "description": "<p>Putorrodillazo del dolor</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     8,
+     8
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "Xl0GVyNbkDqxSpgf",
+    "type": "text",
+    "description": "<p>Resistir el biruji/caloraco</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     9,
+     9
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "uqo3gAqioQyXZquX",
+    "type": "text",
+    "description": "<p>Hígado de acero</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     10,
+     10
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "qjwb7xE9phXU4guv",
+    "type": "text",
+    "description": "<p>Aguantar el sueño</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     11,
+     11
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "dxZccal6oFIAX7Lr",
+    "type": "text",
+    "description": "<p>Mantenerse en pie cuando todos caen</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     12,
+     12
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "CjdmSL9Q9dFk0jJ9",
+    "type": "text",
+    "description": "<p>§</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     13,
+     13
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   }
+  ],
+  "formula": "1d13",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "flipadas-debilidad"
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "vuIHNsoamFaKosC3",
+  "name": "Taras de Estupidez (ideas)",
+  "img": "systems/mr-accion-mutante/assets/iconos/cat-tabla.webp",
+  "description": "",
+  "results": [
+   {
+    "_id": "AjE7mz5MkLZ4Xjk7",
+    "type": "text",
+    "description": "<p>Es que me pegaban de pequeño</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     1,
+     1
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "90XwZnXxcWgfFzcp",
+    "type": "text",
+    "description": "<p>Pánico a los niños</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     2,
+     2
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "5nYeSKpYAT3yDvcw",
+    "type": "text",
+    "description": "<p>Me siguen los GAL</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     3,
+     3
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "6yuufNTiOL8ufJ46",
+    "type": "text",
+    "description": "<p>Si cierro los ojos dejará de existir</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     4,
+     4
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "ljL0Y5g5MNfbIyET",
+    "type": "text",
+    "description": "<p>Manía compulsiva (contar las cosas, lavarte las manos, repetir lo mismo una y otra vez…)</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     5,
+     5
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "5wd4v6t6xGaRnA5h",
+    "type": "text",
+    "description": "<p>¡Si no lo hago así, no me sale!</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     6,
+     6
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "gAj4OqiIWocr8LNy",
+    "type": "text",
+    "description": "<p>Analfabeta</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     7,
+     7
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "2D9ePCTCDlG4p6OT",
+    "type": "text",
+    "description": "<p>Lerdo</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     8,
+     8
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "SZjtvQpelFmP23vt",
+    "type": "text",
+    "description": "<p>No lo pillo</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     9,
+     9
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "u2xWcturWRVKAnid",
+    "type": "text",
+    "description": "<p>Me falla la RAM</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     10,
+     10
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "9Ru3exgP2jsSwQbr",
+    "type": "text",
+    "description": "<p>Ha sido un lapsus</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     11,
+     11
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "8zSkSIhp38RonZwv",
+    "type": "text",
+    "description": "<p>No sé de qué me hablas</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     12,
+     12
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "3Ep2A37zPfXj87oC",
+    "type": "text",
+    "description": "<p>Sordo como una tapia</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     13,
+     13
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "uqx6cMJ3mEIJF5iZ",
+    "type": "text",
+    "description": "<p>Cegarruta</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     14,
+     14
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "3YUf6f0KFPmLHc1P",
+    "type": "text",
+    "description": "<p>Olfato y gusto atrofiados</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     15,
+     15
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "H1S2b7YWyTyjT228",
+    "type": "text",
+    "description": "<p>Puedo hablar con los bichos (y me lo creo)</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     16,
+     16
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "d2mAjzCdzAzofzye",
+    "type": "text",
+    "description": "<p>Eso es así y punto</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     17,
+     17
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "rZBv3sRHQmmrYS0b",
+    "type": "text",
+    "description": "<p>Cuñadismo</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     18,
+     18
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "q1gdYjwOeT9D5sEr",
+    "type": "text",
+    "description": "<p>§</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     19,
+     19
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   }
+  ],
+  "formula": "1d19",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "taras-estupidez"
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "HoavZrRhNU014Gzw",
+  "name": "Flipadas de Estupidez (ideas)",
+  "img": "systems/mr-accion-mutante/assets/iconos/cat-tabla.webp",
+  "description": "",
+  "results": [
+   {
+    "_id": "LQ0EOHOM44U5jQ7P",
+    "type": "text",
+    "description": "<p>Placa de memoria ampliada</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     1,
+     1
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "fu8Lzz5UG8CjG70v",
+    "type": "text",
+    "description": "<p>Lupas de aumento</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     2,
+     2
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "djM1LznLB4160221",
+    "type": "text",
+    "description": "<p>Ojo con rayos X</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     3,
+     3
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "RzC3sJ3sxgo67uSe",
+    "type": "text",
+    "description": "<p>Procesador matemático</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     4,
+     4
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "nQmF2dDjoSl2Ath3",
+    "type": "text",
+    "description": "<p>Instrucciones y diagramas</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     5,
+     5
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "v27lLYDud3hwDDI2",
+    "type": "text",
+    "description": "<p>Contratos y convenios</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     6,
+     6
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "5uYHRpGUQ8a0HEcA",
+    "type": "text",
+    "description": "<p>Moverse por los suburbios</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     7,
+     7
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "TVoXoPoezXq8Ygbf",
+    "type": "text",
+    "description": "<p>Hacer las cuentas</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     8,
+     8
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "jmRvb1E0Y0N4hhRr",
+    "type": "text",
+    "description": "<p>Diseñar cacharros electrónicos</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     9,
+     9
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "M1UJTqrGlKz5UbKD",
+    "type": "text",
+    "description": "<p>Planes destructivos</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     10,
+     10
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "YOhNEPS6B8j5EbpQ",
+    "type": "text",
+    "description": "<p>Jaquear sistemas</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     11,
+     11
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "73C6eM8uui57KOKi",
+    "type": "text",
+    "description": "<p>Rutas y mapas</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     12,
+     12
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "BBE3BmCKdWNN2HYz",
+    "type": "text",
+    "description": "<p>Supervivencia urbana</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     13,
+     13
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "XwTnQJcnDdF7VNxi",
+    "type": "text",
+    "description": "<p>Lenguaje no verbal</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     14,
+     14
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "mFut70YmSgYy4sZ5",
+    "type": "text",
+    "description": "<p>Seguir rastros</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     15,
+     15
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "pN5mrl0nqmbudFKB",
+    "type": "text",
+    "description": "<p>Calibrar el peligro</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     16,
+     16
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "M0zx1vwpI6OjIO8o",
+    "type": "text",
+    "description": "<p>Moverse a ciegas</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     17,
+     17
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "s3mXyE24G4nNVH1p",
+    "type": "text",
+    "description": "<p>¡No me la cuelas!</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     18,
+     18
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "r0bdxsPrpyfma6dJ",
+    "type": "text",
+    "description": "<p>Un paso por delante</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     19,
+     19
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "sRSWxblGlLF4t3ot",
+    "type": "text",
+    "description": "<p>§</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     20,
+     20
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   }
+  ],
+  "formula": "1d20",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "flipadas-estupidez"
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "pbUeNq7Zm2VM12A5",
+  "name": "Taras de Asocialidad (ideas)",
+  "img": "systems/mr-accion-mutante/assets/iconos/cat-tabla.webp",
+  "description": "",
+  "results": [
+   {
+    "_id": "1ZoaX7gPYnIpU70A",
+    "type": "text",
+    "description": "<p>Fea</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     1,
+     1
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "95HsOO8CPQby377k",
+    "type": "text",
+    "description": "<p>Como el de Los Goonies</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     2,
+     2
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "n9Bi0flavyS2Ptjl",
+    "type": "text",
+    "description": "<p>Difícil de mirar</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     3,
+     3
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "rTRlK13QYdLQNCTe",
+    "type": "text",
+    "description": "<p>Asilvestrao</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     4,
+     4
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "SXFnDlu5iKh8rx2t",
+    "type": "text",
+    "description": "<p>Pinta chunga</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     5,
+     5
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "SMxZXP0veeuTEkp1",
+    "type": "text",
+    "description": "<p>Bicho raro</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     6,
+     6
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "Qr5TfwfV9tna9bA7",
+    "type": "text",
+    "description": "<p>De otro planeta</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     7,
+     7
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "2MMmLJ0xxbA98axQ",
+    "type": "text",
+    "description": "<p>Olor a perro mojado</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     8,
+     8
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "KjIXzefdWMgtkRCB",
+    "type": "text",
+    "description": "<p>Sudor crónico</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     9,
+     9
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "lWYw5UJl29pXr2Y0",
+    "type": "text",
+    "description": "<p>Mugrienta</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     10,
+     10
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "Zytsr6Tv0nEOd9o2",
+    "type": "text",
+    "description": "<p>Cascada de mocos</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     11,
+     11
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "0r9l7bZkLapr1IEV",
+    "type": "text",
+    "description": "<p>Intensito</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     12,
+     12
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "jAlh1x2Wz4zeq8PD",
+    "type": "text",
+    "description": "<p>Crispante</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     13,
+     13
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "V3CQYpC0euIGZIOp",
+    "type": "text",
+    "description": "<p>Sangre de horchata</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     14,
+     14
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "wVovRxAxHEwoYtrb",
+    "type": "text",
+    "description": "<p>Tacto en el culo</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     15,
+     15
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "2AdF0Xnuqp4jyqSc",
+    "type": "text",
+    "description": "<p>Paciencia nula</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     16,
+     16
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "HR0xAQpJSLPvCM0l",
+    "type": "text",
+    "description": "<p>Tartaja</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     17,
+     17
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "dcderChAE9Yya3m4",
+    "type": "text",
+    "description": "<p>Dislexia masiva</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     18,
+     18
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "jyVnfSUFb5nI5CqB",
+    "type": "text",
+    "description": "<p>Hablar como el culo</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     19,
+     19
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "Wgxga7y5ILp6y9KM",
+    "type": "text",
+    "description": "<p>Voz ridícula</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     20,
+     20
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "F890pNpwjtgKBPkq",
+    "type": "text",
+    "description": "<p>Justica de idiomas</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     21,
+     21
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   }
+  ],
+  "formula": "1d21",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "taras-asocialidad"
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "vlq4iZmW5E1YGlDx",
+  "name": "Flipadas de Asocialidad (ideas)",
+  "img": "systems/mr-accion-mutante/assets/iconos/cat-tabla.webp",
+  "description": "",
+  "results": [
+   {
+    "_id": "6xCpngGnpk6eVsC0",
+    "type": "text",
+    "description": "<p>No me toques las palmas, que me conozco</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     1,
+     1
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "Ul6F9plzIDXR1RPf",
+    "type": "text",
+    "description": "<p>La poeta del barrio</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     2,
+     2
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "DOIUXwGTDzPBIU0b",
+    "type": "text",
+    "description": "<p>Dancing queen</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     3,
+     3
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "14d3nbT4uIrwV75k",
+    "type": "text",
+    "description": "<p>Estilazo</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     4,
+     4
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "LWZxArkt44U7uAMt",
+    "type": "text",
+    "description": "<p>Mortadelo (improvisar disfraces)</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     5,
+     5
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "elaqFPAyQ0qKdo3H",
+    "type": "text",
+    "description": "<p>Seria pero maja</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     6,
+     6
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "RU38ypbpOCkIO8Pt",
+    "type": "text",
+    "description": "<p>Buen rollito</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     7,
+     7
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "KO7kPalZVwq9lA1D",
+    "type": "text",
+    "description": "<p>Ánimo, tron</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     8,
+     8
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "GciSCN7RGIUgDO6q",
+    "type": "text",
+    "description": "<p>Cara de bueno</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     9,
+     9
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "xf07WKGEvjreRq8A",
+    "type": "text",
+    "description": "<p>Los bichos te adoran</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     10,
+     10
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "uDzxvpRtzYQnGORC",
+    "type": "text",
+    "description": "<p>Haces gracia a los niños</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     11,
+     11
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "YS8KsfLUZk08VTIq",
+    "type": "text",
+    "description": "<p>Colega de los jevis</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     12,
+     12
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "fHHnlijz9wHAyFGd",
+    "type": "text",
+    "description": "<p>Crujir con la mirada</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     13,
+     13
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "wlkbmAPzR8Bng7rA",
+    "type": "text",
+    "description": "<p>Autoridad peliculera</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     14,
+     14
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "PfY2m340UljzU8Et",
+    "type": "text",
+    "description": "<p>Inalterable</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     15,
+     15
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "ptWuJCpT3KWWJPe4",
+    "type": "text",
+    "description": "<p>Palabros técnicos</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     16,
+     16
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "YbEarYF3upgrhoNz",
+    "type": "text",
+    "description": "<p>Bulos creíbles</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     17,
+     17
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "W62gOf4c3fvvzi3p",
+    "type": "text",
+    "description": "<p>Cometarros</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     18,
+     18
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "R86GzA0FU5205pJk",
+    "type": "text",
+    "description": "<p>Hacerte el longui</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     19,
+     19
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "ubBUUCEmiPun3Uud",
+    "type": "text",
+    "description": "<p>Vender mierda a precio de oro</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     20,
+     20
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "bH1NgOYyKcz4fHx7",
+    "type": "text",
+    "description": "<p>Indignar y revolucionar</p>",
+    "name": "",
+    "img": "icons/svg/d10-grey.svg",
+    "weight": 1,
+    "range": [
+     21,
+     21
+    ],
+    "drawn": false,
+    "flags": {},
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.0.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   }
+  ],
+  "formula": "1d21",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "flipadas-asocialidad"
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ }
 ]

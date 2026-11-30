@@ -1,9 +1,18 @@
 # Registro de cambios · MR- Acción Mutante
 
+## 2.0.0 (2026-11-30)
+
+Versión rehecha desde el libro.
+
+- **Contenido fiel al manual.** La 1.0 traía pregenerados, conceptos, taras, flipadas, equipo, vehículos, penejotas y tablas inventados. Ahora todo se extrae del PDF (`tools/libro/`): los seis pregenerados reales de *Los de Fidelkastro*, los 18 conceptos, las taras y flipadas de ejemplo, el equipo de las tablas, 21 vehículos y naves, los 68 penejotas, las movidas con sus cuatro resultados y las dos tablas aleatorias del libro.
+- **Manual y aventuras completos** en diarios, con las tablas del libro, los iconos de resultado y las fichas de penejota enlazadas.
+- **Reglas revisadas** contra el capítulo 3: cero a la izquierda siempre falla, defensa contra varios atacantes, cubrirse (casi éxito y «Desorientado»), la cuarta tara temporal no se apunta, flipadas elegidas y una vez por chequeo, cualquiera puede marcar taras pagando puteo, tercer dado a elección, iniciativa sin flipadas inventadas. Pruebas con los ejemplos del libro.
+- **Fichas nuevas** (pejota, penejota, comando, vehículo, objetos) con la identidad del libro: papel sucio, bandas rojas de pincel, valores a rotulador, casillas dibujadas, figuras del libro. Modo oscuro de papel quemado.
+- **Tarjeta de chat y diálogo de chequeo** rehechos, con grados de amenaza, PF/PM del objetivo y todo lo que se puede hacer tras tirar.
+- **Panel del dejota** y **creador de pejotas** siguiendo el libro.
+- **Arte**: figuras del libro bien recortadas y retratos, tokens, vehículos, iconos y escenas propios, todos con la marca MR. Planos del libro.
+- **Dados propios** para Dice So Nice; ventanas que caben en cualquier pantalla; encuadre de retratos; portada del mundo; macros con icono propio.
+
 ## 1.0.0 (2026-11-05)
-- Lanzamiento inicial del sistema completo para Foundry VTT v13 y v14.
-- Motor puro de reglas (`module/reglas.mjs`) con cobertura de pruebas unitarias (`node --test`).
-- Tarjetas de chat interactivas con soporte completo para Flipadas, Puteo, Vuelta a la tortilla, Tercer dado, Repetir tirada, Casi éxito, Ups, Desastre, ¡A cien! y Cero a la izquierda.
-- Fichas `ApplicationV2` con memoria (`ConMemoria`), accesibilidad (`fa-universal-access`), modo compacto y conmutador entre vista Fanzine Ranciapocalíptica y vista Ficha Oficial (págs. 210–211).
-- Asistente paso a paso de creación de Pejotas y Comando, y Panel del Dejota con gestión de Puteo global, caducidad de fin de sesión, relojes de tiempo y generador de planetas.
-- Compendios LevelDB completos con todo el equipo, arsenal, vehículos, naves, conceptos, taras, flipadas, los 6 pregenerados de «Los de Fidelkastro», penejotas/bichos y el paquete `Adventure` con las 3 aventuras oficiales e integración con `MR- Dirección`.
+
+- Primera versión.

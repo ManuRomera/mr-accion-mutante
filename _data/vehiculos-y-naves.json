@@ -1,348 +1,1595 @@
 [
-  {
-    "_id": "CvDGJmzyQTd16Zfb",
-    "name": "Llamaja voladora RD500 (Gladiator edition)",
-    "type": "vehiculo",
-    "img": "systems/mr-accion-mutante/assets/iconos/cat-vehiculo.webp",
-    "system": {
-      "subtipo": "terrestre",
-      "precariedad": 5,
-      "lenazoParcial": 2,
-      "lenazoTotal": 4,
-      "salud": {
-        "value": 7,
-        "max": 7,
-        "marcadas": 0
-      },
-      "ocupantes": "1–2",
-      "calidad": 2,
-      "precio": 4500,
-      "flipadas": [
-        "Volar a ras",
-        "Giros precisos"
-      ],
-      "taras": [
-        "Remendada",
-        "Humo tóxico"
-      ],
-      "tripulacion": [],
-      "notas": "<p>Moto aerodeslizante de Donato el Mekes y sus gladiadores punkis (pág. 174).</p>"
-    },
-    "prototypeToken": {
-      "name": "Llamaja voladora RD500 (Gladiator edition)",
-      "displayName": 20,
-      "actorLink": false,
-      "disposition": 0,
-      "texture": {
-        "src": "systems/mr-accion-mutante/assets/iconos/cat-vehiculo.webp"
-      },
-      "bar1": {
-        "attribute": "salud"
-      },
-      "displayBars": 20
-    },
-    "items": [],
-    "effects": [],
-    "folder": null,
-    "flags": {
-      "mr-accion-mutante": {
-        "clave": "llamaja-gladiator"
-      }
-    },
-    "_stats": {
-      "systemId": "mr-accion-mutante",
-      "systemVersion": "1.0.0",
-      "coreVersion": "13",
-      "createdTime": 1762320000000,
-      "modifiedTime": 1762320000000
-    }
+ {
+  "_id": "PSYFHvWNh2q3bg14",
+  "name": "Vehículos",
+  "type": "Actor",
+  "sorting": "m",
+  "sort": 1,
+  "color": "#8a6d1c",
+  "folder": null,
+  "flags": {},
+  "description": "",
+  "_carpeta": true
+ },
+ {
+  "_id": "jSkSuvNTVpRiombL",
+  "name": "Naves espaciales",
+  "type": "Actor",
+  "sorting": "m",
+  "sort": 2,
+  "color": "#33586b",
+  "folder": null,
+  "flags": {},
+  "description": "",
+  "_carpeta": true
+ },
+ {
+  "_id": "8lYVCZy1eQ7iD4ra",
+  "name": "Motillo",
+  "type": "vehiculo",
+  "img": "systems/mr-accion-mutante/assets/vehiculos/veh-motillo.webp",
+  "system": {
+   "precariedad": 6,
+   "lenazo": {
+    "parcial": 2,
+    "total": 3
+   },
+   "estructura": {
+    "max": 6,
+    "marcadas": 0
+   },
+   "flipadas": [
+    "Muy manejable"
+   ],
+   "taras": [
+    "Se ahoga en las cuestas"
+   ],
+   "pasta": 500,
+   "espacial": false,
+   "pagina": 81,
+   "notas": ""
   },
-  {
-    "_id": "5F21JyaL9aNrOL7v",
-    "name": "Furgoneta de reparto del Comando",
-    "type": "vehiculo",
-    "img": "systems/mr-accion-mutante/assets/iconos/cat-vehiculo.webp",
-    "system": {
-      "subtipo": "terrestre",
-      "precariedad": 5,
-      "lenazoParcial": 3,
-      "lenazoTotal": 5,
-      "salud": {
-        "value": 10,
-        "max": 10,
-        "marcadas": 0
-      },
-      "ocupantes": "1–8",
-      "calidad": 2,
-      "precio": 6000,
-      "flipadas": [
-        "Amplio maletero para bultos",
-        "Chasis duro"
-      ],
-      "taras": [
-        "Lenta en las curvas"
-      ],
-      "tripulacion": [],
-      "notas": "<p>Furgoneta abollada para llevar a toda la banda de misión (pág. 84).</p>"
-    },
-    "prototypeToken": {
-      "name": "Furgoneta de reparto del Comando",
-      "displayName": 20,
-      "actorLink": false,
-      "disposition": 0,
-      "texture": {
-        "src": "systems/mr-accion-mutante/assets/iconos/cat-vehiculo.webp"
-      },
-      "bar1": {
-        "attribute": "salud"
-      },
-      "displayBars": 20
-    },
-    "items": [],
-    "effects": [],
-    "folder": null,
-    "flags": {
-      "mr-accion-mutante": {
-        "clave": "furgoneta-comando"
-      }
-    },
-    "_stats": {
-      "systemId": "mr-accion-mutante",
-      "systemVersion": "1.0.0",
-      "coreVersion": "13",
-      "createdTime": 1762320000000,
-      "modifiedTime": 1762320000000
-    }
+  "items": [],
+  "effects": [],
+  "folder": "PSYFHvWNh2q3bg14",
+  "sort": 0,
+  "ownership": {
+   "default": 0
   },
-  {
-    "_id": "dDwgX9jhyDe1R69G",
-    "name": "Lechera blindada de la Madera",
-    "type": "vehiculo",
-    "img": "systems/mr-accion-mutante/assets/iconos/cat-vehiculo.webp",
-    "system": {
-      "subtipo": "terrestre",
-      "precariedad": 4,
-      "lenazoParcial": 3,
-      "lenazoTotal": 6,
-      "salud": {
-        "value": 12,
-        "max": 12,
-        "marcadas": 0
-      },
-      "ocupantes": "1–10",
-      "calidad": 2,
-      "precio": 18000,
-      "flipadas": [
-        "Blindaje antidisturbios (Protección 2)",
-        "Sirena aturdidora"
-      ],
-      "taras": [
-        "Radio conectada a la central"
-      ],
-      "tripulacion": [],
-      "notas": "<p>Furgón policial acorazado de Neobilbao (pág. 85).</p>"
-    },
-    "prototypeToken": {
-      "name": "Lechera blindada de la Madera",
-      "displayName": 20,
-      "actorLink": false,
-      "disposition": 0,
-      "texture": {
-        "src": "systems/mr-accion-mutante/assets/iconos/cat-vehiculo.webp"
-      },
-      "bar1": {
-        "attribute": "salud"
-      },
-      "displayBars": 20
-    },
-    "items": [],
-    "effects": [],
-    "folder": null,
-    "flags": {
-      "mr-accion-mutante": {
-        "clave": "lechera-policial"
-      }
-    },
-    "_stats": {
-      "systemId": "mr-accion-mutante",
-      "systemVersion": "1.0.0",
-      "coreVersion": "13",
-      "createdTime": 1762320000000,
-      "modifiedTime": 1762320000000
-    }
+  "prototypeToken": {
+   "name": "Motillo",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/vehiculos/veh-motillo.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 2,
+   "height": 2,
+   "disposition": 0,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
   },
-  {
-    "_id": "pZB8QuRI12VNPHBv",
-    "name": "Carguero ligero «Fitipaldi IV»",
-    "type": "vehiculo",
-    "img": "systems/mr-accion-mutante/assets/iconos/cat-nave.webp",
-    "system": {
-      "subtipo": "espacial",
-      "precariedad": 5,
-      "lenazoParcial": 2,
-      "lenazoTotal": 4,
-      "salud": {
-        "value": 10,
-        "max": 10,
-        "marcadas": 0
-      },
-      "ocupantes": "1–8",
-      "calidad": 2,
-      "precio": 300000,
-      "flipadas": [
-        "Remolque diésel acoplado",
-        "Bodega frigorífica",
-        "Cañoncito defensivo (daño +1)"
-      ],
-      "taras": [
-        "Olor perpetuo a tocino rancio",
-        "Condensador de refractancia temperamental"
-      ],
-      "tripulacion": [],
-      "notas": "<p>Carguero de segunda mano que ofrece la Lagañas en Sestao para viajar a Axturias (pág. 121 y 188).</p>"
-    },
-    "prototypeToken": {
-      "name": "Carguero ligero «Fitipaldi IV»",
-      "displayName": 20,
-      "actorLink": false,
-      "disposition": 0,
-      "texture": {
-        "src": "systems/mr-accion-mutante/assets/iconos/cat-nave.webp"
-      },
-      "bar1": {
-        "attribute": "salud"
-      },
-      "displayBars": 20
-    },
-    "items": [],
-    "effects": [],
-    "folder": null,
-    "flags": {
-      "mr-accion-mutante": {
-        "clave": "fitipaldi-iv"
-      }
-    },
-    "_stats": {
-      "systemId": "mr-accion-mutante",
-      "systemVersion": "1.0.0",
-      "coreVersion": "13",
-      "createdTime": 1762320000000,
-      "modifiedTime": 1762320000000
-    }
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "veh-motillo",
+    "pagina": 81
+   }
   },
-  {
-    "_id": "0aaHRHTjP8tH03E9",
-    "name": "Caza espacial interceptor",
-    "type": "vehiculo",
-    "img": "systems/mr-accion-mutante/assets/iconos/cat-nave.webp",
-    "system": {
-      "subtipo": "espacial",
-      "precariedad": 3,
-      "lenazoParcial": 3,
-      "lenazoTotal": 6,
-      "salud": {
-        "value": 8,
-        "max": 8,
-        "marcadas": 0
-      },
-      "ocupantes": "1–2",
-      "calidad": 2,
-      "precio": 500000,
-      "flipadas": [
-        "Cañones láser gemelos (daño +2)",
-        "Propulsores de combate"
-      ],
-      "taras": [
-        "Sin bodega de carga"
-      ],
-      "tripulacion": [],
-      "notas": "<p>Nave de persecución empleada por mercenarios y piratas espaciales (pág. 122).</p>"
-    },
-    "prototypeToken": {
-      "name": "Caza espacial interceptor",
-      "displayName": 20,
-      "actorLink": false,
-      "disposition": 0,
-      "texture": {
-        "src": "systems/mr-accion-mutante/assets/iconos/cat-nave.webp"
-      },
-      "bar1": {
-        "attribute": "salud"
-      },
-      "displayBars": 20
-    },
-    "items": [],
-    "effects": [],
-    "folder": null,
-    "flags": {
-      "mr-accion-mutante": {
-        "clave": "caza-espacial"
-      }
-    },
-    "_stats": {
-      "systemId": "mr-accion-mutante",
-      "systemVersion": "1.0.0",
-      "coreVersion": "13",
-      "createdTime": 1762320000000,
-      "modifiedTime": 1762320000000
-    }
-  },
-  {
-    "_id": "32NilpW1CKIh8M4d",
-    "name": "Fragata recreativa turística",
-    "type": "vehiculo",
-    "img": "systems/mr-accion-mutante/assets/iconos/cat-nave.webp",
-    "system": {
-      "subtipo": "espacial",
-      "precariedad": 6,
-      "lenazoParcial": 2,
-      "lenazoTotal": 4,
-      "salud": {
-        "value": 12,
-        "max": 12,
-        "marcadas": 0
-      },
-      "ocupantes": "2–40",
-      "calidad": 2,
-      "precio": 600000,
-      "flipadas": [
-        "Bodega amplia donde colarse de polizón",
-        "Hilo musical"
-      ],
-      "taras": [
-        "Desarmada",
-        "Llena de chavales de viaje de fin de curso"
-      ],
-      "tripulacion": [],
-      "notas": "<p>Lanzadera comercial de la ruta Tierra–Axturias (pág. 187).</p>"
-    },
-    "prototypeToken": {
-      "name": "Fragata recreativa turística",
-      "displayName": 20,
-      "actorLink": false,
-      "disposition": 0,
-      "texture": {
-        "src": "systems/mr-accion-mutante/assets/iconos/cat-nave.webp"
-      },
-      "bar1": {
-        "attribute": "salud"
-      },
-      "displayBars": 20
-    },
-    "items": [],
-    "effects": [],
-    "folder": null,
-    "flags": {
-      "mr-accion-mutante": {
-        "clave": "fragata-recreativa"
-      }
-    },
-    "_stats": {
-      "systemId": "mr-accion-mutante",
-      "systemVersion": "1.0.0",
-      "coreVersion": "13",
-      "createdTime": 1762320000000,
-      "modifiedTime": 1762320000000
-    }
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
   }
+ },
+ {
+  "_id": "dTDrvuutJcPPBaas",
+  "name": "Moto de policía",
+  "type": "vehiculo",
+  "img": "systems/mr-accion-mutante/assets/vehiculos/veh-moto-de-policia.webp",
+  "system": {
+   "precariedad": 4,
+   "lenazo": {
+    "parcial": 2,
+    "total": 5
+   },
+   "estructura": {
+    "max": 8,
+    "marcadas": 0
+   },
+   "flipadas": [
+    "Minimetralleta (daño 2/4)"
+   ],
+   "taras": [
+    "Pesa demasiado"
+   ],
+   "pasta": 20000,
+   "espacial": false,
+   "pagina": 81,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "PSYFHvWNh2q3bg14",
+  "sort": 1,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Moto de policía",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/vehiculos/veh-moto-de-policia.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 2,
+   "height": 2,
+   "disposition": 0,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "veh-moto-de-policia",
+    "pagina": 81
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "DXPAUzkETboii7cx",
+  "name": "Coche viejo (Supermirafiori Turbo)",
+  "type": "vehiculo",
+  "img": "systems/mr-accion-mutante/assets/vehiculos/veh-coche-viejo-supermirafiori-turbo.webp",
+  "system": {
+   "precariedad": 6,
+   "lenazo": {
+    "parcial": 2,
+    "total": 4
+   },
+   "estructura": {
+    "max": 12,
+    "marcadas": 0
+   },
+   "flipadas": [
+    "Ambientador de pino tóxico (arma arrojadiza: +1 a P de cualquier rival si se le lanza con éxito)"
+   ],
+   "taras": [
+    "Solo sintoniza Radiolé (y no se puede apagar)",
+    "Mierda incrustada perpetua"
+   ],
+   "pasta": 1500,
+   "espacial": false,
+   "pagina": 82,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "PSYFHvWNh2q3bg14",
+  "sort": 2,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Coche viejo (Supermirafiori Turbo)",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/vehiculos/veh-coche-viejo-supermirafiori-turbo.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 2,
+   "height": 2,
+   "disposition": 0,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "veh-coche-viejo-supermirafiori-turbo",
+    "pagina": 82
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "zsyC4RSs0cqhVOgg",
+  "name": "Coche pijo",
+  "type": "vehiculo",
+  "img": "systems/mr-accion-mutante/assets/vehiculos/veh-coche-pijo.webp",
+  "system": {
+   "precariedad": 3,
+   "lenazo": {
+    "parcial": 2,
+    "total": 4
+   },
+   "estructura": {
+    "max": 10,
+    "marcadas": 0
+   },
+   "flipadas": [
+    "Impresionante (+1 a P en chequeos de Asocialidad)"
+   ],
+   "taras": [
+    "El navegador habla como una versión gangosa del coche fantástico"
+   ],
+   "pasta": 50000,
+   "espacial": false,
+   "pagina": 82,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "PSYFHvWNh2q3bg14",
+  "sort": 3,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Coche pijo",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/vehiculos/veh-coche-pijo.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 2,
+   "height": 2,
+   "disposition": 0,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "veh-coche-pijo",
+    "pagina": 82
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "e2AkebVOgR44blhv",
+  "name": "Coche de policía (Seat Toledo)",
+  "type": "vehiculo",
+  "img": "systems/mr-accion-mutante/assets/vehiculos/veh-coche-de-policia-seat-toledo.webp",
+  "system": {
+   "precariedad": 4,
+   "lenazo": {
+    "parcial": 2,
+    "total": 4
+   },
+   "estructura": {
+    "max": 15,
+    "marcadas": 0
+   },
+   "flipadas": [
+    "Láser aturdidor (provoca la tara temporal «Aturdido»)",
+    "Foco cegador (provoca la tara temporal «Cegado»)"
+   ],
+   "taras": [
+    "A veces se cala"
+   ],
+   "pasta": 30000,
+   "espacial": false,
+   "pagina": 82,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "PSYFHvWNh2q3bg14",
+  "sort": 4,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Coche de policía (Seat Toledo)",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/vehiculos/veh-coche-de-policia-seat-toledo.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 2,
+   "height": 2,
+   "disposition": 0,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "veh-coche-de-policia-seat-toledo",
+    "pagina": 82
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "duRBQFiEymRAAv34",
+  "name": "Camión Pegaso",
+  "type": "vehiculo",
+  "img": "systems/mr-accion-mutante/assets/vehiculos/veh-camion-pegaso.webp",
+  "system": {
+   "precariedad": 5,
+   "lenazo": {
+    "parcial": 3,
+    "total": 6
+   },
+   "estructura": {
+    "max": 30,
+    "marcadas": 0
+   },
+   "flipadas": [
+    "Super suspensión",
+    "Cabe de todo"
+   ],
+   "taras": [
+    "Pastillas de freno reguleras"
+   ],
+   "pasta": 60000,
+   "espacial": false,
+   "pagina": 83,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "PSYFHvWNh2q3bg14",
+  "sort": 5,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Camión Pegaso",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/vehiculos/veh-camion-pegaso.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 2,
+   "height": 2,
+   "disposition": 0,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "veh-camion-pegaso",
+    "pagina": 83
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "1oweTXOolqgemqEO",
+  "name": "Excavadora",
+  "type": "vehiculo",
+  "img": "systems/mr-accion-mutante/assets/vehiculos/veh-excavadora.webp",
+  "system": {
+   "precariedad": 5,
+   "lenazo": {
+    "parcial": 3,
+    "total": 5
+   },
+   "estructura": {
+    "max": 30,
+    "marcadas": 0
+   },
+   "flipadas": [
+    "Palazo neumático (daño 2/4)"
+   ],
+   "taras": [
+    "Pastillas de freno reguleras"
+   ],
+   "pasta": 45000,
+   "espacial": false,
+   "pagina": 83,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "PSYFHvWNh2q3bg14",
+  "sort": 6,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Excavadora",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/vehiculos/veh-excavadora.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 2,
+   "height": 2,
+   "disposition": 0,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "veh-excavadora",
+    "pagina": 83
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "SEXeACN9Lxk5cL6d",
+  "name": "Bugui (todoterreno descapotable del desierto)",
+  "type": "vehiculo",
+  "img": "systems/mr-accion-mutante/assets/vehiculos/veh-bugui-todoterreno-descapotable-del-desie.webp",
+  "system": {
+   "precariedad": 7,
+   "lenazo": {
+    "parcial": 2,
+    "total": 4
+   },
+   "estructura": {
+    "max": 9,
+    "marcadas": 0
+   },
+   "flipadas": [
+    "Ultrasuspensión"
+   ],
+   "taras": [
+    "Inestable",
+    "Cobertura mínima"
+   ],
+   "pasta": 6000,
+   "espacial": false,
+   "pagina": 83,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "PSYFHvWNh2q3bg14",
+  "sort": 7,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Bugui (todoterreno descapotable del desierto)",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/vehiculos/veh-bugui-todoterreno-descapotable-del-desie.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 2,
+   "height": 2,
+   "disposition": 0,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "veh-bugui-todoterreno-descapotable-del-desie",
+    "pagina": 83
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "RRXSArkDhnFPslsN",
+  "name": "Sanxenxo Spyder",
+  "type": "vehiculo",
+  "img": "systems/mr-accion-mutante/assets/vehiculos/veh-sanxenxo-spyder.webp",
+  "system": {
+   "precariedad": 3,
+   "lenazo": {
+    "parcial": 2,
+    "total": 4
+   },
+   "estructura": {
+    "max": 13,
+    "marcadas": 0
+   },
+   "flipadas": [
+    "Turbinas y reactores",
+    "Impresionante (+1 a P en chequeos de Asocialidad)"
+   ],
+   "taras": [
+    "Hace un ruido de la hostia"
+   ],
+   "pasta": 100000,
+   "espacial": false,
+   "pagina": 99,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "PSYFHvWNh2q3bg14",
+  "sort": 8,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Sanxenxo Spyder",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/vehiculos/veh-sanxenxo-spyder.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 2,
+   "height": 2,
+   "disposition": 0,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "veh-sanxenxo-spyder",
+    "pagina": 99
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "1c3JBNN8GIMoA3jQ",
+  "name": "Las Torcuatas (moto con sidecar)",
+  "type": "vehiculo",
+  "img": "systems/mr-accion-mutante/assets/vehiculos/veh-las-torcuatas-moto-con-sidecar.webp",
+  "system": {
+   "precariedad": 5,
+   "lenazo": {
+    "parcial": 2,
+    "total": 5
+   },
+   "estructura": {
+    "max": 9,
+    "marcadas": 0
+   },
+   "flipadas": [
+    "Modo kamikaze (sidecar explosivo)",
+    "Minimetralleta (daño 2/4)"
+   ],
+   "taras": [
+    "Más parches que un galeón pirata"
+   ],
+   "pasta": 3000,
+   "espacial": false,
+   "pagina": 99,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "PSYFHvWNh2q3bg14",
+  "sort": 9,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Las Torcuatas (moto con sidecar)",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/vehiculos/veh-las-torcuatas-moto-con-sidecar.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 2,
+   "height": 2,
+   "disposition": 0,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "veh-las-torcuatas-moto-con-sidecar",
+    "pagina": 99
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "Q05FIM5D3K81PynQ",
+  "name": "Mondongo (camionaco)",
+  "type": "vehiculo",
+  "img": "systems/mr-accion-mutante/assets/vehiculos/veh-mondongo-camionaco.webp",
+  "system": {
+   "precariedad": 4,
+   "lenazo": {
+    "parcial": 3,
+    "total": 6
+   },
+   "estructura": {
+    "max": 30,
+    "marcadas": 0
+   },
+   "flipadas": [
+    "Sala de control y espionaje (configuración 2)",
+    "Modo pesadilla (configuración 3): daño +5 de cualquier leñazo"
+   ],
+   "taras": [
+    "Modo Transformer chungo (a veces se descuajaringa y se desconfigura)"
+   ],
+   "pasta": 100000,
+   "espacial": false,
+   "pagina": 100,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "PSYFHvWNh2q3bg14",
+  "sort": 10,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Mondongo (camionaco)",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/vehiculos/veh-mondongo-camionaco.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 2,
+   "height": 2,
+   "disposition": 0,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "veh-mondongo-camionaco",
+    "pagina": 100
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "qIViUFnu4V81C4Qh",
+  "name": "Lechera (furgón policial)",
+  "type": "vehiculo",
+  "img": "systems/mr-accion-mutante/assets/vehiculos/veh-lechera-furgon-policial.webp",
+  "system": {
+   "precariedad": 6,
+   "lenazo": {
+    "parcial": 3,
+    "total": 5
+   },
+   "estructura": {
+    "max": 20,
+    "marcadas": 0
+   },
+   "flipadas": [
+    "Compartimentos secretos"
+   ],
+   "taras": [
+    "Pierde aceite"
+   ],
+   "pasta": 50000,
+   "espacial": false,
+   "pagina": 104,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "PSYFHvWNh2q3bg14",
+  "sort": 11,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Lechera (furgón policial)",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/vehiculos/veh-lechera-furgon-policial.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 2,
+   "height": 2,
+   "disposition": 0,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "veh-lechera-furgon-policial",
+    "pagina": 104
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "NPYXLCm406TLvWNo",
+  "name": "Megacarguero Orzo-Wei",
+  "type": "vehiculo",
+  "img": "systems/mr-accion-mutante/assets/vehiculos/veh-megacarguero-orzo-wei.webp",
+  "system": {
+   "precariedad": 4,
+   "lenazo": {
+    "parcial": 30,
+    "total": 60
+   },
+   "estructura": {
+    "max": 350,
+    "marcadas": 0
+   },
+   "flipadas": [
+    "Parachoques espacial imparable",
+    "Aspecto impresionante"
+   ],
+   "taras": [
+    "Leeeeeento"
+   ],
+   "pasta": 150000000,
+   "espacial": true,
+   "pagina": 120,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "jSkSuvNTVpRiombL",
+  "sort": 12,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Megacarguero Orzo-Wei",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/vehiculos/veh-megacarguero-orzo-wei.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 3,
+   "height": 3,
+   "disposition": 0,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "veh-megacarguero-orzo-wei",
+    "pagina": 120
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "B4KQYrL7rbtT8Nuk",
+  "name": "Carguero frigorífico Virgen del Pilar II",
+  "type": "vehiculo",
+  "img": "systems/mr-accion-mutante/assets/vehiculos/veh-carguero-frigorifico-virgen-del-pilar-ii.webp",
+  "system": {
+   "precariedad": 6,
+   "lenazo": {
+    "parcial": 23,
+    "total": 45
+   },
+   "estructura": {
+    "max": 150,
+    "marcadas": 0
+   },
+   "flipadas": [
+    "Turbocompresores trucados",
+    "Bazuca de vacío (daño 15/30)"
+   ],
+   "taras": [
+    "Sobrecalentamiento",
+    "Bichos en la bodega"
+   ],
+   "pasta": 20000000,
+   "espacial": true,
+   "pagina": 120,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "jSkSuvNTVpRiombL",
+  "sort": 13,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Carguero frigorífico Virgen del Pilar II",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/vehiculos/veh-carguero-frigorifico-virgen-del-pilar-ii.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 3,
+   "height": 3,
+   "disposition": 0,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "veh-carguero-frigorifico-virgen-del-pilar-ii",
+    "pagina": 120
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "ueryxRrbfOb8NaSz",
+  "name": "Carguero ligero Fitipaldi IV",
+  "type": "vehiculo",
+  "img": "systems/mr-accion-mutante/assets/vehiculos/veh-carguero-ligero-fitipaldi-iv.webp",
+  "system": {
+   "precariedad": 7,
+   "lenazo": {
+    "parcial": 13,
+    "total": 25
+   },
+   "estructura": {
+    "max": 100,
+    "marcadas": 0
+   },
+   "flipadas": [
+    "Escudo andorrano antidetección",
+    "Cañones láser baratos (daño 8/15)",
+    "Remolque diésel"
+   ],
+   "taras": [
+    "De tercera mano",
+    "Juntas de vacío defectuosas",
+    "Se te pegan los pies al suelo",
+    "Los condensadores petardean"
+   ],
+   "pasta": 300000,
+   "espacial": true,
+   "pagina": 121,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "jSkSuvNTVpRiombL",
+  "sort": 14,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Carguero ligero Fitipaldi IV",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/vehiculos/veh-carguero-ligero-fitipaldi-iv.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 3,
+   "height": 3,
+   "disposition": 0,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "veh-carguero-ligero-fitipaldi-iv",
+    "pagina": 121
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "nlFWvw5gnMmAlOP5",
+  "name": "Patrulla espacial",
+  "type": "vehiculo",
+  "img": "systems/mr-accion-mutante/assets/vehiculos/veh-patrulla-espacial.webp",
+  "system": {
+   "precariedad": 5,
+   "lenazo": {
+    "parcial": 6,
+    "total": 12
+   },
+   "estructura": {
+    "max": 50,
+    "marcadas": 0
+   },
+   "flipadas": [
+    "Estructura reforzada (Protección 10)",
+    "Metralleta espacial (daño 5/10)"
+   ],
+   "taras": [
+    "Embrague espacial duro"
+   ],
+   "pasta": 10000000,
+   "espacial": true,
+   "pagina": 121,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "jSkSuvNTVpRiombL",
+  "sort": 15,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Patrulla espacial",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/vehiculos/veh-patrulla-espacial.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 3,
+   "height": 3,
+   "disposition": 0,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "veh-patrulla-espacial",
+    "pagina": 121
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "lCgv9zoNuXWI15pK",
+  "name": "Lanzadera recreativa",
+  "type": "vehiculo",
+  "img": "systems/mr-accion-mutante/assets/vehiculos/veh-lanzadera-recreativa.webp",
+  "system": {
+   "precariedad": 4,
+   "lenazo": {
+    "parcial": 13,
+    "total": 25
+   },
+   "estructura": {
+    "max": 100,
+    "marcadas": 0
+   },
+   "flipadas": [
+    "Diseño flipante",
+    "Última tecnología",
+    "Sirven whiskey bueno"
+   ],
+   "taras": [
+    "No está hecha para maniobras de riesgo"
+   ],
+   "pasta": 80000000,
+   "espacial": true,
+   "pagina": 122,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "jSkSuvNTVpRiombL",
+  "sort": 16,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Lanzadera recreativa",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/vehiculos/veh-lanzadera-recreativa.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 3,
+   "height": 3,
+   "disposition": 0,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "veh-lanzadera-recreativa",
+    "pagina": 122
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "rGl05lNCaxL4AFUd",
+  "name": "Caza espacial Savoia",
+  "type": "vehiculo",
+  "img": "systems/mr-accion-mutante/assets/vehiculos/veh-caza-espacial-savoia.webp",
+  "system": {
+   "precariedad": 3,
+   "lenazo": {
+    "parcial": 5,
+    "total": 10
+   },
+   "estructura": {
+    "max": 40,
+    "marcadas": 0
+   },
+   "flipadas": [
+    "La hostia de rápido",
+    "Muy manejable"
+   ],
+   "taras": [
+    "Le petardean los condensadores"
+   ],
+   "pasta": 7000000,
+   "espacial": true,
+   "pagina": 122,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "jSkSuvNTVpRiombL",
+  "sort": 17,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Caza espacial Savoia",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/vehiculos/veh-caza-espacial-savoia.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 3,
+   "height": 3,
+   "disposition": 0,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "veh-caza-espacial-savoia",
+    "pagina": 122
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "jMGeljtknfESfBKo",
+  "name": "Galeón pirata Larra-on-2",
+  "type": "vehiculo",
+  "img": "systems/mr-accion-mutante/assets/vehiculos/veh-galeon-pirata-larra-on-2.webp",
+  "system": {
+   "precariedad": 7,
+   "lenazo": {
+    "parcial": 15,
+    "total": 30
+   },
+   "estructura": {
+    "max": 120,
+    "marcadas": 0
+   },
+   "flipadas": [
+    "Turbo-boost (acorta distancias)",
+    "Cañones de chatarra espacial (8/15 daño)",
+    "Ganchos de tracción"
+   ],
+   "taras": [
+    "Comido por el óxido",
+    "Demasiadas reconstrucciones"
+   ],
+   "pasta": 500000,
+   "espacial": true,
+   "pagina": 124,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "jSkSuvNTVpRiombL",
+  "sort": 18,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Galeón pirata Larra-on-2",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/vehiculos/veh-galeon-pirata-larra-on-2.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 3,
+   "height": 3,
+   "disposition": 0,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "veh-galeon-pirata-larra-on-2",
+    "pagina": 124
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "tKzQfMQVBD7reBpG",
+  "name": "Monster truck",
+  "type": "vehiculo",
+  "img": "systems/mr-accion-mutante/assets/vehiculos/veh-monster-truck.webp",
+  "system": {
+   "precariedad": 6,
+   "lenazo": {
+    "parcial": 3,
+    "total": 5
+   },
+   "estructura": {
+    "max": 25,
+    "marcadas": 0
+   },
+   "flipadas": [
+    "Suspensiones tochas",
+    "Ruedas enormes"
+   ],
+   "taras": [
+    "Equilibrio regulero",
+    "Sucio de cojones"
+   ],
+   "pasta": 20000,
+   "espacial": false,
+   "pagina": 126,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "PSYFHvWNh2q3bg14",
+  "sort": 19,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Monster truck",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/vehiculos/veh-monster-truck.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 2,
+   "height": 2,
+   "disposition": 0,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "veh-monster-truck",
+    "pagina": 126
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "JXiurz0OyzvIjKXi",
+  "name": "Llamaja voladora RD500 (Gladiator edition)",
+  "type": "vehiculo",
+  "img": "systems/mr-accion-mutante/assets/vehiculos/veh-llamaja-voladora-rd500-gladiator-edition.webp",
+  "system": {
+   "precariedad": 5,
+   "lenazo": {
+    "parcial": 2,
+    "total": 4
+   },
+   "estructura": {
+    "max": 7,
+    "marcadas": 0
+   },
+   "flipadas": [
+    "Volar a ras",
+    "Giros precisos"
+   ],
+   "taras": [
+    "Remendada",
+    "Humo tóxico"
+   ],
+   "pasta": 20000,
+   "espacial": false,
+   "pagina": 129,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "PSYFHvWNh2q3bg14",
+  "sort": 20,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Llamaja voladora RD500 (Gladiator edition)",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/vehiculos/veh-llamaja-voladora-rd500-gladiator-edition.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 2,
+   "height": 2,
+   "disposition": 0,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "veh-llamaja-voladora-rd500-gladiator-edition",
+    "pagina": 129
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "0A36Ennq13NM6Efi",
+  "name": "La Yegua (cacharro de HDemeí)",
+  "type": "vehiculo",
+  "img": "systems/mr-accion-mutante/assets/iconos/cat-vehiculo.webp",
+  "system": {
+   "precariedad": 6,
+   "lenazo": {
+    "parcial": 2,
+    "total": 3
+   },
+   "estructura": {
+    "max": 6,
+    "marcadas": 0
+   },
+   "flipadas": [
+    "Turbinas de suspensión",
+    "Pantalla de camuflaje",
+    "Ordenador de a bordo con conexiones analógicas"
+   ],
+   "taras": [
+    "Filtros chungos",
+    "Batería regulera"
+   ],
+   "pasta": 0,
+   "espacial": false,
+   "pagina": 40,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "PSYFHvWNh2q3bg14",
+  "sort": 21,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "La Yegua (cacharro de HDemeí)",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/iconos/cat-vehiculo.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 2,
+   "height": 2,
+   "disposition": 0,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "veh-la-yegua-cacharro-de-hdemei",
+    "pagina": 40
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ }
 ]

@@ -1,0 +1,5642 @@
+[
+ {
+  "_id": "ivcMlTrKJmg0AIKE",
+  "name": "Opresores",
+  "type": "Actor",
+  "sorting": "m",
+  "sort": 1,
+  "color": "#4a4a4a",
+  "folder": null,
+  "flags": {},
+  "description": "",
+  "_carpeta": true
+ },
+ {
+  "_id": "MT6k5Jx9Snm9Dvl7",
+  "name": "Oprimidos",
+  "type": "Actor",
+  "sorting": "m",
+  "sort": 2,
+  "color": "#4a4a4a",
+  "folder": null,
+  "flags": {},
+  "description": "",
+  "_carpeta": true
+ },
+ {
+  "_id": "KDJGKovUxIOSRc07",
+  "name": "El Espacio",
+  "type": "Actor",
+  "sorting": "m",
+  "sort": 3,
+  "color": "#4a4a4a",
+  "folder": null,
+  "flags": {},
+  "description": "",
+  "_carpeta": true
+ },
+ {
+  "_id": "xt97Mrvz46EVVBNb",
+  "name": "Mundo mutante",
+  "type": "Actor",
+  "sorting": "m",
+  "sort": 4,
+  "color": "#4a4a4a",
+  "folder": null,
+  "flags": {},
+  "description": "",
+  "_carpeta": true
+ },
+ {
+  "_id": "rf8k3m21azwWOYlr",
+  "name": "Aventura · Zirimiri",
+  "type": "Actor",
+  "sorting": "m",
+  "sort": 5,
+  "color": "#b3191f",
+  "folder": null,
+  "flags": {},
+  "description": "",
+  "_carpeta": true
+ },
+ {
+  "_id": "cujgJbg6uiiacPVP",
+  "name": "Aventura · Mi Pequeño Poni de los Cojones",
+  "type": "Actor",
+  "sorting": "m",
+  "sort": 6,
+  "color": "#b3191f",
+  "folder": null,
+  "flags": {},
+  "description": "",
+  "_carpeta": true
+ },
+ {
+  "_id": "FQzSu667ORdN7q0p",
+  "name": "Aventura · Revelación Mariana",
+  "type": "Actor",
+  "sorting": "m",
+  "sort": 7,
+  "color": "#b3191f",
+  "folder": null,
+  "flags": {},
+  "description": "",
+  "_carpeta": true
+ },
+ {
+  "_id": "OvWZtnHguSE7zzEX",
+  "name": "Risto Barberá, Ministro de Cultura",
+  "type": "penejota",
+  "img": "systems/mr-accion-mutante/assets/retratos/pnj-risto-barbera-ministro-de-cultura.webp",
+  "system": {
+   "cita": "Al enemigo le falta talento para derribar a la España del criterio.",
+   "pf": {
+    "valor": 6,
+    "parcial": 2,
+    "total": 4
+   },
+   "pm": {
+    "valor": 3,
+    "parcial": 3,
+    "total": 6
+   },
+   "taras": [
+    "Cuñadismo"
+   ],
+   "tarasTemporales": [],
+   "flipadas": [
+    "Los pijos le adoran",
+    "Voz de triunfito"
+   ],
+   "salud": {
+    "max": 6,
+    "marcadas": 0
+   },
+   "proteccion": 0,
+   "puteo": 0,
+   "grupo": false,
+   "pagina": 94,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "ivcMlTrKJmg0AIKE",
+  "sort": 0,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Risto Barberá, Ministro de Cultura",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/tokens/pnj-risto-barbera-ministro-de-cultura.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 1,
+   "height": 1,
+   "disposition": -1,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "pnj-risto-barbera-ministro-de-cultura",
+    "pagina": 94,
+    "paginaPdf": 96
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "Wp8pDLjTvhQ9pggN",
+  "name": "Autómata confesor",
+  "type": "penejota",
+  "img": "systems/mr-accion-mutante/assets/retratos/pnj-automata-confesor.webp",
+  "system": {
+   "cita": "Me va a rezar usted dos avemarías.",
+   "pf": {
+    "valor": 8,
+    "parcial": 1,
+    "total": 2
+   },
+   "pm": {
+    "valor": 8,
+    "parcial": 1,
+    "total": 2
+   },
+   "taras": [
+    "No puede desplazarse",
+    "Monotemático"
+   ],
+   "tarasTemporales": [],
+   "flipadas": [
+    "La música gregoriana que emite provoca la tara temporal «Afligido» a cualquiera que esté cerca",
+    "Descarga santa (daño +1) cuando se le zarandea o no se cumple con las órdenes"
+   ],
+   "salud": {
+    "max": 4,
+    "marcadas": 0
+   },
+   "proteccion": 0,
+   "puteo": 0,
+   "grupo": false,
+   "pagina": 101,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "ivcMlTrKJmg0AIKE",
+  "sort": 1,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Autómata confesor",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/tokens/pnj-automata-confesor.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 1,
+   "height": 1,
+   "disposition": -1,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "pnj-automata-confesor",
+    "pagina": 101,
+    "paginaPdf": 103
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "SJsR0BMFvA4aL3pJ",
+  "name": "Vidroncámara",
+  "type": "penejota",
+  "img": "systems/mr-accion-mutante/assets/retratos/pnj-vidroncamara.webp",
+  "system": {
+   "cita": "[Sonido de fotos, flashes o aplausos.]",
+   "pf": {
+    "valor": 7,
+    "parcial": 1,
+    "total": 2
+   },
+   "pm": {
+    "valor": 6,
+    "parcial": 2,
+    "total": 4
+   },
+   "taras": [
+    "Maniobras torpes"
+   ],
+   "tarasTemporales": [],
+   "flipadas": [
+    "Rastrear",
+    "Silenciosa"
+   ],
+   "salud": {
+    "max": 4,
+    "marcadas": 0
+   },
+   "proteccion": 0,
+   "puteo": 0,
+   "grupo": false,
+   "pagina": 102,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "ivcMlTrKJmg0AIKE",
+  "sort": 2,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Vidroncámara",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/tokens/pnj-vidroncamara.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 1,
+   "height": 1,
+   "disposition": -1,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "pnj-vidroncamara",
+    "pagina": 102,
+    "paginaPdf": 104
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "IB7ODBBXewOqanlx",
+  "name": "Dron de combate",
+  "type": "penejota",
+  "img": "systems/mr-accion-mutante/assets/retratos/pnj-dron-de-combate.webp",
+  "system": {
+   "cita": "Muere, escoria [con voz enlatada].",
+   "pf": {
+    "valor": 6,
+    "parcial": 2,
+    "total": 4
+   },
+   "pm": {
+    "valor": 8,
+    "parcial": 1,
+    "total": 2
+   },
+   "taras": [
+    "Sensor de frenada disfuncional"
+   ],
+   "tarasTemporales": [],
+   "flipadas": [
+    "Lluvia de rayitos láser (daño +1; cuando el enemigo está muy cerca)",
+    "Disparos automáticos",
+    "Autodestrucción (cuando pierde el último punto de Salud, explota y causa 3/5 a los que estén alrededor)"
+   ],
+   "salud": {
+    "max": 6,
+    "marcadas": 0
+   },
+   "proteccion": 0,
+   "puteo": 0,
+   "grupo": false,
+   "pagina": 102,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "ivcMlTrKJmg0AIKE",
+  "sort": 3,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Dron de combate",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/tokens/pnj-dron-de-combate.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 1,
+   "height": 1,
+   "disposition": -1,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "pnj-dron-de-combate",
+    "pagina": 102,
+    "paginaPdf": 104
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "nibbc8XCcNHkKqFa",
+  "name": "Grupo de pijos estándar",
+  "type": "penejota",
+  "img": "systems/mr-accion-mutante/assets/retratos/pnj-grupo-de-pijos-estandar.webp",
+  "system": {
+   "cita": "Menudos pinchos de mierda hay en esta fiesta, ¿no?",
+   "pf": {
+    "valor": 7,
+    "parcial": 1,
+    "total": 2
+   },
+   "pm": {
+    "valor": 8,
+    "parcial": 1,
+    "total": 2
+   },
+   "taras": [
+    "No lo pillo"
+   ],
+   "tarasTemporales": [],
+   "flipadas": [
+    "Ropa y cacharros caros (–2 a P en chequeos de Asocialidad)",
+    "Arañazos y tirones (daño +1)"
+   ],
+   "salud": {
+    "max": 6,
+    "marcadas": 0
+   },
+   "proteccion": 0,
+   "puteo": 0,
+   "grupo": true,
+   "pagina": 102,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "ivcMlTrKJmg0AIKE",
+  "sort": 4,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Grupo de pijos estándar",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/tokens/pnj-grupo-de-pijos-estandar.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 2,
+   "height": 2,
+   "disposition": -1,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "pnj-grupo-de-pijos-estandar",
+    "pagina": 102,
+    "paginaPdf": 104
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "ePXGY9aYUv8UjsVw",
+  "name": "Periodista tocagüevos",
+  "type": "penejota",
+  "img": "systems/mr-accion-mutante/assets/retratos/pnj-periodista-tocaguevos.webp",
+  "system": {
+   "cita": "Le prometo que saldré de su retrete en cuanto me ofrezca la exclusiva.",
+   "pf": {
+    "valor": 6,
+    "parcial": 2,
+    "total": 4
+   },
+   "pm": {
+    "valor": 6,
+    "parcial": 2,
+    "total": 4
+   },
+   "taras": [
+    "Sobredosis de cafeína (tembleques)"
+   ],
+   "tarasTemporales": [],
+   "flipadas": [
+    "Trepar como un mono",
+    "Esconderse",
+    "Zancadilla gitana"
+   ],
+   "salud": {
+    "max": 6,
+    "marcadas": 0
+   },
+   "proteccion": 0,
+   "puteo": 0,
+   "grupo": false,
+   "pagina": 104,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "ivcMlTrKJmg0AIKE",
+  "sort": 5,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Periodista tocagüevos",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/tokens/pnj-periodista-tocaguevos.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 1,
+   "height": 1,
+   "disposition": -1,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "pnj-periodista-tocaguevos",
+    "pagina": 104,
+    "paginaPdf": 106
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "1u4B2Jr8M0exvW5L",
+  "name": "ES-209 (aquellos robots grandotes de Robocop)",
+  "type": "penejota",
+  "img": "systems/mr-accion-mutante/assets/retratos/es-209.webp",
+  "system": {
+   "cita": "[Sonidos mecánicos que ponen los huevos de corbata.]",
+   "pf": {
+    "valor": 2,
+    "parcial": 4,
+    "total": 8
+   },
+   "pm": {
+    "valor": 7,
+    "parcial": 1,
+    "total": 2
+   },
+   "taras": [
+    "Pesado",
+    "Pasó la última revisión de refilón",
+    "Confundir objetivos"
+   ],
+   "tarasTemporales": [],
+   "flipadas": [
+    "Ultrametralletas",
+    "Carga berserker",
+    "Derribar paredes",
+    "Golpe giratorio",
+    "Duro del copón (Protección 3)"
+   ],
+   "salud": {
+    "max": 10,
+    "marcadas": 0
+   },
+   "proteccion": 3,
+   "puteo": 0,
+   "grupo": false,
+   "pagina": 104,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "ivcMlTrKJmg0AIKE",
+  "sort": 6,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "ES-209 (aquellos robots grandotes de Robocop)",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/tokens/es-209.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 1,
+   "height": 1,
+   "disposition": -1,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "pnj-es-209-aquellos-robots-grandotes-de-robo",
+    "pagina": 104,
+    "paginaPdf": 106
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "VGlcslbk7LjX0yEi",
+  "name": "Grupo de maderos estándar",
+  "type": "penejota",
+  "img": "systems/mr-accion-mutante/assets/retratos/pnj-grupo-de-maderos-estandar.webp",
+  "system": {
+   "cita": "¡Que te estés quieto, joder! [Mientras apalea.]",
+   "pf": {
+    "valor": 5,
+    "parcial": 2,
+    "total": 4
+   },
+   "pm": {
+    "valor": 7,
+    "parcial": 1,
+    "total": 2
+   },
+   "taras": [
+    "Paciencia nula"
+   ],
+   "tarasTemporales": [],
+   "flipadas": [
+    "Apalear a discreción",
+    "Indumentaria antidisturbios (Protección 3)"
+   ],
+   "salud": {
+    "max": 6,
+    "marcadas": 0
+   },
+   "proteccion": 3,
+   "puteo": 0,
+   "grupo": true,
+   "pagina": 105,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "ivcMlTrKJmg0AIKE",
+  "sort": 7,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Grupo de maderos estándar",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/tokens/pnj-grupo-de-maderos-estandar.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 2,
+   "height": 2,
+   "disposition": -1,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "pnj-grupo-de-maderos-estandar",
+    "pagina": 105,
+    "paginaPdf": 107
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "0PT8hBA9aXP6Fzn9",
+  "name": "Androide policía",
+  "type": "penejota",
+  "img": "systems/mr-accion-mutante/assets/retratos/pnj-androide-policia.webp",
+  "system": {
+   "cita": "Levante las manos y vacíe sus bolsillos. Ups, órdenes en conflicto. Siga su camino.",
+   "pf": {
+    "valor": 5,
+    "parcial": 2,
+    "total": 4
+   },
+   "pm": {
+    "valor": 8,
+    "parcial": 1,
+    "total": 2
+   },
+   "taras": [
+    "Procesador justico"
+   ],
+   "tarasTemporales": [],
+   "flipadas": [
+    "Disparar por los dedos (daño +1)",
+    "Carcasa protectora (Protección 2)",
+    "Botas con ruedas"
+   ],
+   "salud": {
+    "max": 6,
+    "marcadas": 0
+   },
+   "proteccion": 2,
+   "puteo": 0,
+   "grupo": false,
+   "pagina": 105,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "ivcMlTrKJmg0AIKE",
+  "sort": 8,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Androide policía",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/tokens/pnj-androide-policia.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 1,
+   "height": 1,
+   "disposition": -1,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "pnj-androide-policia",
+    "pagina": 105,
+    "paginaPdf": 107
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "UhOAPfcAOgovchfE",
+  "name": "Perro policía",
+  "type": "penejota",
+  "img": "systems/mr-accion-mutante/assets/retratos/perro-policia.webp",
+  "system": {
+   "cita": "",
+   "pf": {
+    "valor": 5,
+    "parcial": 2,
+    "total": 4
+   },
+   "pm": {
+    "valor": 9,
+    "parcial": 0,
+    "total": 1
+   },
+   "taras": [
+    "Demasiados meses olfateando estupefacientes"
+   ],
+   "tarasTemporales": [],
+   "flipadas": [
+    "Mordisco cabrón",
+    "Pisar los talones"
+   ],
+   "salud": {
+    "max": 6,
+    "marcadas": 0
+   },
+   "proteccion": 0,
+   "puteo": 0,
+   "grupo": false,
+   "pagina": 105,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "ivcMlTrKJmg0AIKE",
+  "sort": 9,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Perro policía",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/tokens/perro-policia.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 1,
+   "height": 1,
+   "disposition": -1,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "pnj-perro-policia",
+    "pagina": 105,
+    "paginaPdf": 107
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "t7RXqoSgU89x6E5c",
+  "name": "Sor Teodosia, «La Extremaunción»",
+  "type": "penejota",
+  "img": "systems/mr-accion-mutante/assets/retratos/sor-teodosia.webp",
+  "system": {
+   "cita": "Huelo a un hereje a la legua, hijo mío. Al último le aplasté la cabeza cuando intentó besarme los pies.",
+   "pf": {
+    "valor": 4,
+    "parcial": 3,
+    "total": 6
+   },
+   "pm": {
+    "valor": 5,
+    "parcial": 2,
+    "total": 4
+   },
+   "taras": [
+    "Iracunda",
+    "Tos chunga",
+    "Gula"
+   ],
+   "tarasTemporales": [],
+   "flipadas": [
+    "Granítica (resistencia natural 2)",
+    "Humillar herejes (–2 a P en ataques de Asocialidad)",
+    "Extremaunción (guantazo redentor, daño +2; solo si previamente ha causado daño con la flipada anterior)"
+   ],
+   "salud": {
+    "max": 8,
+    "marcadas": 0
+   },
+   "proteccion": 0,
+   "puteo": 0,
+   "grupo": false,
+   "pagina": 107,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "ivcMlTrKJmg0AIKE",
+  "sort": 10,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Sor Teodosia, «La Extremaunción»",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/tokens/sor-teodosia.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 1,
+   "height": 1,
+   "disposition": -1,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "pnj-sor-teodosia-la-extremauncion",
+    "pagina": 107,
+    "paginaPdf": 109
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "I9vfpzcYBtbXDuCY",
+  "name": "Mariano de Ribas y Chinchilla",
+  "type": "penejota",
+  "img": "systems/mr-accion-mutante/assets/retratos/pnj-mariano-de-ribas-y-chinchilla.webp",
+  "system": {
+   "cita": "Estoy buscando un pibón para mi nueva serie. Podríamos hablarlo si me tratas con cariño…",
+   "pf": {
+    "valor": 7,
+    "parcial": 1,
+    "total": 2
+   },
+   "pm": {
+    "valor": 4,
+    "parcial": 3,
+    "total": 6
+   },
+   "taras": [
+    "Impaciente",
+    "Úlcera gástrica"
+   ],
+   "tarasTemporales": [],
+   "flipadas": [
+    "Vender mierda a precio de oro",
+    "Chorros de aceite en las botas (para hacer resbalar a posibles agresores)",
+    "Corbata láser (daño +2)"
+   ],
+   "salud": {
+    "max": 4,
+    "marcadas": 0
+   },
+   "proteccion": 0,
+   "puteo": 0,
+   "grupo": false,
+   "pagina": 108,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "ivcMlTrKJmg0AIKE",
+  "sort": 11,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Mariano de Ribas y Chinchilla",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/tokens/pnj-mariano-de-ribas-y-chinchilla.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 1,
+   "height": 1,
+   "disposition": -1,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "pnj-mariano-de-ribas-y-chinchilla",
+    "pagina": 108,
+    "paginaPdf": 110
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "7xZYjK5bodQU0Ez4",
+  "name": "Cayetana de Butrón, viuda de José María Orujo",
+  "type": "penejota",
+  "img": "systems/mr-accion-mutante/assets/retratos/pnj-cayetana-de-butron-viuda-de-jose-maria-o.webp",
+  "system": {
+   "cita": "Eso lo habla usted con mi abogado. Ahora, fuera de mi camino.",
+   "pf": {
+    "valor": 5,
+    "parcial": 2,
+    "total": 4
+   },
+   "pm": {
+    "valor": 4,
+    "parcial": 3,
+    "total": 6
+   },
+   "taras": [
+    "Va de lista, pero se le escapan cosas",
+    "Alcohólica"
+   ],
+   "tarasTemporales": [],
+   "flipadas": [
+    "Influencer",
+    "Revólver dorado (daño +2)",
+    "Faja antifusión (Protección 1 al daño de mamporros, Protección 5 contra fuego y radiación, y deja una silueta estupenda)",
+    "Onda despectiva (ataque social que puede provocar la tara temporal «Escarnio» o «Humillación absoluta»)"
+   ],
+   "salud": {
+    "max": 6,
+    "marcadas": 0
+   },
+   "proteccion": 1,
+   "puteo": 0,
+   "grupo": false,
+   "pagina": 109,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "ivcMlTrKJmg0AIKE",
+  "sort": 12,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Cayetana de Butrón, viuda de José María Orujo",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/tokens/pnj-cayetana-de-butron-viuda-de-jose-maria-o.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 1,
+   "height": 1,
+   "disposition": -1,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "pnj-cayetana-de-butron-viuda-de-jose-maria-o",
+    "pagina": 109,
+    "paginaPdf": 111
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "aF7GfpcMLcQgZfBb",
+  "name": "Grupo de androides S-TIR-A2 (modelo estándar)",
+  "type": "penejota",
+  "img": "systems/mr-accion-mutante/assets/retratos/pnj-grupo-de-androides-s-tir-a2-modelo-estan.webp",
+  "system": {
+   "cita": "No puede pasar.",
+   "pf": {
+    "valor": 7,
+    "parcial": 1,
+    "total": 2
+   },
+   "pm": {
+    "valor": 8,
+    "parcial": 1,
+    "total": 2
+   },
+   "taras": [
+    "Articulaciones rígidas"
+   ],
+   "tarasTemporales": [],
+   "flipadas": [
+    "Sopapo táser (daño +1)",
+    "Pistolilla integrada",
+    "Modo jukebox (–1 a P en chequeos de Asocialidad)"
+   ],
+   "salud": {
+    "max": 6,
+    "marcadas": 0
+   },
+   "proteccion": 0,
+   "puteo": 0,
+   "grupo": true,
+   "pagina": 110,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "ivcMlTrKJmg0AIKE",
+  "sort": 13,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Grupo de androides S-TIR-A2 (modelo estándar)",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/tokens/pnj-grupo-de-androides-s-tir-a2-modelo-estan.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 2,
+   "height": 2,
+   "disposition": -1,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "pnj-grupo-de-androides-s-tir-a2-modelo-estan",
+    "pagina": 110,
+    "paginaPdf": 112
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "pdQlWfw4U8p3UBpc",
+  "name": "Androide S-TIR-A2 (full series, última generación)",
+  "type": "penejota",
+  "img": "systems/mr-accion-mutante/assets/retratos/pnj-androide-s-tir-a2-full-series-ultima-gen.webp",
+  "system": {
+   "cita": "Repita conmigo: ¡Dios salve a Cayetana!",
+   "pf": {
+    "valor": 5,
+    "parcial": 2,
+    "total": 4
+   },
+   "pm": {
+    "valor": 8,
+    "parcial": 1,
+    "total": 2
+   },
+   "taras": [
+    "Sobrecargas esporádicas",
+    "Fallos de memoria"
+   ],
+   "tarasTemporales": [],
+   "flipadas": [
+    "Ojitos láser (daño +1)",
+    "Cuerpo imantado (puede caminar por superficies metálicas o atraer objetos metálicos; si los pejotas tratan de resistirse deben tener éxito en un chequeo contra la PM8 del androide)",
+    "BrazoCañón (daño +2; necesita recargar un turno para volverlo a usar)",
+    "Exoarmadura (Protección 2)"
+   ],
+   "salud": {
+    "max": 6,
+    "marcadas": 0
+   },
+   "proteccion": 2,
+   "puteo": 0,
+   "grupo": false,
+   "pagina": 110,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "ivcMlTrKJmg0AIKE",
+  "sort": 14,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Androide S-TIR-A2 (full series, última generación)",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/tokens/pnj-androide-s-tir-a2-full-series-ultima-gen.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 1,
+   "height": 1,
+   "disposition": -1,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "pnj-androide-s-tir-a2-full-series-ultima-gen",
+    "pagina": 110,
+    "paginaPdf": 112
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "OIKPf0Es69KN2Ul8",
+  "name": "Mercenario corporativo",
+  "type": "penejota",
+  "img": "systems/mr-accion-mutante/assets/retratos/pnj-mercenario-corporativo.webp",
+  "system": {
+   "cita": "No sé tú, capullo, pero yo pienso acabar rápido con esto, que tengo faena.",
+   "pf": {
+    "valor": 5,
+    "parcial": 2,
+    "total": 4
+   },
+   "pm": {
+    "valor": 7,
+    "parcial": 1,
+    "total": 2
+   },
+   "taras": [
+    "Chulería desbordada",
+    "Nunca se quita las gafas de sol"
+   ],
+   "tarasTemporales": [],
+   "flipadas": [
+    "Crujir con la mirada",
+    "Chaleco antibalas (Protección 3)",
+    "Lluvia de balas (daño +1; debe usar una acción para recargar tras usar esta flipada)"
+   ],
+   "salud": {
+    "max": 6,
+    "marcadas": 0
+   },
+   "proteccion": 3,
+   "puteo": 0,
+   "grupo": false,
+   "pagina": 110,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "ivcMlTrKJmg0AIKE",
+  "sort": 15,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Mercenario corporativo",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/tokens/pnj-mercenario-corporativo.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 1,
+   "height": 1,
+   "disposition": -1,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "pnj-mercenario-corporativo",
+    "pagina": 110,
+    "paginaPdf": 112
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "PqYX32ORvqg7FXOg",
+  "name": "Arreglador al servicio de un magnate",
+  "type": "penejota",
+  "img": "systems/mr-accion-mutante/assets/retratos/pnj-arreglador-al-servicio-de-un-magnate.webp",
+  "system": {
+   "cita": "No se preocupe, no tienen escapatoria. ¿Le sirvo un gin tonic?",
+   "pf": {
+    "valor": 7,
+    "parcial": 1,
+    "total": 2
+   },
+   "pm": {
+    "valor": 3,
+    "parcial": 3,
+    "total": 6
+   },
+   "taras": [
+    "Exceso de confianza",
+    "No le gusta ensuciarse"
+   ],
+   "tarasTemporales": [],
+   "flipadas": [
+    "Bulos creíbles",
+    "Ropa reforzada (Protección 2)",
+    "Disparo preciso (daño +3 e ignora protecciones, pero solo puede usarlo una vez por escena)",
+    "Escabullirse"
+   ],
+   "salud": {
+    "max": 4,
+    "marcadas": 0
+   },
+   "proteccion": 2,
+   "puteo": 0,
+   "grupo": false,
+   "pagina": 110,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "ivcMlTrKJmg0AIKE",
+  "sort": 16,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Arreglador al servicio de un magnate",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/tokens/pnj-arreglador-al-servicio-de-un-magnate.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 1,
+   "height": 1,
+   "disposition": -1,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "pnj-arreglador-al-servicio-de-un-magnate",
+    "pagina": 110,
+    "paginaPdf": 112
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "ucpD78ZS3zq4cD3A",
+  "name": "Marchelo Pons",
+  "type": "penejota",
+  "img": "systems/mr-accion-mutante/assets/retratos/pnj-marchelo-pons.webp",
+  "system": {
+   "cita": "No podemos evitar que las calles estén repletas de escoria, pero con nosotros aprenderá a quitársela de encima.",
+   "pf": {
+    "valor": 5,
+    "parcial": 2,
+    "total": 4
+   },
+   "pm": {
+    "valor": 7,
+    "parcial": 1,
+    "total": 2
+   },
+   "taras": [
+    "Le pegaban de pequeño"
+   ],
+   "tarasTemporales": [],
+   "flipadas": [
+    "Cachas de gimnasio",
+    "Judo (daño +1 y puede provocar «Aturdido»)",
+    "Saltos de gacela"
+   ],
+   "salud": {
+    "max": 6,
+    "marcadas": 0
+   },
+   "proteccion": 0,
+   "puteo": 0,
+   "grupo": false,
+   "pagina": 111,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "ivcMlTrKJmg0AIKE",
+  "sort": 17,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Marchelo Pons",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/tokens/pnj-marchelo-pons.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 1,
+   "height": 1,
+   "disposition": -1,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "pnj-marchelo-pons",
+    "pagina": 111,
+    "paginaPdf": 113
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "PZTvbjTGKga6ffja",
+  "name": "Grupo de ninjas de los Chi-Doi-Kaes",
+  "type": "penejota",
+  "img": "systems/mr-accion-mutante/assets/retratos/pnj-grupo-de-ninjas-de-los-chi-doi-kaes.webp",
+  "system": {
+   "cita": "¡Uaaaa-flá! ¡Sip-fru-fru! ¡Uooooooo! ¡Kiá!",
+   "pf": {
+    "valor": 5,
+    "parcial": 2,
+    "total": 4
+   },
+   "pm": {
+    "valor": 8,
+    "parcial": 1,
+    "total": 2
+   },
+   "taras": [
+    "Justico de lenguaje"
+   ],
+   "tarasTemporales": [],
+   "flipadas": [
+    "Armas ninja",
+    "Kung-fu",
+    "Ropa acolchada (Protección 1; hay que hacer 2 puntos de daño para matar a cada miembro)"
+   ],
+   "salud": {
+    "max": 6,
+    "marcadas": 0
+   },
+   "proteccion": 1,
+   "puteo": 0,
+   "grupo": true,
+   "pagina": 111,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "ivcMlTrKJmg0AIKE",
+  "sort": 18,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Grupo de ninjas de los Chi-Doi-Kaes",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/tokens/pnj-grupo-de-ninjas-de-los-chi-doi-kaes.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 2,
+   "height": 2,
+   "disposition": -1,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "pnj-grupo-de-ninjas-de-los-chi-doi-kaes",
+    "pagina": 111,
+    "paginaPdf": 113
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "gfqAJBP0KFauJuGE",
+  "name": "Vanesa Gordobil",
+  "type": "penejota",
+  "img": "systems/mr-accion-mutante/assets/retratos/vanesa-gordobil.webp",
+  "system": {
+   "cita": "Mi cutis es el mejor ejemplo de la grandeza de estos laboratorios.",
+   "pf": {
+    "valor": 8,
+    "parcial": 1,
+    "total": 2
+   },
+   "pm": {
+    "valor": 5,
+    "parcial": 2,
+    "total": 4
+   },
+   "taras": [
+    "Fea",
+    "Gorda",
+    "Demasiada laca"
+   ],
+   "tarasTemporales": [],
+   "flipadas": [
+    "Tacones de titanio (daño +2)",
+    "Minidrón protector (gravita alrededor de ella y absorbe 2 puntos de daño; lanza descargas que hacen daño +2)",
+    "Humeador tóxico (propulsa un chorro de humo tóxico que hace daño +3; necesita recargar durante dos turnos antes de volver a usarse, pero Vanesa puede hacer otras cosas mientras)"
+   ],
+   "salud": {
+    "max": 4,
+    "marcadas": 0
+   },
+   "proteccion": 0,
+   "puteo": 0,
+   "grupo": false,
+   "pagina": 112,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "ivcMlTrKJmg0AIKE",
+  "sort": 19,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Vanesa Gordobil",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/tokens/vanesa-gordobil.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 1,
+   "height": 1,
+   "disposition": -1,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "pnj-vanesa-gordobil",
+    "pagina": 112,
+    "paginaPdf": 114
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "mXlN6NYeg9VMsXZO",
+  "name": "Gustava Pons",
+  "type": "penejota",
+  "img": "systems/mr-accion-mutante/assets/retratos/pnj-gustava-pons.webp",
+  "system": {
+   "cita": "Mmmh, lamentaré rebanarte esos muñones, querido.",
+   "pf": {
+    "valor": 4,
+    "parcial": 3,
+    "total": 6
+   },
+   "pm": {
+    "valor": 5,
+    "parcial": 2,
+    "total": 4
+   },
+   "taras": [
+    "Obsesión sexual por la deformidad",
+    "Cree que tiene superpoderes"
+   ],
+   "tarasTemporales": [],
+   "flipadas": [
+    "Armas ninja",
+    "Kung-fu",
+    "Ataque de la grulla (daño +2 solo si dedica el turno anterior completo a concentrarse)",
+    "Kamehame (no lanza energía ni nada, pero la primera vez que lo usa asusta que te cagas y funciona como una agresión psicológica; causa el daño asociado a su PM)",
+    "Ropa acolchada (Protección 1)"
+   ],
+   "salud": {
+    "max": 8,
+    "marcadas": 0
+   },
+   "proteccion": 1,
+   "puteo": 0,
+   "grupo": false,
+   "pagina": 112,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "ivcMlTrKJmg0AIKE",
+  "sort": 20,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Gustava Pons",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/tokens/pnj-gustava-pons.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 1,
+   "height": 1,
+   "disposition": -1,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "pnj-gustava-pons",
+    "pagina": 112,
+    "paginaPdf": 114
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "b0f3atIenKzQ9xVu",
+  "name": "Julián Gordobil",
+  "type": "penejota",
+  "img": "systems/mr-accion-mutante/assets/retratos/pnj-julian-gordobil.webp",
+  "system": {
+   "cita": "Quémalo todo y pásame la factura.",
+   "pf": {
+    "valor": 7,
+    "parcial": 1,
+    "total": 2
+   },
+   "pm": {
+    "valor": 5,
+    "parcial": 2,
+    "total": 4
+   },
+   "taras": [
+    "Sudor incontrolable",
+    "Gordo",
+    "¿Dónde está mi petaca?"
+   ],
+   "tarasTemporales": [],
+   "flipadas": [
+    "Lanzallamas (daño +3)",
+    "Nervios de acero",
+    "Esmóquin blindado (Protección 2, ignífugo)"
+   ],
+   "salud": {
+    "max": 4,
+    "marcadas": 0
+   },
+   "proteccion": 2,
+   "puteo": 0,
+   "grupo": false,
+   "pagina": 113,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "ivcMlTrKJmg0AIKE",
+  "sort": 21,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Julián Gordobil",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/tokens/pnj-julian-gordobil.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 1,
+   "height": 1,
+   "disposition": -1,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "pnj-julian-gordobil",
+    "pagina": 113,
+    "paginaPdf": 115
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "4eOv6WTCJUKohJnM",
+  "name": "Bartolo «Bargo» Gordobil",
+  "type": "penejota",
+  "img": "systems/mr-accion-mutante/assets/retratos/pnj-bartolo-bargo-gordobil.webp",
+  "system": {
+   "cita": "Sois la rebaba que quedó al modelar el verdadero futuro.",
+   "pf": {
+    "valor": 6,
+    "parcial": 2,
+    "total": 4
+   },
+   "pm": {
+    "valor": 4,
+    "parcial": 3,
+    "total": 6
+   },
+   "taras": [
+    "Gordo",
+    "Tos chunga"
+   ],
+   "tarasTemporales": [],
+   "flipadas": [
+    "Crujir con la mirada (daño mental +1)",
+    "Mantenerse en pie cuando todos caen",
+    "Chaleco antibalas (Protección 3)",
+    "Implante «Acelerón» (cada turno mejora en 2 su posición en la cola de iniciativa hasta alcanzar el primer puesto)"
+   ],
+   "salud": {
+    "max": 6,
+    "marcadas": 0
+   },
+   "proteccion": 3,
+   "puteo": 0,
+   "grupo": false,
+   "pagina": 113,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "ivcMlTrKJmg0AIKE",
+  "sort": 22,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Bartolo «Bargo» Gordobil",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/tokens/pnj-bartolo-bargo-gordobil.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 1,
+   "height": 1,
+   "disposition": -1,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "pnj-bartolo-bargo-gordobil",
+    "pagina": 113,
+    "paginaPdf": 115
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "Q2IujQ6dRUtn184T",
+  "name": "Trapichero espabilado",
+  "type": "penejota",
+  "img": "systems/mr-accion-mutante/assets/retratos/pnj-trapichero-espabilado.webp",
+  "system": {
+   "cita": "No me ofendas, claro que tengo lo que necesitas. O algo parecido, seguro.",
+   "pf": {
+    "valor": 7,
+    "parcial": 1,
+    "total": 2
+   },
+   "pm": {
+    "valor": 5,
+    "parcial": 2,
+    "total": 4
+   },
+   "taras": [
+    "Irritable"
+   ],
+   "tarasTemporales": [],
+   "flipadas": [
+    "Brazo-calculadora",
+    "Pistola (daño +1)",
+    "Ruedas en las botas (+2 a P en movidas para escapar)"
+   ],
+   "salud": {
+    "max": 4,
+    "marcadas": 0
+   },
+   "proteccion": 0,
+   "puteo": 0,
+   "grupo": false,
+   "pagina": 115,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "MT6k5Jx9Snm9Dvl7",
+  "sort": 23,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Trapichero espabilado",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/tokens/pnj-trapichero-espabilado.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 1,
+   "height": 1,
+   "disposition": -1,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "pnj-trapichero-espabilado",
+    "pagina": 115,
+    "paginaPdf": 117
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "uLPchqTMuRfGawDA",
+  "name": "Proxeneta yonqui",
+  "type": "penejota",
+  "img": "systems/mr-accion-mutante/assets/retratos/pnj-proxeneta-yonqui.webp",
+  "system": {
+   "cita": "¿Que desde cuándo se paga por mirar? Pues desde que he visto tu cara de gilipollas, ¿qué te parece?",
+   "pf": {
+    "valor": 5,
+    "parcial": 2,
+    "total": 4
+   },
+   "pm": {
+    "valor": 7,
+    "parcial": 1,
+    "total": 2
+   },
+   "taras": [
+    "Tartaja",
+    "Mono de jaco"
+   ],
+   "tarasTemporales": [],
+   "flipadas": [
+    "Putorrodillazo del dolor",
+    "Cuchillaco (daño +1)"
+   ],
+   "salud": {
+    "max": 6,
+    "marcadas": 0
+   },
+   "proteccion": 0,
+   "puteo": 0,
+   "grupo": false,
+   "pagina": 115,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "MT6k5Jx9Snm9Dvl7",
+  "sort": 24,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Proxeneta yonqui",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/tokens/pnj-proxeneta-yonqui.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 1,
+   "height": 1,
+   "disposition": -1,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "pnj-proxeneta-yonqui",
+    "pagina": 115,
+    "paginaPdf": 117
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "o1u4yC9OACi5s94z",
+  "name": "Funcionario exasperante",
+  "type": "penejota",
+  "img": "systems/mr-accion-mutante/assets/retratos/pnj-funcionario-exasperante.webp",
+  "system": {
+   "cita": "Lo siento, vuelva mañana.",
+   "pf": {
+    "valor": 8,
+    "parcial": 1,
+    "total": 2
+   },
+   "pm": {
+    "valor": 7,
+    "parcial": 1,
+    "total": 2
+   },
+   "taras": [
+    "Cegarruto"
+   ],
+   "tarasTemporales": [],
+   "flipadas": [
+    "Escudo de burocracia (+3 a P en movidas sociales)",
+    "Inalterable"
+   ],
+   "salud": {
+    "max": 4,
+    "marcadas": 0
+   },
+   "proteccion": 0,
+   "puteo": 0,
+   "grupo": false,
+   "pagina": 115,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "MT6k5Jx9Snm9Dvl7",
+  "sort": 25,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Funcionario exasperante",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/tokens/pnj-funcionario-exasperante.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 1,
+   "height": 1,
+   "disposition": -1,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "pnj-funcionario-exasperante",
+    "pagina": 115,
+    "paginaPdf": 117
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "zkTMZ4ZTP1SjiIzr",
+  "name": "Fermín «Doblehoja» Sanchoyarto",
+  "type": "penejota",
+  "img": "systems/mr-accion-mutante/assets/retratos/pnj-fermin-doblehoja-sanchoyarto.webp",
+  "system": {
+   "cita": "¿Huelo a billetes de cien? Ahora empezamos a entendernos, amiga.",
+   "pf": {
+    "valor": 7,
+    "parcial": 1,
+    "total": 2
+   },
+   "pm": {
+    "valor": 5,
+    "parcial": 2,
+    "total": 4
+   },
+   "taras": [
+    "Paranoico",
+    "Cocainómano"
+   ],
+   "tarasTemporales": [],
+   "flipadas": [
+    "Cometarros",
+    "¡No me la cuelas!"
+   ],
+   "salud": {
+    "max": 4,
+    "marcadas": 0
+   },
+   "proteccion": 0,
+   "puteo": 0,
+   "grupo": false,
+   "pagina": 115,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "MT6k5Jx9Snm9Dvl7",
+  "sort": 26,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Fermín «Doblehoja» Sanchoyarto",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/tokens/pnj-fermin-doblehoja-sanchoyarto.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 1,
+   "height": 1,
+   "disposition": -1,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "pnj-fermin-doblehoja-sanchoyarto",
+    "pagina": 115,
+    "paginaPdf": 117
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "3puUzcAvwEKpUUg9",
+  "name": "Chapero reputeado",
+  "type": "penejota",
+  "img": "systems/mr-accion-mutante/assets/retratos/pnj-chapero-reputeado.webp",
+  "system": {
+   "cita": "Eso son 20 ecus más, y solo si te lavas primero.",
+   "pf": {
+    "valor": 7,
+    "parcial": 1,
+    "total": 2
+   },
+   "pm": {
+    "valor": 8,
+    "parcial": 1,
+    "total": 2
+   },
+   "taras": [
+    "Sangre de horchata"
+   ],
+   "tarasTemporales": [],
+   "flipadas": [
+    "Supervivencia urbana",
+    "Escabullirse"
+   ],
+   "salud": {
+    "max": 4,
+    "marcadas": 0
+   },
+   "proteccion": 0,
+   "puteo": 0,
+   "grupo": false,
+   "pagina": 116,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "MT6k5Jx9Snm9Dvl7",
+  "sort": 27,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Chapero reputeado",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/tokens/pnj-chapero-reputeado.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 1,
+   "height": 1,
+   "disposition": -1,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "pnj-chapero-reputeado",
+    "pagina": 116,
+    "paginaPdf": 118
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "NpVbeV1pQn5jXmlm",
+  "name": "Prostituta desabrida",
+  "type": "penejota",
+  "img": "systems/mr-accion-mutante/assets/retratos/pnj-prostituta-desabrida.webp",
+  "system": {
+   "cita": "¿Rebajas? Lo mismo tu puta madre te la chupa gratis, ¿le has preguntado, cariño?",
+   "pf": {
+    "valor": 6,
+    "parcial": 2,
+    "total": 4
+   },
+   "pm": {
+    "valor": 8,
+    "parcial": 1,
+    "total": 2
+   },
+   "taras": [
+    "Tacto en el culo"
+   ],
+   "tarasTemporales": [],
+   "flipadas": [
+    "Calibrar el peligro",
+    "Navajazos",
+    "Supervivencia urbana"
+   ],
+   "salud": {
+    "max": 6,
+    "marcadas": 0
+   },
+   "proteccion": 0,
+   "puteo": 0,
+   "grupo": false,
+   "pagina": 116,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "MT6k5Jx9Snm9Dvl7",
+  "sort": 28,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Prostituta desabrida",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/tokens/pnj-prostituta-desabrida.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 1,
+   "height": 1,
+   "disposition": -1,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "pnj-prostituta-desabrida",
+    "pagina": 116,
+    "paginaPdf": 118
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "BQsDwp6dcSFn1Kn0",
+  "name": "Despoja chafardera",
+  "type": "penejota",
+  "img": "systems/mr-accion-mutante/assets/retratos/pnj-despoja-chafardera.webp",
+  "system": {
+   "cita": "Ste no eh sitio pa gente entera, ¿ande vai?",
+   "pf": {
+    "valor": 9,
+    "parcial": 0,
+    "total": 1
+   },
+   "pm": {
+    "valor": 9,
+    "parcial": 0,
+    "total": 1
+   },
+   "taras": [
+    "Catálogo andante de enfermedades"
+   ],
+   "tarasTemporales": [],
+   "flipadas": [
+    "Los bichos la adoran",
+    "Moverse a ciegas",
+    "Accesos secretos"
+   ],
+   "salud": {
+    "max": 2,
+    "marcadas": 0
+   },
+   "proteccion": 0,
+   "puteo": 0,
+   "grupo": false,
+   "pagina": 117,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "KDJGKovUxIOSRc07",
+  "sort": 29,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Despoja chafardera",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/tokens/pnj-despoja-chafardera.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 1,
+   "height": 1,
+   "disposition": -1,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "pnj-despoja-chafardera",
+    "pagina": 117,
+    "paginaPdf": 119
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "PomKp41mluiyhbrm",
+  "name": "Grupo de piratas espaciales",
+  "type": "penejota",
+  "img": "systems/mr-accion-mutante/assets/retratos/pnj-grupo-de-piratas-espaciales.webp",
+  "system": {
+   "cita": "Je, je, je, ¡ay, omá!",
+   "pf": {
+    "valor": 5,
+    "parcial": 2,
+    "total": 4
+   },
+   "pm": {
+    "valor": 8,
+    "parcial": 1,
+    "total": 2
+   },
+   "taras": [
+    "Borrachos",
+    "Tuertos"
+   ],
+   "tarasTemporales": [],
+   "flipadas": [
+    "Espadas electrificadas (+1 daño)",
+    "Piruetas absurdas",
+    "Dentelladas"
+   ],
+   "salud": {
+    "max": 6,
+    "marcadas": 0
+   },
+   "proteccion": 0,
+   "puteo": 0,
+   "grupo": true,
+   "pagina": 123,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "KDJGKovUxIOSRc07",
+  "sort": 30,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Grupo de piratas espaciales",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/tokens/pnj-grupo-de-piratas-espaciales.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 2,
+   "height": 2,
+   "disposition": -1,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "pnj-grupo-de-piratas-espaciales",
+    "pagina": 123,
+    "paginaPdf": 125
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "rHw1kAyh5y7Bfrb0",
+  "name": "Capitán pirata",
+  "type": "penejota",
+  "img": "systems/mr-accion-mutante/assets/retratos/capitan-pirata.webp",
+  "system": {
+   "cita": "¿Que sois de qué? Acción Mu-tonta es lo que sois. ¡Venga, esas llaves!",
+   "pf": {
+    "valor": 5,
+    "parcial": 2,
+    "total": 4
+   },
+   "pm": {
+    "valor": 6,
+    "parcial": 2,
+    "total": 4
+   },
+   "taras": [
+    "Tullido (patapalo)"
+   ],
+   "tarasTemporales": [],
+   "flipadas": [
+    "Ropa acolchada (Protección 1)",
+    "Sable láser de primera generación (daño +2)",
+    "Da canguelo (–1 a P cuando intenta intimidar)",
+    "Ataque giratorio (se apoya en la pata de palo como si fuera una peonza y gira; no tiene bonus de daño, pero le permite atacar a la vez a todos los que están alrededor; solo lo puede usar una vez por combate, si no, se marea)"
+   ],
+   "salud": {
+    "max": 6,
+    "marcadas": 0
+   },
+   "proteccion": 1,
+   "puteo": 0,
+   "grupo": false,
+   "pagina": 123,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "KDJGKovUxIOSRc07",
+  "sort": 31,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Capitán pirata",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/tokens/capitan-pirata.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 1,
+   "height": 1,
+   "disposition": -1,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "pnj-capitan-pirata",
+    "pagina": 123,
+    "paginaPdf": 125
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "jKx5oIq4dxmFaSDT",
+  "name": "Cuatrero axturiano",
+  "type": "penejota",
+  "img": "systems/mr-accion-mutante/assets/retratos/pnj-cuatrero-axturiano.webp",
+  "system": {
+   "cita": "Nadie pasa por aquí sin dejar una prenda para el bueno de Orzo-Wei y sus chicos, je, je.",
+   "pf": {
+    "valor": 5,
+    "parcial": 2,
+    "total": 4
+   },
+   "pm": {
+    "valor": 7,
+    "parcial": 1,
+    "total": 2
+   },
+   "taras": [
+    "Asilvestrado"
+   ],
+   "tarasTemporales": [],
+   "flipadas": [
+    "Seguir rastros",
+    "Resistir clima extremo",
+    "Pinta de malote"
+   ],
+   "salud": {
+    "max": 6,
+    "marcadas": 0
+   },
+   "proteccion": 0,
+   "puteo": 0,
+   "grupo": false,
+   "pagina": 125,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "KDJGKovUxIOSRc07",
+  "sort": 32,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Cuatrero axturiano",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/tokens/pnj-cuatrero-axturiano.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 1,
+   "height": 1,
+   "disposition": -1,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "pnj-cuatrero-axturiano",
+    "pagina": 125,
+    "paginaPdf": 127
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "018mLfqvkq4mxoU0",
+  "name": "Alacrán axturiano",
+  "type": "penejota",
+  "img": "systems/mr-accion-mutante/assets/retratos/pnj-alacran-axturiano.webp",
+  "system": {
+   "cita": "",
+   "pf": {
+    "valor": 7,
+    "parcial": 1,
+    "total": 2
+   },
+   "pm": {
+    "valor": 9,
+    "parcial": 0,
+    "total": 1
+   },
+   "taras": [
+    "El biruji, el humo y los ruidos fuertes los aturden"
+   ],
+   "tarasTemporales": [],
+   "flipadas": [
+    "Picada venenosa (daño +2, cada seis horas, durante las próximas 48 horas)",
+    "Engancharse como una mala cosa"
+   ],
+   "salud": {
+    "max": 4,
+    "marcadas": 0
+   },
+   "proteccion": 0,
+   "puteo": 0,
+   "grupo": false,
+   "pagina": 125,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "KDJGKovUxIOSRc07",
+  "sort": 33,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Alacrán axturiano",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/tokens/pnj-alacran-axturiano.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 1,
+   "height": 1,
+   "disposition": -1,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "pnj-alacran-axturiano",
+    "pagina": 125,
+    "paginaPdf": 127
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "siHF72V2QVYIerL6",
+  "name": "Ciervo alado feo",
+  "type": "penejota",
+  "img": "systems/mr-accion-mutante/assets/retratos/pnj-ciervo-alado-feo.webp",
+  "system": {
+   "cita": "",
+   "pf": {
+    "valor": 5,
+    "parcial": 2,
+    "total": 4
+   },
+   "pm": {
+    "valor": 9,
+    "parcial": 0,
+    "total": 1
+   },
+   "taras": [
+    "Cerebro licuado",
+    "Asustadizo"
+   ],
+   "tarasTemporales": [],
+   "flipadas": [
+    "Volar",
+    "Coz random (daño +1)",
+    "Embestida salvaje (daño +2; solo cuando llega o quiere pirarse)"
+   ],
+   "salud": {
+    "max": 6,
+    "marcadas": 0
+   },
+   "proteccion": 0,
+   "puteo": 0,
+   "grupo": false,
+   "pagina": 125,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "KDJGKovUxIOSRc07",
+  "sort": 34,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Ciervo alado feo",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/tokens/pnj-ciervo-alado-feo.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 1,
+   "height": 1,
+   "disposition": -1,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "pnj-ciervo-alado-feo",
+    "pagina": 125,
+    "paginaPdf": 127
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "F9h02NEnOWFDXjt8",
+  "name": "Grupo de mineros locos",
+  "type": "penejota",
+  "img": "systems/mr-accion-mutante/assets/retratos/pnj-grupo-de-mineros-locos.webp",
+  "system": {
+   "cita": "¡Viva el vino! ¡Viva el dinero!",
+   "pf": {
+    "valor": 5,
+    "parcial": 2,
+    "total": 4
+   },
+   "pm": {
+    "valor": 9,
+    "parcial": 0,
+    "total": 1
+   },
+   "taras": [
+    "Locos de atar"
+   ],
+   "tarasTemporales": [],
+   "flipadas": [
+    "Lanzar explosivos (daño +2)",
+    "Disparar a lo loco (+1 daño)",
+    "Moverse como lagartijas"
+   ],
+   "salud": {
+    "max": 6,
+    "marcadas": 0
+   },
+   "proteccion": 0,
+   "puteo": 0,
+   "grupo": true,
+   "pagina": 126,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "KDJGKovUxIOSRc07",
+  "sort": 35,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Grupo de mineros locos",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/tokens/pnj-grupo-de-mineros-locos.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 2,
+   "height": 2,
+   "disposition": -1,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "pnj-grupo-de-mineros-locos",
+    "pagina": 126,
+    "paginaPdf": 128
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "qJMqBTVDWcKakXvc",
+  "name": "Permatomúlido (gusiluz)",
+  "type": "penejota",
+  "img": "systems/mr-accion-mutante/assets/retratos/pnj-permatomulido-gusiluz.webp",
+  "system": {
+   "cita": "",
+   "pf": {
+    "valor": 7,
+    "parcial": 1,
+    "total": 2
+   },
+   "pm": {
+    "valor": 9,
+    "parcial": 0,
+    "total": 1
+   },
+   "taras": [
+    "Parece vivir en un globazo permanente"
+   ],
+   "tarasTemporales": [],
+   "flipadas": [
+    "Latigazo cornada (daño +2)",
+    "Escurridizo"
+   ],
+   "salud": {
+    "max": 4,
+    "marcadas": 0
+   },
+   "proteccion": 0,
+   "puteo": 0,
+   "grupo": false,
+   "pagina": 127,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "KDJGKovUxIOSRc07",
+  "sort": 36,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Permatomúlido (gusiluz)",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/tokens/pnj-permatomulido-gusiluz.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 1,
+   "height": 1,
+   "disposition": -1,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "pnj-permatomulido-gusiluz",
+    "pagina": 127,
+    "paginaPdf": 129
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "aXFkyOpGYo2TEYlg",
+  "name": "Erizo gigante del hielo",
+  "type": "penejota",
+  "img": "systems/mr-accion-mutante/assets/retratos/pnj-erizo-gigante-del-hielo.webp",
+  "system": {
+   "cita": "",
+   "pf": {
+    "valor": 5,
+    "parcial": 2,
+    "total": 4
+   },
+   "pm": {
+    "valor": 7,
+    "parcial": 1,
+    "total": 2
+   },
+   "taras": [
+    "Se encalla en el hielo",
+    "Pánico al fuego"
+   ],
+   "tarasTemporales": [],
+   "flipadas": [
+    "Pincho moruno (daño +3, pero solo puede usarla en un primer ataque sorpresa)",
+    "Embestida moruna (daño +1)",
+    "Reflejos cegadores (–2 a la P si ataca a la luz del día)"
+   ],
+   "salud": {
+    "max": 6,
+    "marcadas": 0
+   },
+   "proteccion": 0,
+   "puteo": 0,
+   "grupo": false,
+   "pagina": 127,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "KDJGKovUxIOSRc07",
+  "sort": 37,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Erizo gigante del hielo",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/tokens/pnj-erizo-gigante-del-hielo.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 1,
+   "height": 1,
+   "disposition": -1,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "pnj-erizo-gigante-del-hielo",
+    "pagina": 127,
+    "paginaPdf": 129
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "6vgdQfaH53Rztgeb",
+  "name": "Negociador chinurio",
+  "type": "penejota",
+  "img": "systems/mr-accion-mutante/assets/retratos/pnj-negociador-chinurio.webp",
+  "system": {
+   "cita": "Segulo que llegamos a un acueldo si se lelajan ustedes un poco…",
+   "pf": {
+    "valor": 8,
+    "parcial": 1,
+    "total": 2
+   },
+   "pm": {
+    "valor": 4,
+    "parcial": 3,
+    "total": 6
+   },
+   "taras": [
+    "Blandengue"
+   ],
+   "tarasTemporales": [],
+   "flipadas": [
+    "Vender mierda a precio de oro",
+    "Kung-fu (daño +2)",
+    "Hacerse el longui"
+   ],
+   "salud": {
+    "max": 4,
+    "marcadas": 0
+   },
+   "proteccion": 0,
+   "puteo": 0,
+   "grupo": false,
+   "pagina": 129,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "KDJGKovUxIOSRc07",
+  "sort": 38,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Negociador chinurio",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/tokens/pnj-negociador-chinurio.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 1,
+   "height": 1,
+   "disposition": -1,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "pnj-negociador-chinurio",
+    "pagina": 129,
+    "paginaPdf": 131
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "M86tJQ7j2eESHIqb",
+  "name": "Miliciano de la Camada",
+  "type": "penejota",
+  "img": "systems/mr-accion-mutante/assets/retratos/pnj-miliciano-de-la-camada.webp",
+  "system": {
+   "cita": "¡Vi-vi-viva Durruti! Ca-cagondios.",
+   "pf": {
+    "valor": 7,
+    "parcial": 1,
+    "total": 2
+   },
+   "pm": {
+    "valor": 7,
+    "parcial": 1,
+    "total": 2
+   },
+   "taras": [
+    "Tartaja"
+   ],
+   "tarasTemporales": [],
+   "flipadas": [
+    "¿Un opresor?, ¡banzai! Arreglar cacharros"
+   ],
+   "salud": {
+    "max": 4,
+    "marcadas": 0
+   },
+   "proteccion": 0,
+   "puteo": 0,
+   "grupo": false,
+   "pagina": 136,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "xt97Mrvz46EVVBNb",
+  "sort": 39,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Miliciano de la Camada",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/tokens/pnj-miliciano-de-la-camada.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 1,
+   "height": 1,
+   "disposition": -1,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "pnj-miliciano-de-la-camada",
+    "pagina": 136,
+    "paginaPdf": 138
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "JPm6QvO75GkJkHHW",
+  "name": "El Trovador",
+  "type": "penejota",
+  "img": "systems/mr-accion-mutante/assets/retratos/pnj-el-trovador.webp",
+  "system": {
+   "cita": "La única iglesia que ilumina es la que arde.",
+   "pf": {
+    "valor": 3,
+    "parcial": 3,
+    "total": 6
+   },
+   "pm": {
+    "valor": 6,
+    "parcial": 2,
+    "total": 4
+   },
+   "taras": [
+    "Voz ridícula",
+    "Anemia chunga"
+   ],
+   "tarasTemporales": [],
+   "flipadas": [
+    "Un paso por delante",
+    "Pandereta mortal (daño +1)",
+    "Ahorcar con cintas (produce daño parcial cada turno hasta obtener éxito en un chequeo de Debilidad contra PF3)",
+    "Trepar como un mono",
+    "Jubón acolchado (Protección 1)"
+   ],
+   "salud": {
+    "max": 8,
+    "marcadas": 0
+   },
+   "proteccion": 1,
+   "puteo": 0,
+   "grupo": false,
+   "pagina": 136,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "xt97Mrvz46EVVBNb",
+  "sort": 40,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "El Trovador",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/tokens/pnj-el-trovador.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 1,
+   "height": 1,
+   "disposition": -1,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "pnj-el-trovador",
+    "pagina": 136,
+    "paginaPdf": 138
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "nU1xdCVMO10xG2kK",
+  "name": "Eulàlia Roig «Lali»",
+  "type": "penejota",
+  "img": "systems/mr-accion-mutante/assets/retratos/pnj-eulalia-roig-lali.webp",
+  "system": {
+   "cita": "¿Qué vol dir això de que «te lo tienes que pensar»? [Bloqueando la única salida.]",
+   "pf": {
+    "valor": 6,
+    "parcial": 2,
+    "total": 4
+   },
+   "pm": {
+    "valor": 5,
+    "parcial": 2,
+    "total": 4
+   },
+   "taras": [
+    "Difícil de mirar",
+    "Ha sido un lapsus"
+   ],
+   "tarasTemporales": [],
+   "flipadas": [
+    "Subfusil Almogàver (daño +2)",
+    "No me toques las palmas que me conozco",
+    "Tú de aquí no te vas",
+    "Burlar controles"
+   ],
+   "salud": {
+    "max": 6,
+    "marcadas": 0
+   },
+   "proteccion": 0,
+   "puteo": 0,
+   "grupo": false,
+   "pagina": 137,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "xt97Mrvz46EVVBNb",
+  "sort": 41,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Eulàlia Roig «Lali»",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/tokens/pnj-eulalia-roig-lali.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 1,
+   "height": 1,
+   "disposition": -1,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "pnj-eulalia-roig-lali",
+    "pagina": 137,
+    "paginaPdf": 139
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "3ChEEj8FuN0ovBAp",
+  "name": "Eloise Durango",
+  "type": "penejota",
+  "img": "systems/mr-accion-mutante/assets/retratos/pnj-eloise-durango.webp",
+  "system": {
+   "cita": "Ay, mi amor, ¿nunca te cantaron aquello de que los chicos no lloran?",
+   "pf": {
+    "valor": 3,
+    "parcial": 3,
+    "total": 6
+   },
+   "pm": {
+    "valor": 6,
+    "parcial": 2,
+    "total": 4
+   },
+   "taras": [
+    "Los hombres le dan dentera",
+    "Intensita"
+   ],
+   "tarasTemporales": [],
+   "flipadas": [
+    "Disparar a dos manos",
+    "Patada en los huevos",
+    "Caer de pie",
+    "Conducción de riesgo",
+    "Planes destructivos",
+    "Chándal reforzado (Protección 1)",
+    "Escapar"
+   ],
+   "salud": {
+    "max": 8,
+    "marcadas": 0
+   },
+   "proteccion": 1,
+   "puteo": 0,
+   "grupo": false,
+   "pagina": 137,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "xt97Mrvz46EVVBNb",
+  "sort": 42,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Eloise Durango",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/tokens/pnj-eloise-durango.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 1,
+   "height": 1,
+   "disposition": -1,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "pnj-eloise-durango",
+    "pagina": 137,
+    "paginaPdf": 139
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "46ImHgJ1QfQCdH0a",
+  "name": "Mbaka Fataki",
+  "type": "penejota",
+  "img": "systems/mr-accion-mutante/assets/retratos/pnj-mbaka-fataki.webp",
+  "system": {
+   "cita": "Haremos que vean la luz. Trae la pólvora.",
+   "pf": {
+    "valor": 5,
+    "parcial": 2,
+    "total": 4
+   },
+   "pm": {
+    "valor": 5,
+    "parcial": 2,
+    "total": 4
+   },
+   "taras": [
+    "Lunático",
+    "Migrañotes"
+   ],
+   "tarasTemporales": [],
+   "flipadas": [
+    "Mesmerizar (el pejota queda bajo control mental de Mbaka durante un turno a menos que obtenga éxito en un chequeo contra PM5)",
+    "Mover cosas con la mente (si puede concentrarse)",
+    "Premonición (siempre va el primero en la cola de iniciativa)",
+    "Cantar góspel"
+   ],
+   "salud": {
+    "max": 6,
+    "marcadas": 0
+   },
+   "proteccion": 0,
+   "puteo": 0,
+   "grupo": false,
+   "pagina": 139,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "xt97Mrvz46EVVBNb",
+  "sort": 43,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Mbaka Fataki",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/tokens/pnj-mbaka-fataki.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 1,
+   "height": 1,
+   "disposition": -1,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "pnj-mbaka-fataki",
+    "pagina": 139,
+    "paginaPdf": 141
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "x4xYoojiiTdQYWHo",
+  "name": "Patricia Pecado (antes Patricia Orujo)",
+  "type": "penejota",
+  "img": "systems/mr-accion-mutante/assets/retratos/pnj-patricia-pecado-antes-patricia-orujo.webp",
+  "system": {
+   "cita": "Hay que destruirlo todo y empezar desde cero un mundo nuevo y más justo, en el que la mutilación nos haga iguales y la belleza no cuente nada, solo la persona.",
+   "pf": {
+    "valor": 5,
+    "parcial": 2,
+    "total": 4
+   },
+   "pm": {
+    "valor": 5,
+    "parcial": 2,
+    "total": 4
+   },
+   "taras": [
+    "Síndrome de Estocolmo y otros trastornos de la personalidad",
+    "Pija de remate",
+    "Brazo derecho tullido"
+   ],
+   "tarasTemporales": [],
+   "flipadas": [
+    "Indignar y revolucionar",
+    "Fusil axturiano (daño +1)",
+    "Aprender deprisa"
+   ],
+   "salud": {
+    "max": 6,
+    "marcadas": 0
+   },
+   "proteccion": 0,
+   "puteo": 0,
+   "grupo": false,
+   "pagina": 141,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "xt97Mrvz46EVVBNb",
+  "sort": 44,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Patricia Pecado (antes Patricia Orujo)",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/tokens/pnj-patricia-pecado-antes-patricia-orujo.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 1,
+   "height": 1,
+   "disposition": -1,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "pnj-patricia-pecado-antes-patricia-orujo",
+    "pagina": 141,
+    "paginaPdf": 143
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "2oIYmmhO90UWb4e6",
+  "name": "Álex Abadíe",
+  "type": "penejota",
+  "img": "systems/mr-accion-mutante/assets/retratos/pnj-alex-abadie.webp",
+  "system": {
+   "cita": "Fue mi mejor amigo, pero lo maté. El dinero lo pudre todo. Y las mujeres también.",
+   "pf": {
+    "valor": 5,
+    "parcial": 2,
+    "total": 4
+   },
+   "pm": {
+    "valor": 7,
+    "parcial": 1,
+    "total": 2
+   },
+   "taras": [
+    "Medio cuerpo tullido",
+    "Brotes de inseguridad"
+   ],
+   "tarasTemporales": [],
+   "flipadas": [
+    "Puntería del copón",
+    "Mantenerse de pie mientras otros caen",
+    "Protecciones cutres (Protección 1)",
+    "Cara de bueno"
+   ],
+   "salud": {
+    "max": 6,
+    "marcadas": 0
+   },
+   "proteccion": 1,
+   "puteo": 0,
+   "grupo": false,
+   "pagina": 141,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "xt97Mrvz46EVVBNb",
+  "sort": 45,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Álex Abadíe",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/tokens/pnj-alex-abadie.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 1,
+   "height": 1,
+   "disposition": -1,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "pnj-alex-abadie",
+    "pagina": 141,
+    "paginaPdf": 143
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "LrbBbKeqymwsPFLp",
+  "name": "Grupo de Romeros",
+  "type": "penejota",
+  "img": "systems/mr-accion-mutante/assets/retratos/pnj-grupo-de-romeros.webp",
+  "system": {
+   "cita": "Recuperé el amor perdido, intacto pero podrido.",
+   "pf": {
+    "valor": 6,
+    "parcial": 2,
+    "total": 4
+   },
+   "pm": {
+    "valor": 8,
+    "parcial": 1,
+    "total": 2
+   },
+   "taras": [
+    "Se caen a trozos",
+    "Les pierden las saetas"
+   ],
+   "tarasTemporales": [],
+   "flipadas": [
+    "Mordisco caníbal (daño +1)",
+    "Buena conversación",
+    "Localizar los mejores bares"
+   ],
+   "salud": {
+    "max": 6,
+    "marcadas": 0
+   },
+   "proteccion": 0,
+   "puteo": 0,
+   "grupo": true,
+   "pagina": 142,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "xt97Mrvz46EVVBNb",
+  "sort": 46,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Grupo de Romeros",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/tokens/pnj-grupo-de-romeros.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 2,
+   "height": 2,
+   "disposition": -1,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "pnj-grupo-de-romeros",
+    "pagina": 142,
+    "paginaPdf": 144
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "hYm6vnVLzDEtA9nL",
+  "name": "Gato pequeño",
+  "type": "penejota",
+  "img": "systems/mr-accion-mutante/assets/retratos/pnj-gato-pequeno.webp",
+  "system": {
+   "cita": "",
+   "pf": {
+    "valor": 6,
+    "parcial": 2,
+    "total": 4
+   },
+   "pm": {
+    "valor": 10,
+    "parcial": 0,
+    "total": 1
+   },
+   "taras": [
+    "Famélico",
+    "Sordociego"
+   ],
+   "tarasTemporales": [],
+   "flipadas": [
+    "Detectar vibraciones",
+    "Detectar olores",
+    "Chorrillo tóxico (daño +1)",
+    "Tensarse y golpear"
+   ],
+   "salud": {
+    "max": 6,
+    "marcadas": 0
+   },
+   "proteccion": 0,
+   "puteo": 0,
+   "grupo": false,
+   "pagina": 142,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "xt97Mrvz46EVVBNb",
+  "sort": 47,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Gato pequeño",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/tokens/pnj-gato-pequeno.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 1,
+   "height": 1,
+   "disposition": -1,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "pnj-gato-pequeno",
+    "pagina": 142,
+    "paginaPdf": 144
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "WBBSZvJQJVB88dw8",
+  "name": "Manada de ponis rosas asilvestrados",
+  "type": "penejota",
+  "img": "systems/mr-accion-mutante/assets/retratos/pnj-manada-de-ponis-rosas-asilvestrados.webp",
+  "system": {
+   "cita": "",
+   "pf": {
+    "valor": 5,
+    "parcial": 2,
+    "total": 4
+   },
+   "pm": {
+    "valor": 10,
+    "parcial": 0,
+    "total": 1
+   },
+   "taras": [
+    "Convulsiones aleatorias"
+   ],
+   "tarasTemporales": [],
+   "flipadas": [
+    "Relinchillo insoportable",
+    "Cocecilla",
+    "Mordisquillo"
+   ],
+   "salud": {
+    "max": 6,
+    "marcadas": 0
+   },
+   "proteccion": 0,
+   "puteo": 0,
+   "grupo": true,
+   "pagina": 143,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "xt97Mrvz46EVVBNb",
+  "sort": 48,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Manada de ponis rosas asilvestrados",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/tokens/pnj-manada-de-ponis-rosas-asilvestrados.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 2,
+   "height": 2,
+   "disposition": -1,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "pnj-manada-de-ponis-rosas-asilvestrados",
+    "pagina": 143,
+    "paginaPdf": 145
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "GgHiS8vejshHkwfa",
+  "name": "Masacrador antidisturbios fallido",
+  "type": "penejota",
+  "img": "systems/mr-accion-mutante/assets/retratos/pnj-masacrador-antidisturbios-fallido.webp",
+  "system": {
+   "cita": "",
+   "pf": {
+    "valor": 5,
+    "parcial": 2,
+    "total": 4
+   },
+   "pm": {
+    "valor": 10,
+    "parcial": 0,
+    "total": 1
+   },
+   "taras": [
+    "Extremidades adicionales inservibles",
+    "Hipertofia"
+   ],
+   "tarasTemporales": [],
+   "flipadas": [
+    "Pinzas dentadas (daño +1)",
+    "Morder el cuello (daño +2; solo si ha tenido éxito usando la flipada anterior)",
+    "Destripar (daño +3; solo si ha tenido éxito usando la flipada anterior)",
+    "Piel crustácea (Protección 3)"
+   ],
+   "salud": {
+    "max": 6,
+    "marcadas": 0
+   },
+   "proteccion": 3,
+   "puteo": 0,
+   "grupo": false,
+   "pagina": 143,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "xt97Mrvz46EVVBNb",
+  "sort": 49,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Masacrador antidisturbios fallido",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/tokens/pnj-masacrador-antidisturbios-fallido.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 1,
+   "height": 1,
+   "disposition": -1,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "pnj-masacrador-antidisturbios-fallido",
+    "pagina": 143,
+    "paginaPdf": 145
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "hkaO1irg9YgSOLV5",
+  "name": "Enjambre de samsas",
+  "type": "penejota",
+  "img": "systems/mr-accion-mutante/assets/retratos/pnj-enjambre-de-samsas.webp",
+  "system": {
+   "cita": "",
+   "pf": {
+    "valor": 7,
+    "parcial": 1,
+    "total": 2
+   },
+   "pm": {
+    "valor": 10,
+    "parcial": 0,
+    "total": 1
+   },
+   "taras": [
+    "Algo los atonta (Raid, fuego, humo…)"
+   ],
+   "tarasTemporales": [],
+   "flipadas": [
+    "Asquear",
+    "Colarse por las rendijas",
+    "Picada/mordisco/corte (daño +1)",
+    "Pus radiactivo (daño +2; al ser despachurrados)"
+   ],
+   "salud": {
+    "max": 4,
+    "marcadas": 0
+   },
+   "proteccion": 0,
+   "puteo": 0,
+   "grupo": true,
+   "pagina": 143,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "xt97Mrvz46EVVBNb",
+  "sort": 50,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Enjambre de samsas",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/tokens/pnj-enjambre-de-samsas.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 2,
+   "height": 2,
+   "disposition": -1,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "pnj-enjambre-de-samsas",
+    "pagina": 143,
+    "paginaPdf": 145
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "k97nBBTYXBw3PzLc",
+  "name": "Teodosio el Torcío",
+  "type": "penejota",
+  "img": "systems/mr-accion-mutante/assets/retratos/pnj-teodosio-el-torcio.webp",
+  "system": {
+   "cita": "Sí, os regalo los mapas. Todo por la Causa. Pero si pudierais darme algo para pagarme el alquiler del mes…",
+   "pf": {
+    "valor": 7,
+    "parcial": 1,
+    "total": 2
+   },
+   "pm": {
+    "valor": 6,
+    "parcial": 2,
+    "total": 4
+   },
+   "taras": [
+    "Cojo"
+   ],
+   "tarasTemporales": [],
+   "flipadas": [
+    "Escapar a la pata coja"
+   ],
+   "salud": {
+    "max": 4,
+    "marcadas": 0
+   },
+   "proteccion": 0,
+   "puteo": 0,
+   "grupo": false,
+   "pagina": 171,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "rf8k3m21azwWOYlr",
+  "sort": 51,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Teodosio el Torcío",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/tokens/pnj-teodosio-el-torcio.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 1,
+   "height": 1,
+   "disposition": -1,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "pnj-teodosio-el-torcio",
+    "pagina": 171,
+    "paginaPdf": 173
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "9B0vYTpdcq3GGAe1",
+  "name": "Donato el Mekes",
+  "type": "penejota",
+  "img": "systems/mr-accion-mutante/assets/retratos/pnj-donato-el-mekes.webp",
+  "system": {
+   "cita": "¿Crees tú que me tiembla el pulso con esto? ¡En Marbella me cargué hasta al apuntador!",
+   "pf": {
+    "valor": 5,
+    "parcial": 2,
+    "total": 4
+   },
+   "pm": {
+    "valor": 7,
+    "parcial": 1,
+    "total": 2
+   },
+   "taras": [
+    "Peluquín escurridizo",
+    "Escocido con tanto látex"
+   ],
+   "tarasTemporales": [],
+   "flipadas": [
+    "Armadura de gladiador (Protección 2)",
+    "Revólver tocho (daño +1)",
+    "Buscar cobertura"
+   ],
+   "salud": {
+    "max": 6,
+    "marcadas": 0
+   },
+   "proteccion": 2,
+   "puteo": 0,
+   "grupo": false,
+   "pagina": 174,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "rf8k3m21azwWOYlr",
+  "sort": 52,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Donato el Mekes",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/tokens/pnj-donato-el-mekes.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 1,
+   "height": 1,
+   "disposition": -1,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "pnj-donato-el-mekes",
+    "pagina": 174,
+    "paginaPdf": 176
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "Mh9cFU22DDxqldWj",
+  "name": "Gladiadores punkis (grupo pequeño)",
+  "type": "penejota",
+  "img": "systems/mr-accion-mutante/assets/retratos/pnj-gladiadores-punkis-grupo-pequeno.webp",
+  "system": {
+   "cita": "¡Trae pacá eso, joder!",
+   "pf": {
+    "valor": 7,
+    "parcial": 1,
+    "total": 2
+   },
+   "pm": {
+    "valor": 9,
+    "parcial": 0,
+    "total": 1
+   },
+   "taras": [
+    "Difíciles de mirar",
+    "Asilvestraos"
+   ],
+   "tarasTemporales": [],
+   "flipadas": [
+    "Pistola precaria",
+    "Pelea sucia (daño +1)"
+   ],
+   "salud": {
+    "max": 4,
+    "marcadas": 0
+   },
+   "proteccion": 0,
+   "puteo": 0,
+   "grupo": true,
+   "pagina": 174,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "rf8k3m21azwWOYlr",
+  "sort": 53,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Gladiadores punkis (grupo pequeño)",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/tokens/pnj-gladiadores-punkis-grupo-pequeno.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 2,
+   "height": 2,
+   "disposition": -1,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "pnj-gladiadores-punkis-grupo-pequeno",
+    "pagina": 174,
+    "paginaPdf": 176
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "K9d2fbJcvAglOExn",
+  "name": "Grupo de androides S-TIR-A2 (modelo estándar)",
+  "type": "penejota",
+  "img": "systems/mr-accion-mutante/assets/retratos/pnj-grupo-de-androides-s-tir-a2-modelo-estan.webp",
+  "system": {
+   "cita": "No puede pasar.",
+   "pf": {
+    "valor": 7,
+    "parcial": 1,
+    "total": 2
+   },
+   "pm": {
+    "valor": 8,
+    "parcial": 1,
+    "total": 2
+   },
+   "taras": [
+    "Articulaciones rígidas"
+   ],
+   "tarasTemporales": [],
+   "flipadas": [
+    "Sopapo táser (daño +1)",
+    "Pistolilla integrada",
+    "Modo jukebox (–1 a P en chequeos de Asocialidad)"
+   ],
+   "salud": {
+    "max": 3,
+    "marcadas": 0
+   },
+   "proteccion": 0,
+   "puteo": 0,
+   "grupo": true,
+   "pagina": 176,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "cujgJbg6uiiacPVP",
+  "sort": 54,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Grupo de androides S-TIR-A2 (modelo estándar)",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/tokens/pnj-grupo-de-androides-s-tir-a2-modelo-estan.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 2,
+   "height": 2,
+   "disposition": -1,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "pnj-grupo-de-androides-s-tir-a2-modelo-estan-178",
+    "pagina": 176,
+    "paginaPdf": 178
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "NWFiamGLz7c9uZb4",
+  "name": "Grupo de drones de combate",
+  "type": "penejota",
+  "img": "systems/mr-accion-mutante/assets/retratos/pnj-grupo-de-drones-de-combate.webp",
+  "system": {
+   "cita": "Muere, escoria [con voz enlatada].",
+   "pf": {
+    "valor": 6,
+    "parcial": 2,
+    "total": 4
+   },
+   "pm": {
+    "valor": 8,
+    "parcial": 1,
+    "total": 2
+   },
+   "taras": [
+    "Sensor de frenada disfuncional"
+   ],
+   "tarasTemporales": [],
+   "flipadas": [
+    "Luvia de rayitos láser (daño +1; cuando el enemigo está muy cerca)",
+    "Disparos automáticos",
+    "Autodestrucción (cuando pierde el último punto de Salud, explota y causa 3/5 a los que estén alrededor)"
+   ],
+   "salud": {
+    "max": 5,
+    "marcadas": 0
+   },
+   "proteccion": 0,
+   "puteo": 0,
+   "grupo": true,
+   "pagina": 176,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "cujgJbg6uiiacPVP",
+  "sort": 55,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Grupo de drones de combate",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/tokens/pnj-grupo-de-drones-de-combate.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 2,
+   "height": 2,
+   "disposition": -1,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "pnj-grupo-de-drones-de-combate",
+    "pagina": 176,
+    "paginaPdf": 178
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "PpjFSbepO0yeCr41",
+  "name": "Grupo de despojos caníbales famélicos",
+  "type": "penejota",
+  "img": "systems/mr-accion-mutante/assets/retratos/pnj-grupo-de-despojos-canibales-famelicos.webp",
+  "system": {
+   "cita": "",
+   "pf": {
+    "valor": 7,
+    "parcial": 1,
+    "total": 2
+   },
+   "pm": {
+    "valor": 8,
+    "parcial": 1,
+    "total": 2
+   },
+   "taras": [
+    "Desnutridos"
+   ],
+   "tarasTemporales": [],
+   "flipadas": [
+    "Dentellada canina",
+    "Mocos tóxicos (daño +1)"
+   ],
+   "salud": {
+    "max": 6,
+    "marcadas": 0
+   },
+   "proteccion": 0,
+   "puteo": 0,
+   "grupo": true,
+   "pagina": 180,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "cujgJbg6uiiacPVP",
+  "sort": 56,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Grupo de despojos caníbales famélicos",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/tokens/pnj-grupo-de-despojos-canibales-famelicos.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 2,
+   "height": 2,
+   "disposition": -1,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "pnj-grupo-de-despojos-canibales-famelicos",
+    "pagina": 180,
+    "paginaPdf": 182
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "ZLnZr331jfkGKODH",
+  "name": "Armadillo séptico",
+  "type": "penejota",
+  "img": "systems/mr-accion-mutante/assets/retratos/pnj-armadillo-septico.webp",
+  "system": {
+   "cita": "",
+   "pf": {
+    "valor": 3,
+    "parcial": 3,
+    "total": 6
+   },
+   "pm": {
+    "valor": 9,
+    "parcial": 0,
+    "total": 1
+   },
+   "taras": [
+    "Los olores fuertes le pierden",
+    "Demasiado grande para estos túneles"
+   ],
+   "tarasTemporales": [],
+   "flipadas": [
+    "Garrazo",
+    "Coletazo masivo",
+    "Coraza (Protección 2)"
+   ],
+   "salud": {
+    "max": 8,
+    "marcadas": 0
+   },
+   "proteccion": 2,
+   "puteo": 0,
+   "grupo": false,
+   "pagina": 180,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "cujgJbg6uiiacPVP",
+  "sort": 57,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Armadillo séptico",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/tokens/pnj-armadillo-septico.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 1,
+   "height": 1,
+   "disposition": -1,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "pnj-armadillo-septico",
+    "pagina": 180,
+    "paginaPdf": 182
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "sDQNdbmyUMloKLjp",
+  "name": "Dron de combate Orujo",
+  "type": "penejota",
+  "img": "systems/mr-accion-mutante/assets/retratos/pnj-dron-de-combate-orujo.webp",
+  "system": {
+   "cita": "Está usted en propiedad privada. ¡Muera!",
+   "pf": {
+    "valor": 6,
+    "parcial": 2,
+    "total": 4
+   },
+   "pm": {
+    "valor": 8,
+    "parcial": 1,
+    "total": 2
+   },
+   "taras": [
+    "Sensor de frenada disfuncional"
+   ],
+   "tarasTemporales": [],
+   "flipadas": [
+    "Luvia de rayitos láser (daño +1; cuando el enemigo está muy cerca)",
+    "Lluvia de balas",
+    "Autodestrucción (cuando pierde el último punto de salud, explota y causa 3/5 a los que estén alrededor)"
+   ],
+   "salud": {
+    "max": 6,
+    "marcadas": 0
+   },
+   "proteccion": 0,
+   "puteo": 0,
+   "grupo": false,
+   "pagina": 181,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "cujgJbg6uiiacPVP",
+  "sort": 58,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Dron de combate Orujo",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/tokens/pnj-dron-de-combate-orujo.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 1,
+   "height": 1,
+   "disposition": -1,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "pnj-dron-de-combate-orujo",
+    "pagina": 181,
+    "paginaPdf": 183
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "pNo9xhIDfKkWCJOe",
+  "name": "Androide S-TIR-A2 (full series)",
+  "type": "penejota",
+  "img": "systems/mr-accion-mutante/assets/retratos/pnj-androide-s-tir-a2-full-series.webp",
+  "system": {
+   "cita": "Repita conmigo: ¡Dios salve a Cayetana!",
+   "pf": {
+    "valor": 5,
+    "parcial": 2,
+    "total": 4
+   },
+   "pm": {
+    "valor": 8,
+    "parcial": 1,
+    "total": 2
+   },
+   "taras": [
+    "Sobrecargas esporádicas",
+    "Fallos de memoria"
+   ],
+   "tarasTemporales": [],
+   "flipadas": [
+    "Ojitos láser (daño +1)",
+    "Cuerpo imantado (puede caminar por superficies metálicas o atraer objetos metálicos, y eso incluye armas; si los pejotas tratan de resistirse deben tener éxito en un chequeo contra la PM8 del androide)",
+    "Brazo cañón (daño +2; necesita recargar un turno para volver a usarlo)",
+    "Exoarmadura (Protección 2)"
+   ],
+   "salud": {
+    "max": 6,
+    "marcadas": 0
+   },
+   "proteccion": 2,
+   "puteo": 0,
+   "grupo": false,
+   "pagina": 183,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "cujgJbg6uiiacPVP",
+  "sort": 59,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Androide S-TIR-A2 (full series)",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/tokens/pnj-androide-s-tir-a2-full-series.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 1,
+   "height": 1,
+   "disposition": -1,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "pnj-androide-s-tir-a2-full-series",
+    "pagina": 183,
+    "paginaPdf": 185
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "KPaGqK3xX0Ga6pYp",
+  "name": "Grupo de sirvientes morenitos",
+  "type": "penejota",
+  "img": "systems/mr-accion-mutante/assets/retratos/pnj-grupo-de-sirvientes-morenitos.webp",
+  "system": {
+   "cita": "",
+   "pf": {
+    "valor": 5,
+    "parcial": 2,
+    "total": 4
+   },
+   "pm": {
+    "valor": 9,
+    "parcial": 0,
+    "total": 1
+   },
+   "taras": [
+    "Alelaos",
+    "Cobardes"
+   ],
+   "tarasTemporales": [],
+   "flipadas": [
+    "Cuerpazo de gimnasio",
+    "Esconderse",
+    "Lanzar cosas"
+   ],
+   "salud": {
+    "max": 4,
+    "marcadas": 0
+   },
+   "proteccion": 0,
+   "puteo": 0,
+   "grupo": true,
+   "pagina": 183,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "cujgJbg6uiiacPVP",
+  "sort": 60,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Grupo de sirvientes morenitos",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/tokens/pnj-grupo-de-sirvientes-morenitos.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 2,
+   "height": 2,
+   "disposition": -1,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "pnj-grupo-de-sirvientes-morenitos",
+    "pagina": 183,
+    "paginaPdf": 185
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "gFcobtHq9GNYhd8Z",
+  "name": "La Lagañas",
+  "type": "penejota",
+  "img": "systems/mr-accion-mutante/assets/retratos/pnj-la-laganas.webp",
+  "system": {
+   "cita": "",
+   "pf": {
+    "valor": 7,
+    "parcial": 0,
+    "total": 1
+   },
+   "pm": {
+    "valor": 5,
+    "parcial": 2,
+    "total": 4
+   },
+   "taras": [
+    "La ablandan las causas justas"
+   ],
+   "tarasTemporales": [],
+   "flipadas": [
+    "Brazo calculadora",
+    "¿Me tomas por tonta? (si nota que intentan mentirle)",
+    "Pistola (daño +1)"
+   ],
+   "salud": {
+    "max": 4,
+    "marcadas": 0
+   },
+   "proteccion": 0,
+   "puteo": 0,
+   "grupo": false,
+   "pagina": 188,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "FQzSu667ORdN7q0p",
+  "sort": 61,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "La Lagañas",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/tokens/pnj-la-laganas.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 1,
+   "height": 1,
+   "disposition": -1,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "pnj-la-laganas",
+    "pagina": 188,
+    "paginaPdf": 190
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "XAlZWY0Fs68m5sFn",
+  "name": "Grupo de mineros locos",
+  "type": "penejota",
+  "img": "systems/mr-accion-mutante/assets/retratos/pnj-grupo-de-mineros-locos.webp",
+  "system": {
+   "cita": "",
+   "pf": {
+    "valor": 6,
+    "parcial": 2,
+    "total": 4
+   },
+   "pm": {
+    "valor": 7,
+    "parcial": 1,
+    "total": 2
+   },
+   "taras": [
+    "Locos de atar"
+   ],
+   "tarasTemporales": [],
+   "flipadas": [
+    "Lanzar granadas (daño +2)",
+    "Disparar a lo loco (daño +1)",
+    "Moverse como lagartijas"
+   ],
+   "salud": {
+    "max": 6,
+    "marcadas": 0
+   },
+   "proteccion": 0,
+   "puteo": 0,
+   "grupo": true,
+   "pagina": 190,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "FQzSu667ORdN7q0p",
+  "sort": 62,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Grupo de mineros locos",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/tokens/pnj-grupo-de-mineros-locos.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 2,
+   "height": 2,
+   "disposition": -1,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "pnj-grupo-de-mineros-locos-192",
+    "pagina": 190,
+    "paginaPdf": 192
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "zqQuYPwAO33TCxiz",
+  "name": "Tarkán (y otros Califas)",
+  "type": "penejota",
+  "img": "systems/mr-accion-mutante/assets/retratos/pnj-tarkan-y-otros-califas.webp",
+  "system": {
+   "cita": "",
+   "pf": {
+    "valor": 6,
+    "parcial": 1,
+    "total": 2
+   },
+   "pm": {
+    "valor": 7,
+    "parcial": 1,
+    "total": 2
+   },
+   "taras": [
+    "Valentía, la justa"
+   ],
+   "tarasTemporales": [],
+   "flipadas": [
+    "Esconderse",
+    "Engañar",
+    "Carga desesperada"
+   ],
+   "salud": {
+    "max": 6,
+    "marcadas": 0
+   },
+   "proteccion": 0,
+   "puteo": 0,
+   "grupo": false,
+   "pagina": 191,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "FQzSu667ORdN7q0p",
+  "sort": 63,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Tarkán (y otros Califas)",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/tokens/pnj-tarkan-y-otros-califas.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 1,
+   "height": 1,
+   "disposition": -1,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "pnj-tarkan-y-otros-califas",
+    "pagina": 191,
+    "paginaPdf": 193
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "jzY2DOne9gmOIND8",
+  "name": "Bichos esmayaos",
+  "type": "penejota",
+  "img": "systems/mr-accion-mutante/assets/retratos/pnj-bichos-esmayaos.webp",
+  "system": {
+   "cita": "",
+   "pf": {
+    "valor": 6,
+    "parcial": 2,
+    "total": 4
+   },
+   "pm": {
+    "valor": 10,
+    "parcial": 0,
+    "total": 1
+   },
+   "taras": [
+    "Famélicos",
+    "Sordociegos"
+   ],
+   "tarasTemporales": [],
+   "flipadas": [
+    "Detectar vibraciones",
+    "Chorrillo tóxico (daño +1)",
+    "Tensarse y golpear"
+   ],
+   "salud": {
+    "max": 6,
+    "marcadas": 0
+   },
+   "proteccion": 0,
+   "puteo": 0,
+   "grupo": true,
+   "pagina": 197,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "FQzSu667ORdN7q0p",
+  "sort": 64,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Bichos esmayaos",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/tokens/pnj-bichos-esmayaos.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 2,
+   "height": 2,
+   "disposition": -1,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "pnj-bichos-esmayaos",
+    "pagina": 197,
+    "paginaPdf": 199
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "qZGZAhkCr00dqnvH",
+  "name": "Mariano R.",
+  "type": "penejota",
+  "img": "systems/mr-accion-mutante/assets/retratos/mariano-r.webp",
+  "system": {
+   "cita": "",
+   "pf": {
+    "valor": 7,
+    "parcial": 1,
+    "total": 2
+   },
+   "pm": {
+    "valor": 6,
+    "parcial": 2,
+    "total": 4
+   },
+   "taras": [
+    "Miope",
+    "Discurso incoherente"
+   ],
+   "tarasTemporales": [],
+   "flipadas": [
+    "Verborrea anestésica",
+    "Protecciones flipadas (Protección 2; las lleva bajo la capa de leopardo)",
+    "Convocar esbirros (cuando señala a un pejota, se acerca un minero o aparece uno nuevo que ataca o que se pone en medio para proteger a su líder. Con 1 punto de daño se les quita de en medio. Pueden salir varios en el mismo turno si los pejotas hacen varias acciones a la vez. Pueden evitar que use esta flipada si tienen éxito en un chequeo de Estupidez o Asocialidad contra la PM6 de Mariano; eso le dejará aturdido o en evidencia)"
+   ],
+   "salud": {
+    "max": 4,
+    "marcadas": 0
+   },
+   "proteccion": 2,
+   "puteo": 0,
+   "grupo": false,
+   "pagina": 199,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "FQzSu667ORdN7q0p",
+  "sort": 65,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Mariano R.",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/tokens/mariano-r.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 1,
+   "height": 1,
+   "disposition": -1,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "pnj-mariano-r",
+    "pagina": 199,
+    "paginaPdf": 201
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "KT03enr6wKjnOb2F",
+  "name": "Latitatún",
+  "type": "penejota",
+  "img": "systems/mr-accion-mutante/assets/retratos/pnj-latitatun.webp",
+  "system": {
+   "cita": "",
+   "pf": {
+    "valor": 4,
+    "parcial": 3,
+    "total": 6
+   },
+   "pm": {
+    "valor": 9,
+    "parcial": 0,
+    "total": 1
+   },
+   "taras": [
+    "Le dio un aire de pequeño",
+    "Armadura pesada (y cutre)",
+    "Soldaduras reguleras"
+   ],
+   "tarasTemporales": [],
+   "flipadas": [
+    "Armadura de latas (Protección 2)",
+    "Cañón láser (daño +1; solo puede disparar dos veces durante la escena, luego necesita recargar la batería durante varios minutos)",
+    "Sierras en el antebrazo"
+   ],
+   "salud": {
+    "max": 8,
+    "marcadas": 0
+   },
+   "proteccion": 2,
+   "puteo": 0,
+   "grupo": false,
+   "pagina": 199,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "FQzSu667ORdN7q0p",
+  "sort": 66,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "Latitatún",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/tokens/pnj-latitatun.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 1,
+   "height": 1,
+   "disposition": -1,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "pnj-latitatun",
+    "pagina": 199,
+    "paginaPdf": 201
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "Fqg6RiH2AKG6fsxg",
+  "name": "El Gran Gato",
+  "type": "penejota",
+  "img": "systems/mr-accion-mutante/assets/retratos/pnj-el-gran-gato.webp",
+  "system": {
+   "cita": "",
+   "pf": {
+    "valor": 3,
+    "parcial": 3,
+    "total": 6
+   },
+   "pm": {
+    "valor": 9,
+    "parcial": 0,
+    "total": 1
+   },
+   "taras": [
+    "Desbocado",
+    "Sordociego",
+    "Mutaciones inestables"
+   ],
+   "tarasTemporales": [],
+   "flipadas": [
+    "Latigazos tentaculares (dos ataques)",
+    "Estrangular",
+    "Onda atómica (mismo efecto que un explosivo medio; solo puede usarlo una vez)",
+    "Piel dura (Protección 2)",
+    "Regenerarse (necesita descansar dos turnos, pero recupera la mitad de la Salud perdida)"
+   ],
+   "salud": {
+    "max": 8,
+    "marcadas": 0
+   },
+   "proteccion": 2,
+   "puteo": 0,
+   "grupo": false,
+   "pagina": 199,
+   "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "FQzSu667ORdN7q0p",
+  "sort": 67,
+  "ownership": {
+   "default": 0
+  },
+  "prototypeToken": {
+   "name": "El Gran Gato",
+   "texture": {
+    "src": "systems/mr-accion-mutante/assets/tokens/pnj-el-gran-gato.webp",
+    "scaleX": 1,
+    "scaleY": 1
+   },
+   "width": 1,
+   "height": 1,
+   "disposition": -1,
+   "actorLink": false,
+   "sight": {
+    "enabled": false
+   },
+   "displayName": 20,
+   "displayBars": 20,
+   "bar1": {
+    "attribute": "barraSalud"
+   },
+   "bar2": {
+    "attribute": null
+   }
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "pnj-el-gran-gato",
+    "pagina": 199,
+    "paginaPdf": 201
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ }
+]

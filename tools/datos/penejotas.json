@@ -1,0 +1,1886 @@
+[
+ {
+  "nombre": "Risto Barberá, Ministro de Cultura",
+  "cita": "Al enemigo le falta talento para derribar a la España del criterio.",
+  "paginaPdf": 96,
+  "pagina": 94,
+  "pf": {
+   "valor": 6,
+   "parcial": 2,
+   "total": 4
+  },
+  "pm": {
+   "valor": 3,
+   "parcial": 3,
+   "total": 6
+  },
+  "taras": [
+   "Cuñadismo"
+  ],
+  "flipadas": [
+   "Los pijos le adoran",
+   "Voz de triunfito"
+  ],
+  "salud": 6,
+  "puteo": 0,
+  "bruto": "PF: 6 (2/4) PM: 3 (3/6) Taras: Cuñadismo Flipadas: Los pijos le adoran. Voz de triunfito. Salud: X X X X X X"
+ },
+ {
+  "nombre": "Autómata confesor",
+  "cita": "Me va a rezar usted dos avemarías.",
+  "paginaPdf": 103,
+  "pagina": 101,
+  "pf": {
+   "valor": 8,
+   "parcial": 1,
+   "total": 2
+  },
+  "pm": {
+   "valor": 8,
+   "parcial": 1,
+   "total": 2
+  },
+  "taras": [
+   "No puede desplazarse",
+   "Monotemático"
+  ],
+  "flipadas": [
+   "La música gregoriana que emite provoca la tara temporal «Afligido» a cualquiera que esté cerca",
+   "Descarga santa (daño +1) cuando se le zarandea o no se cumple con las órdenes"
+  ],
+  "salud": 4,
+  "puteo": 0,
+  "bruto": "PF: 8 (1/2) PM: 8 (1/2) Taras: No puede desplazarse. Monotemático. Flipadas: La música gregoriana que emite provoca la tara temporal «Afligido» a cualquiera que esté cerca. Descarga santa (daño +1) cuando se le zarandea o no se cumple con las órdenes. Salud: X X X X"
+ },
+ {
+  "nombre": "Vidroncámara",
+  "cita": "[Sonido de fotos, flashes o aplausos.]",
+  "paginaPdf": 104,
+  "pagina": 102,
+  "pf": {
+   "valor": 7,
+   "parcial": 1,
+   "total": 2
+  },
+  "pm": {
+   "valor": 6,
+   "parcial": 2,
+   "total": 4
+  },
+  "taras": [
+   "Maniobras torpes"
+  ],
+  "flipadas": [
+   "Rastrear",
+   "Silenciosa"
+  ],
+  "salud": 4,
+  "puteo": 0,
+  "bruto": "PF: 7 (1/2) PM: 6 (2/4) Taras: Maniobras torpes. Flipadas: Rastrear. Silenciosa. Salud: X X X X"
+ },
+ {
+  "nombre": "Dron de combate",
+  "cita": "Muere, escoria [con voz enlatada].",
+  "paginaPdf": 104,
+  "pagina": 102,
+  "pf": {
+   "valor": 6,
+   "parcial": 2,
+   "total": 4
+  },
+  "pm": {
+   "valor": 8,
+   "parcial": 1,
+   "total": 2
+  },
+  "taras": [
+   "Sensor de frenada disfuncional"
+  ],
+  "flipadas": [
+   "Lluvia de rayitos láser (daño +1; cuando el enemigo está muy cerca)",
+   "Disparos automáticos",
+   "Autodestrucción (cuando pierde el último punto de Salud, explota y causa 3/5 a los que estén alrededor)"
+  ],
+  "salud": 6,
+  "puteo": 0,
+  "bruto": "PF: 6 (2/4) PM: 8 (1/2) Taras: Sensor de frenada disfuncional. Flipadas: Lluvia de rayitos láser (daño +1; cuando el enemigo está muy cerca). Disparos automáticos. Autodestrucción (cuando pierde el último punto de Salud, explota y causa 3/5 a los que estén alrededor). Salud: X X X X X X"
+ },
+ {
+  "nombre": "Grupo de pijos estándar",
+  "cita": "Menudos pinchos de mierda hay en esta fiesta, ¿no?",
+  "paginaPdf": 104,
+  "pagina": 102,
+  "pf": {
+   "valor": 7,
+   "parcial": 1,
+   "total": 2
+  },
+  "pm": {
+   "valor": 8,
+   "parcial": 1,
+   "total": 2
+  },
+  "taras": [
+   "No lo pillo"
+  ],
+  "flipadas": [
+   "Ropa y cacharros caros (–2 a P en chequeos de Asocialidad)",
+   "Arañazos y tirones (daño +1)"
+  ],
+  "salud": 6,
+  "puteo": 0,
+  "bruto": "PF: 7 (1/2) PM: 8 (1/2) Taras: No lo pillo. Flipadas: Ropa y cacharros caros (–2 a P en chequeos de Asocialidad). Arañazos y tirones (daño +1). Salud: X X X X X X"
+ },
+ {
+  "nombre": "Periodista tocagüevos",
+  "cita": "Le prometo que saldré de su retrete en cuanto me ofrezca la exclusiva.",
+  "paginaPdf": 106,
+  "pagina": 104,
+  "pf": {
+   "valor": 6,
+   "parcial": 2,
+   "total": 4
+  },
+  "pm": {
+   "valor": 6,
+   "parcial": 2,
+   "total": 4
+  },
+  "taras": [
+   "Sobredosis de cafeína (tembleques)"
+  ],
+  "flipadas": [
+   "Trepar como un mono",
+   "Esconderse",
+   "Zancadilla gitana"
+  ],
+  "salud": 6,
+  "puteo": 0,
+  "bruto": "PF: 6 (2/4) PM: 6 (2/4) Taras: Sobredosis de cafeína (tembleques). Flipadas: Trepar como un mono. Esconderse. Zancadilla gitana. Salud: X X X X X X"
+ },
+ {
+  "nombre": "ES-209 (aquellos robots grandotes de Robocop)",
+  "cita": "[Sonidos mecánicos que ponen los huevos de corbata.]",
+  "paginaPdf": 106,
+  "pagina": 104,
+  "pf": {
+   "valor": 2,
+   "parcial": 4,
+   "total": 8
+  },
+  "pm": {
+   "valor": 7,
+   "parcial": 1,
+   "total": 2
+  },
+  "taras": [
+   "Pesado",
+   "Pasó la última revisión de refilón",
+   "Confundir objetivos"
+  ],
+  "flipadas": [
+   "Ultrametralletas",
+   "Carga berserker",
+   "Derribar paredes",
+   "Golpe giratorio",
+   "Duro del copón (Protección 3)"
+  ],
+  "salud": 10,
+  "puteo": 0,
+  "bruto": "PF: 2 (4/8) PM: 7 (1/2) Taras: Pesado. Pasó la última revisión de refilón. Confundir objetivos. Flipadas: Ultrametralletas. Carga berserker. Derribar paredes. Golpe giratorio. Duro del copón (Protección 3). Salud: X X X X X X X X X X"
+ },
+ {
+  "nombre": "Grupo de maderos estándar",
+  "cita": "¡Que te estés quieto, joder! [Mientras apalea.]",
+  "paginaPdf": 107,
+  "pagina": 105,
+  "pf": {
+   "valor": 5,
+   "parcial": 2,
+   "total": 4
+  },
+  "pm": {
+   "valor": 7,
+   "parcial": 1,
+   "total": 2
+  },
+  "taras": [
+   "Paciencia nula"
+  ],
+  "flipadas": [
+   "Apalear a discreción",
+   "Indumentaria antidisturbios (Protección 3)"
+  ],
+  "salud": 6,
+  "puteo": 0,
+  "bruto": "PF: 5 (2/4) PM: 7 (1/2) Taras: Paciencia nula. Flipadas: Apalear a discreción. Indumentaria antidisturbios (Protección 3). Salud: X X X X X X"
+ },
+ {
+  "nombre": "Androide policía",
+  "cita": "Levante las manos y vacíe sus bolsillos. Ups, órdenes en conflicto. Siga su camino.",
+  "paginaPdf": 107,
+  "pagina": 105,
+  "pf": {
+   "valor": 5,
+   "parcial": 2,
+   "total": 4
+  },
+  "pm": {
+   "valor": 8,
+   "parcial": 1,
+   "total": 2
+  },
+  "taras": [
+   "Procesador justico"
+  ],
+  "flipadas": [
+   "Disparar por los dedos (daño +1)",
+   "Carcasa protectora (Protección 2)",
+   "Botas con ruedas"
+  ],
+  "salud": 6,
+  "puteo": 0,
+  "bruto": "PF: 5 (2/4) PM: 8 (1/2) Taras: Procesador justico. Flipadas: Disparar por los dedos (daño +1). Carcasa protectora (Protección 2). Botas con ruedas. Salud: X X X X X X"
+ },
+ {
+  "nombre": "Perro policía",
+  "cita": "",
+  "paginaPdf": 107,
+  "pagina": 105,
+  "pf": {
+   "valor": 5,
+   "parcial": 2,
+   "total": 4
+  },
+  "pm": {
+   "valor": 9,
+   "parcial": 0,
+   "total": 1
+  },
+  "taras": [
+   "Demasiados meses olfateando estupefacientes"
+  ],
+  "flipadas": [
+   "Mordisco cabrón",
+   "Pisar los talones"
+  ],
+  "salud": 6,
+  "puteo": 0,
+  "bruto": "PF: 5 (2/4) PM: 9 (0/1) Taras: Demasiados meses olfateando estupefacientes. Flipadas: Mordisco cabrón. Pisar los talones. Salud: X X X X X X"
+ },
+ {
+  "nombre": "Sor Teodosia, «La Extremaunción»",
+  "cita": "Huelo a un hereje a la legua, hijo mío. Al último le aplasté la cabeza cuando intentó besarme los pies.",
+  "paginaPdf": 109,
+  "pagina": 107,
+  "pf": {
+   "valor": 4,
+   "parcial": 3,
+   "total": 6
+  },
+  "pm": {
+   "valor": 5,
+   "parcial": 2,
+   "total": 4
+  },
+  "taras": [
+   "Iracunda",
+   "Tos chunga",
+   "Gula"
+  ],
+  "flipadas": [
+   "Granítica (resistencia natural 2)",
+   "Humillar herejes (–2 a P en ataques de Asocialidad)",
+   "Extremaunción (guantazo redentor, daño +2; solo si previamente ha causado daño con la flipada anterior)"
+  ],
+  "salud": 8,
+  "puteo": 0,
+  "bruto": "PF: 4 (3/6) PM: 5 (2/4) Taras: Iracunda. Tos chunga. Gula. Flipadas: Granítica (resistencia natural 2). Humillar herejes (–2 a P en ataques de Asocialidad). Extremaunción (guantazo redentor, daño +2; solo si previamente ha causado daño con la flipada anterior). Salud: X X X X X X X X"
+ },
+ {
+  "nombre": "Mariano de Ribas y Chinchilla",
+  "cita": "Estoy buscando un pibón para mi nueva serie. Podríamos hablarlo si me tratas con cariño…",
+  "paginaPdf": 110,
+  "pagina": 108,
+  "pf": {
+   "valor": 7,
+   "parcial": 1,
+   "total": 2
+  },
+  "pm": {
+   "valor": 4,
+   "parcial": 3,
+   "total": 6
+  },
+  "taras": [
+   "Impaciente",
+   "Úlcera gástrica"
+  ],
+  "flipadas": [
+   "Vender mierda a precio de oro",
+   "Chorros de aceite en las botas (para hacer resbalar a posibles agresores)",
+   "Corbata láser (daño +2)"
+  ],
+  "salud": 4,
+  "puteo": 0,
+  "bruto": "PF: 7 (1/2) PM: 4 (3/6) Taras: Impaciente. Úlcera gástrica. Flipadas: Vender mierda a precio de oro. Chorros de aceite en las botas (para hacer resbalar a posibles agresores). Corbata láser (daño +2). Salud: X X X X"
+ },
+ {
+  "nombre": "Cayetana de Butrón, viuda de José María Orujo",
+  "cita": "Eso lo habla usted con mi abogado. Ahora, fuera de mi camino.",
+  "paginaPdf": 111,
+  "pagina": 109,
+  "pf": {
+   "valor": 5,
+   "parcial": 2,
+   "total": 4
+  },
+  "pm": {
+   "valor": 4,
+   "parcial": 3,
+   "total": 6
+  },
+  "taras": [
+   "Va de lista, pero se le escapan cosas",
+   "Alcohólica"
+  ],
+  "flipadas": [
+   "Influencer",
+   "Revólver dorado (daño +2)",
+   "Faja antifusión (Protección 1 al daño de mamporros, Protección 5 contra fuego y radiación, y deja una silueta estupenda)",
+   "Onda despectiva (ataque social que puede provocar la tara temporal «Escarnio» o «Humillación absoluta»)"
+  ],
+  "salud": 6,
+  "puteo": 0,
+  "bruto": "PF: 5 (2/4) PM: 4 (3/6) Taras: Va de lista, pero se le escapan cosas. Alcohólica. Flipadas: Influencer. Revólver dorado (daño +2). Faja antifusión (Protección 1 al daño de mamporros, Protección 5 contra fuego y radiación, y deja una silueta estupenda). Onda despectiva (ataque social que puede provocar la tara temporal «Escarnio» o «Humillación absoluta»). Salud: X X X X X X"
+ },
+ {
+  "nombre": "Grupo de androides S-TIR-A2 (modelo estándar)",
+  "cita": "No puede pasar.",
+  "paginaPdf": 112,
+  "pagina": 110,
+  "pf": {
+   "valor": 7,
+   "parcial": 1,
+   "total": 2
+  },
+  "pm": {
+   "valor": 8,
+   "parcial": 1,
+   "total": 2
+  },
+  "taras": [
+   "Articulaciones rígidas"
+  ],
+  "flipadas": [
+   "Sopapo táser (daño +1)",
+   "Pistolilla integrada",
+   "Modo jukebox (–1 a P en chequeos de Asocialidad)"
+  ],
+  "salud": 6,
+  "puteo": 0,
+  "bruto": "PF: 7 (1/2) PM: 8 (1/2) Taras: Articulaciones rígidas. Flipadas: Sopapo táser (daño +1). Pistolilla integrada. Modo jukebox (–1 a P en chequeos de Asocialidad). Salud: X X X X X X"
+ },
+ {
+  "nombre": "Androide S-TIR-A2 (full series, última generación)",
+  "cita": "Repita conmigo: ¡Dios salve a Cayetana!",
+  "paginaPdf": 112,
+  "pagina": 110,
+  "pf": {
+   "valor": 5,
+   "parcial": 2,
+   "total": 4
+  },
+  "pm": {
+   "valor": 8,
+   "parcial": 1,
+   "total": 2
+  },
+  "taras": [
+   "Sobrecargas esporádicas",
+   "Fallos de memoria"
+  ],
+  "flipadas": [
+   "Ojitos láser (daño +1)",
+   "Cuerpo imantado (puede caminar por superficies metálicas o atraer objetos metálicos; si los pejotas tratan de resistirse deben tener éxito en un chequeo contra la PM8 del androide)",
+   "BrazoCañón (daño +2; necesita recargar un turno para volverlo a usar)",
+   "Exoarmadura (Protección 2)"
+  ],
+  "salud": 6,
+  "puteo": 0,
+  "bruto": "PF: 5 (2/4) PM: 8 (1/2) Taras: Sobrecargas esporádicas. Fallos de memoria. Flipadas: Ojitos láser (daño +1). Cuerpo imantado (puede caminar por superficies metálicas o atraer objetos metálicos; si los pejotas tratan de resistirse deben tener éxito en un chequeo contra la PM8 del androide). BrazoCañón (daño +2; necesita recargar un turno para volverlo a usar). Exoarmadura (Protección 2). Salud: X X X X X X"
+ },
+ {
+  "nombre": "Mercenario corporativo",
+  "cita": "No sé tú, capullo, pero yo pienso acabar rápido con esto, que tengo faena.",
+  "paginaPdf": 112,
+  "pagina": 110,
+  "pf": {
+   "valor": 5,
+   "parcial": 2,
+   "total": 4
+  },
+  "pm": {
+   "valor": 7,
+   "parcial": 1,
+   "total": 2
+  },
+  "taras": [
+   "Chulería desbordada",
+   "Nunca se quita las gafas de sol"
+  ],
+  "flipadas": [
+   "Crujir con la mirada",
+   "Chaleco antibalas (Protección 3)",
+   "Lluvia de balas (daño +1; debe usar una acción para recargar tras usar esta flipada)"
+  ],
+  "salud": 6,
+  "puteo": 0,
+  "bruto": "PF: 5 (2/4) PM: 7 (1/2) Taras: Chulería desbordada. Nunca se quita las gafas de sol. Flipadas: Crujir con la mirada. Chaleco antibalas (Protección 3). Lluvia de balas (daño +1; debe usar una acción para recargar tras usar esta flipada). Salud: X X X X X X"
+ },
+ {
+  "nombre": "Arreglador al servicio de un magnate",
+  "cita": "No se preocupe, no tienen escapatoria. ¿Le sirvo un gin tonic?",
+  "paginaPdf": 112,
+  "pagina": 110,
+  "pf": {
+   "valor": 7,
+   "parcial": 1,
+   "total": 2
+  },
+  "pm": {
+   "valor": 3,
+   "parcial": 3,
+   "total": 6
+  },
+  "taras": [
+   "Exceso de confianza",
+   "No le gusta ensuciarse"
+  ],
+  "flipadas": [
+   "Bulos creíbles",
+   "Ropa reforzada (Protección 2)",
+   "Disparo preciso (daño +3 e ignora protecciones, pero solo puede usarlo una vez por escena)",
+   "Escabullirse"
+  ],
+  "salud": 4,
+  "puteo": 0,
+  "bruto": "PF: 7 (1/2) PM: 3 (3/6) Taras: Exceso de confianza. No le gusta ensuciarse. Flipadas: Bulos creíbles. Ropa reforzada (Protección 2). Disparo preciso (daño +3 e ignora protecciones, pero solo puede usarlo una vez por escena). Escabullirse. Salud: X X X X"
+ },
+ {
+  "nombre": "Marchelo Pons",
+  "cita": "No podemos evitar que las calles estén repletas de escoria, pero con nosotros aprenderá a quitársela de encima.",
+  "paginaPdf": 113,
+  "pagina": 111,
+  "pf": {
+   "valor": 5,
+   "parcial": 2,
+   "total": 4
+  },
+  "pm": {
+   "valor": 7,
+   "parcial": 1,
+   "total": 2
+  },
+  "taras": [
+   "Le pegaban de pequeño"
+  ],
+  "flipadas": [
+   "Cachas de gimnasio",
+   "Judo (daño +1 y puede provocar «Aturdido»)",
+   "Saltos de gacela"
+  ],
+  "salud": 6,
+  "puteo": 0,
+  "bruto": "PF: 5 (2/4) PM: 7 (1/2) Taras: Le pegaban de pequeño. Flipadas: Cachas de gimnasio. Judo (daño +1 y puede provocar «Aturdido»). Saltos de gacela. Salud: X X X X X X"
+ },
+ {
+  "nombre": "Grupo de ninjas de los Chi-Doi-Kaes",
+  "cita": "¡Uaaaa-flá! ¡Sip-fru-fru! ¡Uooooooo! ¡Kiá!",
+  "paginaPdf": 113,
+  "pagina": 111,
+  "pf": {
+   "valor": 5,
+   "parcial": 2,
+   "total": 4
+  },
+  "pm": {
+   "valor": 8,
+   "parcial": 1,
+   "total": 2
+  },
+  "taras": [
+   "Justico de lenguaje"
+  ],
+  "flipadas": [
+   "Armas ninja",
+   "Kung-fu",
+   "Ropa acolchada (Protección 1; hay que hacer 2 puntos de daño para matar a cada miembro)"
+  ],
+  "salud": 6,
+  "puteo": 0,
+  "bruto": "PF: 5 (2/4) PM: 8 (1/2) Taras: Justico de lenguaje. Flipadas: Armas ninja. Kung-fu. Ropa acolchada (Protección 1; hay que hacer 2 puntos de daño para matar a cada miembro). Salud: X X X X X X"
+ },
+ {
+  "nombre": "Vanesa Gordobil",
+  "cita": "Mi cutis es el mejor ejemplo de la grandeza de estos laboratorios.",
+  "paginaPdf": 114,
+  "pagina": 112,
+  "pf": {
+   "valor": 8,
+   "parcial": 1,
+   "total": 2
+  },
+  "pm": {
+   "valor": 5,
+   "parcial": 2,
+   "total": 4
+  },
+  "taras": [
+   "Fea",
+   "Gorda",
+   "Demasiada laca"
+  ],
+  "flipadas": [
+   "Tacones de titanio (daño +2)",
+   "Minidrón protector (gravita alrededor de ella y absorbe 2 puntos de daño; lanza descargas que hacen daño +2)",
+   "Humeador tóxico (propulsa un chorro de humo tóxico que hace daño +3; necesita recargar durante dos turnos antes de volver a usarse, pero Vanesa puede hacer otras cosas mientras)"
+  ],
+  "salud": 4,
+  "puteo": 0,
+  "bruto": "PF: 8 (1/2) PM: 5 (2/4) Taras: Fea. Gorda. Demasiada laca. Flipadas: Tacones de titanio (daño +2). Minidrón protector (gravita alrededor de ella y absorbe 2 puntos de daño; lanza descargas que hacen daño +2). Humeador tóxico (propulsa un chorro de humo tóxico que hace daño +3; necesita recargar durante dos turnos antes de volver a usarse, pero Vanesa puede hacer otras cosas mientras). Salud: X X X X"
+ },
+ {
+  "nombre": "Gustava Pons",
+  "cita": "Mmmh, lamentaré rebanarte esos muñones, querido.",
+  "paginaPdf": 114,
+  "pagina": 112,
+  "pf": {
+   "valor": 4,
+   "parcial": 3,
+   "total": 6
+  },
+  "pm": {
+   "valor": 5,
+   "parcial": 2,
+   "total": 4
+  },
+  "taras": [
+   "Obsesión sexual por la deformidad",
+   "Cree que tiene superpoderes"
+  ],
+  "flipadas": [
+   "Armas ninja",
+   "Kung-fu",
+   "Ataque de la grulla (daño +2 solo si dedica el turno anterior completo a concentrarse)",
+   "Kamehame (no lanza energía ni nada, pero la primera vez que lo usa asusta que te cagas y funciona como una agresión psicológica; causa el daño asociado a su PM)",
+   "Ropa acolchada (Protección 1)"
+  ],
+  "salud": 8,
+  "puteo": 0,
+  "bruto": "PF: 4 (3/6) PM: 5 (2/4) Taras: Obsesión sexual por la deformidad. Cree que tiene superpoderes. Flipadas: Armas ninja. Kung-fu. Ataque de la grulla (daño +2 solo si dedica el turno anterior completo a concentrarse). Kamehame (no lanza energía ni nada, pero la primera vez que lo usa asusta que te cagas y funciona como una agresión psicológica; causa el daño asociado a su PM). Ropa acolchada (Protección 1). Salud: X X X X X X X X"
+ },
+ {
+  "nombre": "Julián Gordobil",
+  "cita": "Quémalo todo y pásame la factura.",
+  "paginaPdf": 115,
+  "pagina": 113,
+  "pf": {
+   "valor": 7,
+   "parcial": 1,
+   "total": 2
+  },
+  "pm": {
+   "valor": 5,
+   "parcial": 2,
+   "total": 4
+  },
+  "taras": [
+   "Sudor incontrolable",
+   "Gordo",
+   "¿Dónde está mi petaca?"
+  ],
+  "flipadas": [
+   "Lanzallamas (daño +3)",
+   "Nervios de acero",
+   "Esmóquin blindado (Protección 2, ignífugo)"
+  ],
+  "salud": 4,
+  "puteo": 0,
+  "bruto": "PF: 7 (1/2) PM: 5 (2/4) Taras: Sudor incontrolable. Gordo. ¿Dónde está mi petaca? Flipadas: Lanzallamas (daño +3). Nervios de acero. Esmóquin blindado (Protección 2, ignífugo). Salud: X X X X"
+ },
+ {
+  "nombre": "Bartolo «Bargo» Gordobil",
+  "cita": "Sois la rebaba que quedó al modelar el verdadero futuro.",
+  "paginaPdf": 115,
+  "pagina": 113,
+  "pf": {
+   "valor": 6,
+   "parcial": 2,
+   "total": 4
+  },
+  "pm": {
+   "valor": 4,
+   "parcial": 3,
+   "total": 6
+  },
+  "taras": [
+   "Gordo",
+   "Tos chunga"
+  ],
+  "flipadas": [
+   "Crujir con la mirada (daño mental +1)",
+   "Mantenerse en pie cuando todos caen",
+   "Chaleco antibalas (Protección 3)",
+   "Implante «Acelerón» (cada turno mejora en 2 su posición en la cola de iniciativa hasta alcanzar el primer puesto)"
+  ],
+  "salud": 6,
+  "puteo": 0,
+  "bruto": "PF: 6 (2/4) PM: 4 (3/6) Taras: Gordo. Tos chunga. Flipadas: Crujir con la mirada (daño mental +1). Mantenerse en pie cuando todos caen. Chaleco antibalas (Protección 3). Implante «Acelerón» (cada turno mejora en 2 su posición en la cola de iniciativa hasta alcanzar el primer puesto). Salud: X X X X X X"
+ },
+ {
+  "nombre": "Trapichero espabilado",
+  "cita": "No me ofendas, claro que tengo lo que necesitas. O algo parecido, seguro.",
+  "paginaPdf": 117,
+  "pagina": 115,
+  "pf": {
+   "valor": 7,
+   "parcial": 1,
+   "total": 2
+  },
+  "pm": {
+   "valor": 5,
+   "parcial": 2,
+   "total": 4
+  },
+  "taras": [
+   "Irritable"
+  ],
+  "flipadas": [
+   "Brazo-calculadora",
+   "Pistola (daño +1)",
+   "Ruedas en las botas (+2 a P en movidas para escapar)"
+  ],
+  "salud": 4,
+  "puteo": 0,
+  "bruto": "PF: 7 (1/2) PM: 5 (2/4) Taras: Irritable. Flipadas: Brazo-calculadora. Pistola (daño +1). Ruedas en las botas (+2 a P en movidas para escapar). Salud: X X X X"
+ },
+ {
+  "nombre": "Proxeneta yonqui",
+  "cita": "¿Que desde cuándo se paga por mirar? Pues desde que he visto tu cara de gilipollas, ¿qué te parece?",
+  "paginaPdf": 117,
+  "pagina": 115,
+  "pf": {
+   "valor": 5,
+   "parcial": 2,
+   "total": 4
+  },
+  "pm": {
+   "valor": 7,
+   "parcial": 1,
+   "total": 2
+  },
+  "taras": [
+   "Tartaja",
+   "Mono de jaco"
+  ],
+  "flipadas": [
+   "Putorrodillazo del dolor",
+   "Cuchillaco (daño +1)"
+  ],
+  "salud": 6,
+  "puteo": 0,
+  "bruto": "PF: 5 (2/4) PM: 7 (1/2) Taras: Tartaja. Mono de jaco. Flipadas: Putorrodillazo del dolor. Cuchillaco (daño +1). Salud: X X X X X X"
+ },
+ {
+  "nombre": "Funcionario exasperante",
+  "cita": "Lo siento, vuelva mañana.",
+  "paginaPdf": 117,
+  "pagina": 115,
+  "pf": {
+   "valor": 8,
+   "parcial": 1,
+   "total": 2
+  },
+  "pm": {
+   "valor": 7,
+   "parcial": 1,
+   "total": 2
+  },
+  "taras": [
+   "Cegarruto"
+  ],
+  "flipadas": [
+   "Escudo de burocracia (+3 a P en movidas sociales)",
+   "Inalterable"
+  ],
+  "salud": 4,
+  "puteo": 0,
+  "bruto": "PF: 8 (1/2) PM: 7 (1/2) Taras: Cegarruto. Flipadas: Escudo de burocracia (+3 a P en movidas sociales). Inalterable. Salud: X X X X Fermín «Doblehoja» Sanchoyarto ¿Huelo a billetes de cien? Ahora empezamos a entendernos, amiga. PF: 7 (1/2) PM: 5 (2/4) Taras: Paranoico. Cocainómano. Flipadas: Cometarros. ¡No me la cuelas! Salud: X X X X"
+ },
+ {
+  "nombre": "Fermín «Doblehoja» Sanchoyarto",
+  "cita": "¿Huelo a billetes de cien? Ahora empezamos a entendernos, amiga.",
+  "paginaPdf": 117,
+  "pagina": 115,
+  "pf": {
+   "valor": 7,
+   "parcial": 1,
+   "total": 2
+  },
+  "pm": {
+   "valor": 5,
+   "parcial": 2,
+   "total": 4
+  },
+  "taras": [
+   "Paranoico",
+   "Cocainómano"
+  ],
+  "flipadas": [
+   "Cometarros",
+   "¡No me la cuelas!"
+  ],
+  "salud": 4,
+  "puteo": 0,
+  "bruto": "PF: 7 (1/2) PM: 5 (2/4) Taras: Paranoico. Cocainómano. Flipadas: Cometarros. ¡No me la cuelas! Salud: X X X X"
+ },
+ {
+  "nombre": "Chapero reputeado",
+  "cita": "Eso son 20 ecus más, y solo si te lavas primero.",
+  "paginaPdf": 118,
+  "pagina": 116,
+  "pf": {
+   "valor": 7,
+   "parcial": 1,
+   "total": 2
+  },
+  "pm": {
+   "valor": 8,
+   "parcial": 1,
+   "total": 2
+  },
+  "taras": [
+   "Sangre de horchata"
+  ],
+  "flipadas": [
+   "Supervivencia urbana",
+   "Escabullirse"
+  ],
+  "salud": 4,
+  "puteo": 0,
+  "bruto": "PF: 7 (1/2) PM: 8 (1/2) Taras: Sangre de horchata. Flipadas: Supervivencia urbana. Escabullirse. Salud: X X X X"
+ },
+ {
+  "nombre": "Prostituta desabrida",
+  "cita": "¿Rebajas? Lo mismo tu puta madre te la chupa gratis, ¿le has preguntado, cariño?",
+  "paginaPdf": 118,
+  "pagina": 116,
+  "pf": {
+   "valor": 6,
+   "parcial": 2,
+   "total": 4
+  },
+  "pm": {
+   "valor": 8,
+   "parcial": 1,
+   "total": 2
+  },
+  "taras": [
+   "Tacto en el culo"
+  ],
+  "flipadas": [
+   "Calibrar el peligro",
+   "Navajazos",
+   "Supervivencia urbana"
+  ],
+  "salud": 6,
+  "puteo": 0,
+  "bruto": "PF: 6 (2/4) PM: 8 (1/2) Taras: Tacto en el culo. Flipadas: Calibrar el peligro. Navajazos. Supervivencia urbana. Salud: X X X X X X"
+ },
+ {
+  "nombre": "Despoja chafardera",
+  "cita": "Ste no eh sitio pa gente entera, ¿ande vai?",
+  "paginaPdf": 119,
+  "pagina": 117,
+  "pf": {
+   "valor": 9,
+   "parcial": 0,
+   "total": 1
+  },
+  "pm": {
+   "valor": 9,
+   "parcial": 0,
+   "total": 1
+  },
+  "taras": [
+   "Catálogo andante de enfermedades"
+  ],
+  "flipadas": [
+   "Los bichos la adoran",
+   "Moverse a ciegas",
+   "Accesos secretos"
+  ],
+  "salud": 2,
+  "puteo": 0,
+  "bruto": "PF: 9 (0/1) PM: 9 (0/1) Taras: Catálogo andante de enfermedades. Flipadas: Los bichos la adoran. Moverse a ciegas. Accesos secretos. Salud: X X"
+ },
+ {
+  "nombre": "Grupo de piratas espaciales",
+  "cita": "Je, je, je, ¡ay, omá!",
+  "paginaPdf": 125,
+  "pagina": 123,
+  "pf": {
+   "valor": 5,
+   "parcial": 2,
+   "total": 4
+  },
+  "pm": {
+   "valor": 8,
+   "parcial": 1,
+   "total": 2
+  },
+  "taras": [
+   "Borrachos",
+   "Tuertos"
+  ],
+  "flipadas": [
+   "Espadas electrificadas (+1 daño)",
+   "Piruetas absurdas",
+   "Dentelladas"
+  ],
+  "salud": 6,
+  "puteo": 0,
+  "bruto": "PF: 5 (2/4) PM: 8 (1/2) Taras: Borrachos. Tuertos. Flipadas: Espadas electrificadas (+1 daño). Piruetas absurdas. Dentelladas. Salud: X X X X X X"
+ },
+ {
+  "nombre": "Capitán pirata",
+  "cita": "¿Que sois de qué? Acción Mu-tonta es lo que sois. ¡Venga, esas llaves!",
+  "paginaPdf": 125,
+  "pagina": 123,
+  "pf": {
+   "valor": 5,
+   "parcial": 2,
+   "total": 4
+  },
+  "pm": {
+   "valor": 6,
+   "parcial": 2,
+   "total": 4
+  },
+  "taras": [
+   "Tullido (patapalo)"
+  ],
+  "flipadas": [
+   "Ropa acolchada (Protección 1)",
+   "Sable láser de primera generación (daño +2)",
+   "Da canguelo (–1 a P cuando intenta intimidar)",
+   "Ataque giratorio (se apoya en la pata de palo como si fuera una peonza y gira; no tiene bonus de daño, pero le permite atacar a la vez a todos los que están alrededor; solo lo puede usar una vez por combate, si no, se marea)"
+  ],
+  "salud": 6,
+  "puteo": 0,
+  "bruto": "PF: 5 (2/4) PM: 6 (2/4) Taras: Tullido (patapalo). Flipadas: Ropa acolchada (Protección 1). Sable láser de primera generación (daño +2). Da canguelo (–1 a P cuando intenta intimidar). Ataque giratorio (se apoya en la pata de palo como si fuera una peonza y gira; no tiene bonus de daño, pero le permite atacar a la vez a todos los que están alrededor; solo lo puede usar una vez por combate, si no, se marea). Salud: X X X X X X"
+ },
+ {
+  "nombre": "Cuatrero axturiano",
+  "cita": "Nadie pasa por aquí sin dejar una prenda para el bueno de Orzo-Wei y sus chicos, je, je.",
+  "paginaPdf": 127,
+  "pagina": 125,
+  "pf": {
+   "valor": 5,
+   "parcial": 2,
+   "total": 4
+  },
+  "pm": {
+   "valor": 7,
+   "parcial": 1,
+   "total": 2
+  },
+  "taras": [
+   "Asilvestrado"
+  ],
+  "flipadas": [
+   "Seguir rastros",
+   "Resistir clima extremo",
+   "Pinta de malote"
+  ],
+  "salud": 6,
+  "puteo": 0,
+  "bruto": "PF: 5 (2/4) PM: 7 (1/2) Taras: Asilvestrado Flipadas: Seguir rastros. Resistir clima extremo. Pinta de malote. Salud: X X X X X X"
+ },
+ {
+  "nombre": "Alacrán axturiano",
+  "cita": "",
+  "paginaPdf": 127,
+  "pagina": 125,
+  "pf": {
+   "valor": 7,
+   "parcial": 1,
+   "total": 2
+  },
+  "pm": {
+   "valor": 9,
+   "parcial": 0,
+   "total": 1
+  },
+  "taras": [
+   "El biruji, el humo y los ruidos fuertes los aturden"
+  ],
+  "flipadas": [
+   "Picada venenosa (daño +2, cada seis horas, durante las próximas 48 horas)",
+   "Engancharse como una mala cosa"
+  ],
+  "salud": 4,
+  "puteo": 0,
+  "bruto": "PF: 7 (1/2) PM: 9 (0/1) Taras: El biruji, el humo y los ruidos fuertes los aturden. Flipadas: Picada venenosa (daño +2, cada seis horas, durante las próximas 48 horas). Engancharse como una mala cosa. Salud: X X X X"
+ },
+ {
+  "nombre": "Ciervo alado feo",
+  "cita": "",
+  "paginaPdf": 127,
+  "pagina": 125,
+  "pf": {
+   "valor": 5,
+   "parcial": 2,
+   "total": 4
+  },
+  "pm": {
+   "valor": 9,
+   "parcial": 0,
+   "total": 1
+  },
+  "taras": [
+   "Cerebro licuado",
+   "Asustadizo"
+  ],
+  "flipadas": [
+   "Volar",
+   "Coz random (daño +1)",
+   "Embestida salvaje (daño +2; solo cuando llega o quiere pirarse)"
+  ],
+  "salud": 6,
+  "puteo": 0,
+  "bruto": "PF: 5 (2/4) PM: 9 (0/1) Taras: Cerebro licuado. Asustadizo. Flipadas: Volar. Coz random (daño +1). Embestida salvaje (daño +2; solo cuando llega o quiere pirarse). Salud: X X X X X X"
+ },
+ {
+  "nombre": "Grupo de mineros locos",
+  "cita": "¡Viva el vino! ¡Viva el dinero!",
+  "paginaPdf": 128,
+  "pagina": 126,
+  "pf": {
+   "valor": 5,
+   "parcial": 2,
+   "total": 4
+  },
+  "pm": {
+   "valor": 9,
+   "parcial": 0,
+   "total": 1
+  },
+  "taras": [
+   "Locos de atar"
+  ],
+  "flipadas": [
+   "Lanzar explosivos (daño +2)",
+   "Disparar a lo loco (+1 daño)",
+   "Moverse como lagartijas"
+  ],
+  "salud": 6,
+  "puteo": 0,
+  "bruto": "PF: 5 (2/4) PM: 9 (0/1) Taras: Locos de atar. Flipadas: Lanzar explosivos (daño +2). Disparar a lo loco (+1 daño). Moverse como lagartijas. Salud: X X X X X X"
+ },
+ {
+  "nombre": "Permatomúlido (gusiluz)",
+  "cita": "",
+  "paginaPdf": 129,
+  "pagina": 127,
+  "pf": {
+   "valor": 7,
+   "parcial": 1,
+   "total": 2
+  },
+  "pm": {
+   "valor": 9,
+   "parcial": 0,
+   "total": 1
+  },
+  "taras": [
+   "Parece vivir en un globazo permanente"
+  ],
+  "flipadas": [
+   "Latigazo cornada (daño +2)",
+   "Escurridizo"
+  ],
+  "salud": 4,
+  "puteo": 0,
+  "bruto": "PF: 7 (1/2) PM: 9 (0/1) Taras: Parece vivir en un globazo permanente. Flipadas: Latigazo cornada (daño +2). Escurridizo. Salud: X X X X"
+ },
+ {
+  "nombre": "Erizo gigante del hielo",
+  "cita": "",
+  "paginaPdf": 129,
+  "pagina": 127,
+  "pf": {
+   "valor": 5,
+   "parcial": 2,
+   "total": 4
+  },
+  "pm": {
+   "valor": 7,
+   "parcial": 1,
+   "total": 2
+  },
+  "taras": [
+   "Se encalla en el hielo",
+   "Pánico al fuego"
+  ],
+  "flipadas": [
+   "Pincho moruno (daño +3, pero solo puede usarla en un primer ataque sorpresa)",
+   "Embestida moruna (daño +1)",
+   "Reflejos cegadores (–2 a la P si ataca a la luz del día)"
+  ],
+  "salud": 6,
+  "puteo": 0,
+  "bruto": "PF: 5 (2/4) PM: 7 (1/2) Taras: Se encalla en el hielo. Pánico al fuego. Flipadas: Pincho moruno (daño +3, pero solo puede usarla en un primer ataque sorpresa). Embestida moruna (daño +1). Reflejos cegadores (–2 a la P si ataca a la luz del día). Salud: X X X X X X"
+ },
+ {
+  "nombre": "Negociador chinurio",
+  "cita": "Segulo que llegamos a un acueldo si se lelajan ustedes un poco…",
+  "paginaPdf": 131,
+  "pagina": 129,
+  "pf": {
+   "valor": 8,
+   "parcial": 1,
+   "total": 2
+  },
+  "pm": {
+   "valor": 4,
+   "parcial": 3,
+   "total": 6
+  },
+  "taras": [
+   "Blandengue"
+  ],
+  "flipadas": [
+   "Vender mierda a precio de oro",
+   "Kung-fu (daño +2)",
+   "Hacerse el longui"
+  ],
+  "salud": 4,
+  "puteo": 0,
+  "bruto": "PF: 8 (1/2) PM: 4 (3/6) Taras: Blandengue. Flipadas: Vender mierda a precio de oro. Kung-fu (daño +2). Hacerse el longui. Salud: X X X X"
+ },
+ {
+  "nombre": "Miliciano de la Camada",
+  "cita": "¡Vi-vi-viva Durruti! Ca-cagondios.",
+  "paginaPdf": 138,
+  "pagina": 136,
+  "pf": {
+   "valor": 7,
+   "parcial": 1,
+   "total": 2
+  },
+  "pm": {
+   "valor": 7,
+   "parcial": 1,
+   "total": 2
+  },
+  "taras": [
+   "Tartaja"
+  ],
+  "flipadas": [
+   "¿Un opresor?, ¡banzai! Arreglar cacharros"
+  ],
+  "salud": 4,
+  "puteo": 0,
+  "bruto": "PF: 7 (1/2) PM: 7 (1/2) Taras: Tartaja Flipadas: ¿Un opresor?, ¡banzai! Arreglar cacharros. Salud: X X X X"
+ },
+ {
+  "nombre": "El Trovador",
+  "cita": "La única iglesia que ilumina es la que arde.",
+  "paginaPdf": 138,
+  "pagina": 136,
+  "pf": {
+   "valor": 3,
+   "parcial": 3,
+   "total": 6
+  },
+  "pm": {
+   "valor": 6,
+   "parcial": 2,
+   "total": 4
+  },
+  "taras": [
+   "Voz ridícula",
+   "Anemia chunga"
+  ],
+  "flipadas": [
+   "Un paso por delante",
+   "Pandereta mortal (daño +1)",
+   "Ahorcar con cintas (produce daño parcial cada turno hasta obtener éxito en un chequeo de Debilidad contra PF3)",
+   "Trepar como un mono",
+   "Jubón acolchado (Protección 1)"
+  ],
+  "salud": 8,
+  "puteo": 0,
+  "bruto": "PF: 3 (3/6) PM: 6 (2/4) Taras: Voz ridícula. Anemia chunga. Flipadas: Un paso por delante. Pandereta mortal (daño +1). Ahorcar con cintas (produce daño parcial cada turno hasta obtener éxito en un chequeo de Debilidad contra PF3). Trepar como un mono. Jubón acolchado (Protección 1). Salud: X X X X X X X X"
+ },
+ {
+  "nombre": "Eulàlia Roig «Lali»",
+  "cita": "¿Qué vol dir això de que «te lo tienes que pensar»? [Bloqueando la única salida.]",
+  "paginaPdf": 139,
+  "pagina": 137,
+  "pf": {
+   "valor": 6,
+   "parcial": 2,
+   "total": 4
+  },
+  "pm": {
+   "valor": 5,
+   "parcial": 2,
+   "total": 4
+  },
+  "taras": [
+   "Difícil de mirar",
+   "Ha sido un lapsus"
+  ],
+  "flipadas": [
+   "Subfusil Almogàver (daño +2)",
+   "No me toques las palmas que me conozco",
+   "Tú de aquí no te vas",
+   "Burlar controles"
+  ],
+  "salud": 6,
+  "puteo": 0,
+  "bruto": "PF: 6 (2/4) PM: 5 (2/4) Taras: Difícil de mirar. Ha sido un lapsus. Flipadas: Subfusil Almogàver (daño +2). No me toques las palmas que me conozco. Tú de aquí no te vas. Burlar controles. Salud: X X X X X X"
+ },
+ {
+  "nombre": "Eloise Durango",
+  "cita": "Ay, mi amor, ¿nunca te cantaron aquello de que los chicos no lloran?",
+  "paginaPdf": 139,
+  "pagina": 137,
+  "pf": {
+   "valor": 3,
+   "parcial": 3,
+   "total": 6
+  },
+  "pm": {
+   "valor": 6,
+   "parcial": 2,
+   "total": 4
+  },
+  "taras": [
+   "Los hombres le dan dentera",
+   "Intensita"
+  ],
+  "flipadas": [
+   "Disparar a dos manos",
+   "Patada en los huevos",
+   "Caer de pie",
+   "Conducción de riesgo",
+   "Planes destructivos",
+   "Chándal reforzado (Protección 1)",
+   "Escapar"
+  ],
+  "salud": 8,
+  "puteo": 0,
+  "bruto": "PF: 3 (3/6) PM: 6 (2/4) Taras: Los hombres le dan dentera. Intensita. Flipadas: Disparar a dos manos. Patada en los huevos. Caer de pie. Conducción de riesgo. Planes destructivos. Chándal reforzado (Protección 1). Escapar. Salud: X X X X X X X X"
+ },
+ {
+  "nombre": "Mbaka Fataki",
+  "cita": "Haremos que vean la luz. Trae la pólvora.",
+  "paginaPdf": 141,
+  "pagina": 139,
+  "pf": {
+   "valor": 5,
+   "parcial": 2,
+   "total": 4
+  },
+  "pm": {
+   "valor": 5,
+   "parcial": 2,
+   "total": 4
+  },
+  "taras": [
+   "Lunático",
+   "Migrañotes"
+  ],
+  "flipadas": [
+   "Mesmerizar (el pejota queda bajo control mental de Mbaka durante un turno a menos que obtenga éxito en un chequeo contra PM5)",
+   "Mover cosas con la mente (si puede concentrarse)",
+   "Premonición (siempre va el primero en la cola de iniciativa)",
+   "Cantar góspel"
+  ],
+  "salud": 6,
+  "puteo": 0,
+  "bruto": "PF: 5 (2/4) PM: 5 (2/4) Taras: Lunático. Migrañotes. Flipadas: Mesmerizar (el pejota queda bajo control mental de Mbaka durante un turno a menos que obtenga éxito en un chequeo contra PM5). Mover cosas con la mente (si puede concentrarse). Premonición (siempre va el primero en la cola de iniciativa). Cantar góspel. Salud: X X X X X X"
+ },
+ {
+  "nombre": "Patricia Pecado (antes Patricia Orujo)",
+  "cita": "Hay que destruirlo todo y empezar desde cero un mundo nuevo y más justo, en el que la mutilación nos haga iguales y la belleza no cuente nada, solo la persona.",
+  "paginaPdf": 143,
+  "pagina": 141,
+  "pf": {
+   "valor": 5,
+   "parcial": 2,
+   "total": 4
+  },
+  "pm": {
+   "valor": 5,
+   "parcial": 2,
+   "total": 4
+  },
+  "taras": [
+   "Síndrome de Estocolmo y otros trastornos de la personalidad",
+   "Pija de remate",
+   "Brazo derecho tullido"
+  ],
+  "flipadas": [
+   "Indignar y revolucionar",
+   "Fusil axturiano (daño +1)",
+   "Aprender deprisa"
+  ],
+  "salud": 6,
+  "puteo": 0,
+  "bruto": "PF: 5 (2/4) PM: 5 (2/4) Taras: Síndrome de Estocolmo y otros trastornos de la personalidad. Pija de remate. Brazo derecho tullido. Flipadas: Indignar y revolucionar. Fusil axturiano (daño +1). Aprender deprisa. Salud: X X X X X X"
+ },
+ {
+  "nombre": "Álex Abadíe",
+  "cita": "Fue mi mejor amigo, pero lo maté. El dinero lo pudre todo. Y las mujeres también.",
+  "paginaPdf": 143,
+  "pagina": 141,
+  "pf": {
+   "valor": 5,
+   "parcial": 2,
+   "total": 4
+  },
+  "pm": {
+   "valor": 7,
+   "parcial": 1,
+   "total": 2
+  },
+  "taras": [
+   "Medio cuerpo tullido",
+   "Brotes de inseguridad"
+  ],
+  "flipadas": [
+   "Puntería del copón",
+   "Mantenerse de pie mientras otros caen",
+   "Protecciones cutres (Protección 1)",
+   "Cara de bueno"
+  ],
+  "salud": 6,
+  "puteo": 0,
+  "bruto": "PF: 5 (2/4) PM: 7 (1/2) Taras: Medio cuerpo tullido. Brotes de inseguridad. Flipadas: Puntería del copón. Mantenerse de pie mientras otros caen. Protecciones cutres (Protección 1). Cara de bueno. Salud: X X X X X X"
+ },
+ {
+  "nombre": "Grupo de Romeros",
+  "cita": "Recuperé el amor perdido, intacto pero podrido.",
+  "paginaPdf": 144,
+  "pagina": 142,
+  "pf": {
+   "valor": 6,
+   "parcial": 2,
+   "total": 4
+  },
+  "pm": {
+   "valor": 8,
+   "parcial": 1,
+   "total": 2
+  },
+  "taras": [
+   "Se caen a trozos",
+   "Les pierden las saetas"
+  ],
+  "flipadas": [
+   "Mordisco caníbal (daño +1)",
+   "Buena conversación",
+   "Localizar los mejores bares"
+  ],
+  "salud": 6,
+  "puteo": 0,
+  "bruto": "PF: 6 (2/4) PM: 8 (1/2) Taras: Se caen a trozos. Les pierden las saetas. Flipadas: Mordisco caníbal (daño +1). Buena conversación. Localizar los mejores bares. Salud: X X X X X X"
+ },
+ {
+  "nombre": "Gato pequeño",
+  "cita": "",
+  "paginaPdf": 144,
+  "pagina": 142,
+  "pf": {
+   "valor": 6,
+   "parcial": 2,
+   "total": 4
+  },
+  "pm": {
+   "valor": 10,
+   "parcial": 0,
+   "total": 1
+  },
+  "taras": [
+   "Famélico",
+   "Sordociego"
+  ],
+  "flipadas": [
+   "Detectar vibraciones",
+   "Detectar olores",
+   "Chorrillo tóxico (daño +1)",
+   "Tensarse y golpear"
+  ],
+  "salud": 6,
+  "puteo": 0,
+  "bruto": "PF: 6 (2/4) PM: 10 (0/1) Taras: Famélico. Sordociego. Flipadas: Detectar vibraciones. Detectar olores. Chorrillo tóxico (daño +1). Tensarse y golpear. Salud: X X X X X X"
+ },
+ {
+  "nombre": "Manada de ponis rosas asilvestrados",
+  "cita": "",
+  "paginaPdf": 145,
+  "pagina": 143,
+  "pf": {
+   "valor": 5,
+   "parcial": 2,
+   "total": 4
+  },
+  "pm": {
+   "valor": 10,
+   "parcial": 0,
+   "total": 1
+  },
+  "taras": [
+   "Convulsiones aleatorias"
+  ],
+  "flipadas": [
+   "Relinchillo insoportable",
+   "Cocecilla",
+   "Mordisquillo"
+  ],
+  "salud": 6,
+  "puteo": 0,
+  "bruto": "PF: 5 (2/4) PM: 10 (0/1) Taras: Convulsiones aleatorias. Flipadas: Relinchillo insoportable. Cocecilla. Mordisquillo. Salud: X X X X X X"
+ },
+ {
+  "nombre": "Masacrador antidisturbios fallido",
+  "cita": "",
+  "paginaPdf": 145,
+  "pagina": 143,
+  "pf": {
+   "valor": 5,
+   "parcial": 2,
+   "total": 4
+  },
+  "pm": {
+   "valor": 10,
+   "parcial": 0,
+   "total": 1
+  },
+  "taras": [
+   "Extremidades adicionales inservibles",
+   "Hipertofia"
+  ],
+  "flipadas": [
+   "Pinzas dentadas (daño +1)",
+   "Morder el cuello (daño +2; solo si ha tenido éxito usando la flipada anterior)",
+   "Destripar (daño +3; solo si ha tenido éxito usando la flipada anterior)",
+   "Piel crustácea (Protección 3)"
+  ],
+  "salud": 6,
+  "puteo": 0,
+  "bruto": "PF: 5 (2/4) PM: 10 (0/1) Taras: Extremidades adicionales inservibles. Hipertofia. Flipadas: Pinzas dentadas (daño +1). Morder el cuello (daño +2; solo si ha tenido éxito usando la flipada anterior). Destripar (daño +3; solo si ha tenido éxito usando la flipada anterior). Piel crustácea (Protección 3). Salud: X X X X X X"
+ },
+ {
+  "nombre": "Enjambre de samsas",
+  "cita": "",
+  "paginaPdf": 145,
+  "pagina": 143,
+  "pf": {
+   "valor": 7,
+   "parcial": 1,
+   "total": 2
+  },
+  "pm": {
+   "valor": 10,
+   "parcial": 0,
+   "total": 1
+  },
+  "taras": [
+   "Algo los atonta (Raid, fuego, humo…)"
+  ],
+  "flipadas": [
+   "Asquear",
+   "Colarse por las rendijas",
+   "Picada/mordisco/corte (daño +1)",
+   "Pus radiactivo (daño +2; al ser despachurrados)"
+  ],
+  "salud": 4,
+  "puteo": 0,
+  "bruto": "PF: 7 (1/2) PM: 10 (0/1) Taras: Algo los atonta (Raid, fuego, humo…). Flipadas: Asquear. Colarse por las rendijas. Picada/mordisco/corte (daño +1). Pus radiactivo (daño +2; al ser despachurrados). Salud: X X X X"
+ },
+ {
+  "nombre": "Teodosio el Torcío",
+  "cita": "Sí, os regalo los mapas. Todo por la Causa. Pero si pudierais darme algo para pagarme el alquiler del mes…",
+  "paginaPdf": 173,
+  "pagina": 171,
+  "pf": {
+   "valor": 7,
+   "parcial": 1,
+   "total": 2
+  },
+  "pm": {
+   "valor": 6,
+   "parcial": 2,
+   "total": 4
+  },
+  "taras": [
+   "Cojo"
+  ],
+  "flipadas": [
+   "Escapar a la pata coja"
+  ],
+  "salud": 4,
+  "puteo": 0,
+  "bruto": "PF: 7 (1/2) PM: 6 (2/4) Taras: Cojo. Flipadas: Escapar a la pata coja. Salud: X X X X"
+ },
+ {
+  "nombre": "Donato el Mekes",
+  "cita": "¿Crees tú que me tiembla el pulso con esto? ¡En Marbella me cargué hasta al apuntador!",
+  "paginaPdf": 176,
+  "pagina": 174,
+  "pf": {
+   "valor": 5,
+   "parcial": 2,
+   "total": 4
+  },
+  "pm": {
+   "valor": 7,
+   "parcial": 1,
+   "total": 2
+  },
+  "taras": [
+   "Peluquín escurridizo",
+   "Escocido con tanto látex"
+  ],
+  "flipadas": [
+   "Armadura de gladiador (Protección 2)",
+   "Revólver tocho (daño +1)",
+   "Buscar cobertura"
+  ],
+  "salud": 6,
+  "puteo": 0,
+  "bruto": "PF: 5 (2/4) PM: 7 (1/2) Taras: Peluquín escurridizo. Escocido con tanto látex. Flipadas: Armadura de gladiador (Protección 2). Revólver tocho (daño +1). Buscar cobertura. Salud: X X X X X X"
+ },
+ {
+  "nombre": "Gladiadores punkis (grupo pequeño)",
+  "cita": "¡Trae pacá eso, joder!",
+  "paginaPdf": 176,
+  "pagina": 174,
+  "pf": {
+   "valor": 7,
+   "parcial": 1,
+   "total": 2
+  },
+  "pm": {
+   "valor": 9,
+   "parcial": 0,
+   "total": 1
+  },
+  "taras": [
+   "Difíciles de mirar",
+   "Asilvestraos"
+  ],
+  "flipadas": [
+   "Pistola precaria",
+   "Pelea sucia (daño +1)"
+  ],
+  "salud": 4,
+  "puteo": 0,
+  "bruto": "PF: 7 (1/2) PM: 9 (0/1) Taras: Difíciles de mirar. Asilvestraos. Flipadas: Pistola precaria. Pelea sucia (daño +1). Salud: X X X X"
+ },
+ {
+  "nombre": "Grupo de androides S-TIR-A2 (modelo estándar)",
+  "cita": "No puede pasar.",
+  "paginaPdf": 178,
+  "pagina": 176,
+  "pf": {
+   "valor": 7,
+   "parcial": 1,
+   "total": 2
+  },
+  "pm": {
+   "valor": 8,
+   "parcial": 1,
+   "total": 2
+  },
+  "taras": [
+   "Articulaciones rígidas"
+  ],
+  "flipadas": [
+   "Sopapo táser (daño +1)",
+   "Pistolilla integrada",
+   "Modo jukebox (–1 a P en chequeos de Asocialidad)"
+  ],
+  "salud": 3,
+  "puteo": 0,
+  "bruto": "PF: 7 (1/2) PM: 8 (1/2) Taras: Articulaciones rígidas. Flipadas: Sopapo táser (daño +1). Pistolilla integrada. Modo jukebox (–1 a P en chequeos de Asocialidad). Salud: X X X"
+ },
+ {
+  "nombre": "Grupo de drones de combate",
+  "cita": "Muere, escoria [con voz enlatada].",
+  "paginaPdf": 178,
+  "pagina": 176,
+  "pf": {
+   "valor": 6,
+   "parcial": 2,
+   "total": 4
+  },
+  "pm": {
+   "valor": 8,
+   "parcial": 1,
+   "total": 2
+  },
+  "taras": [
+   "Sensor de frenada disfuncional"
+  ],
+  "flipadas": [
+   "Luvia de rayitos láser (daño +1; cuando el enemigo está muy cerca)",
+   "Disparos automáticos",
+   "Autodestrucción (cuando pierde el último punto de Salud, explota y causa 3/5 a los que estén alrededor)"
+  ],
+  "salud": 5,
+  "puteo": 0,
+  "bruto": "PF: 6 (2/4) PM: 8 (1/2) Taras: Sensor de frenada disfuncional. Flipadas: Luvia de rayitos láser (daño +1; cuando el enemigo está muy cerca). Disparos automáticos. Autodestrucción (cuando pierde el último punto de Salud, explota y causa 3/5 a los que estén alrededor). Salud: X X X X X"
+ },
+ {
+  "nombre": "Grupo de despojos caníbales famélicos",
+  "cita": "",
+  "paginaPdf": 182,
+  "pagina": 180,
+  "pf": {
+   "valor": 7,
+   "parcial": 1,
+   "total": 2
+  },
+  "pm": {
+   "valor": 8,
+   "parcial": 1,
+   "total": 2
+  },
+  "taras": [
+   "Desnutridos"
+  ],
+  "flipadas": [
+   "Dentellada canina",
+   "Mocos tóxicos (daño +1)"
+  ],
+  "salud": 6,
+  "puteo": 0,
+  "bruto": "PF: 7 (1/2) PM: 8 (1/2) Taras: Desnutridos. Flipadas: Dentellada canina. Mocos tóxicos (daño +1). Salud: X X X X X X"
+ },
+ {
+  "nombre": "Armadillo séptico",
+  "cita": "",
+  "paginaPdf": 182,
+  "pagina": 180,
+  "pf": {
+   "valor": 3,
+   "parcial": 3,
+   "total": 6
+  },
+  "pm": {
+   "valor": 9,
+   "parcial": 0,
+   "total": 1
+  },
+  "taras": [
+   "Los olores fuertes le pierden",
+   "Demasiado grande para estos túneles"
+  ],
+  "flipadas": [
+   "Garrazo",
+   "Coletazo masivo",
+   "Coraza (Protección 2)"
+  ],
+  "salud": 8,
+  "puteo": 0,
+  "bruto": "PF: 3 (3/6) PM: 9 (0/1) Taras: Los olores fuertes le pierden. Demasiado grande para estos túneles. Flipadas: Garrazo. Coletazo masivo. Coraza (Protección 2). Salud: X X X X X X X X"
+ },
+ {
+  "nombre": "Dron de combate Orujo",
+  "cita": "Está usted en propiedad privada. ¡Muera!",
+  "paginaPdf": 183,
+  "pagina": 181,
+  "pf": {
+   "valor": 6,
+   "parcial": 2,
+   "total": 4
+  },
+  "pm": {
+   "valor": 8,
+   "parcial": 1,
+   "total": 2
+  },
+  "taras": [
+   "Sensor de frenada disfuncional"
+  ],
+  "flipadas": [
+   "Luvia de rayitos láser (daño +1; cuando el enemigo está muy cerca)",
+   "Lluvia de balas",
+   "Autodestrucción (cuando pierde el último punto de salud, explota y causa 3/5 a los que estén alrededor)"
+  ],
+  "salud": 6,
+  "puteo": 0,
+  "bruto": "PF: 6 (2/4) PM: 8 (1/2) Taras: Sensor de frenada disfuncional. Flipadas: Luvia de rayitos láser (daño +1; cuando el enemigo está muy cerca). Lluvia de balas. Autodestrucción (cuando pierde el último punto de salud, explota y causa 3/5 a los que estén alrededor). Salud: X X X X X X"
+ },
+ {
+  "nombre": "Androide S-TIR-A2 (full series)",
+  "cita": "Repita conmigo: ¡Dios salve a Cayetana!",
+  "paginaPdf": 185,
+  "pagina": 183,
+  "pf": {
+   "valor": 5,
+   "parcial": 2,
+   "total": 4
+  },
+  "pm": {
+   "valor": 8,
+   "parcial": 1,
+   "total": 2
+  },
+  "taras": [
+   "Sobrecargas esporádicas",
+   "Fallos de memoria"
+  ],
+  "flipadas": [
+   "Ojitos láser (daño +1)",
+   "Cuerpo imantado (puede caminar por superficies metálicas o atraer objetos metálicos, y eso incluye armas; si los pejotas tratan de resistirse deben tener éxito en un chequeo contra la PM8 del androide)",
+   "Brazo cañón (daño +2; necesita recargar un turno para volver a usarlo)",
+   "Exoarmadura (Protección 2)"
+  ],
+  "salud": 6,
+  "puteo": 0,
+  "bruto": "PF: 5 (2/4) PM: 8 (1/2) Taras: Sobrecargas esporádicas. Fallos de memoria. Flipadas: Ojitos láser (daño +1). Cuerpo imantado (puede caminar por superficies metálicas o atraer objetos metálicos, y eso incluye armas; si los pejotas tratan de resistirse deben tener éxito en un chequeo contra la PM8 del androide). Brazo cañón (daño +2; necesita recargar un turno para volver a usarlo). Exoarmadura (Protección 2). Salud: X X X X X X"
+ },
+ {
+  "nombre": "Grupo de sirvientes morenitos",
+  "cita": "",
+  "paginaPdf": 185,
+  "pagina": 183,
+  "pf": {
+   "valor": 5,
+   "parcial": 2,
+   "total": 4
+  },
+  "pm": {
+   "valor": 9,
+   "parcial": 0,
+   "total": 1
+  },
+  "taras": [
+   "Alelaos",
+   "Cobardes"
+  ],
+  "flipadas": [
+   "Cuerpazo de gimnasio",
+   "Esconderse",
+   "Lanzar cosas"
+  ],
+  "salud": 4,
+  "puteo": 0,
+  "bruto": "PF: 5 (2/4) PM: 9 (0/1) Taras: Alelaos. Cobardes. Flipadas: Cuerpazo de gimnasio. Esconderse. Lanzar cosas. Salud: X X X X"
+ },
+ {
+  "nombre": "La Lagañas",
+  "cita": "",
+  "paginaPdf": 190,
+  "pagina": 188,
+  "pf": {
+   "valor": 7,
+   "parcial": 0,
+   "total": 1
+  },
+  "pm": {
+   "valor": 5,
+   "parcial": 2,
+   "total": 4
+  },
+  "taras": [
+   "La ablandan las causas justas"
+  ],
+  "flipadas": [
+   "Brazo calculadora",
+   "¿Me tomas por tonta? (si nota que intentan mentirle)",
+   "Pistola (daño +1)"
+  ],
+  "salud": 4,
+  "puteo": 0,
+  "bruto": "PF: 7 (0/1) PM: 5 (2/4) Taras: La ablandan las causas justas. Flipadas: Brazo calculadora. ¿Me tomas por tonta? (si nota que intentan mentirle). Pistola (daño +1). Salud: X X X X"
+ },
+ {
+  "nombre": "Grupo de mineros locos",
+  "cita": "",
+  "paginaPdf": 192,
+  "pagina": 190,
+  "pf": {
+   "valor": 6,
+   "parcial": 2,
+   "total": 4
+  },
+  "pm": {
+   "valor": 7,
+   "parcial": 1,
+   "total": 2
+  },
+  "taras": [
+   "Locos de atar"
+  ],
+  "flipadas": [
+   "Lanzar granadas (daño +2)",
+   "Disparar a lo loco (daño +1)",
+   "Moverse como lagartijas"
+  ],
+  "salud": 6,
+  "puteo": 0,
+  "bruto": "PF: 6 (2/4) PM: 7 (1/2) Taras: Locos de atar. Flipadas: Lanzar granadas (daño +2). Disparar a lo loco (daño +1). Moverse como lagartijas. Salud: X X X X X X"
+ },
+ {
+  "nombre": "Tarkán (y otros Califas)",
+  "cita": "",
+  "paginaPdf": 193,
+  "pagina": 191,
+  "pf": {
+   "valor": 6,
+   "parcial": 1,
+   "total": 2
+  },
+  "pm": {
+   "valor": 7,
+   "parcial": 1,
+   "total": 2
+  },
+  "taras": [
+   "Valentía, la justa"
+  ],
+  "flipadas": [
+   "Esconderse",
+   "Engañar",
+   "Carga desesperada"
+  ],
+  "salud": 6,
+  "puteo": 0,
+  "bruto": "PF: 6 (1/2) PM: 7 (1/2) Taras: Valentía, la justa. Flipadas: Esconderse. Engañar. Carga desesperada. Salud: X X X X X X"
+ },
+ {
+  "nombre": "Bichos esmayaos",
+  "cita": "",
+  "paginaPdf": 199,
+  "pagina": 197,
+  "pf": {
+   "valor": 6,
+   "parcial": 2,
+   "total": 4
+  },
+  "pm": {
+   "valor": 10,
+   "parcial": 0,
+   "total": 1
+  },
+  "taras": [
+   "Famélicos",
+   "Sordociegos"
+  ],
+  "flipadas": [
+   "Detectar vibraciones",
+   "Chorrillo tóxico (daño +1)",
+   "Tensarse y golpear"
+  ],
+  "salud": 6,
+  "puteo": 0,
+  "bruto": "PF: 6 (2/4) PM: 10 (0/1) Taras: Famélicos. Sordociegos. Flipadas: Detectar vibraciones. Chorrillo tóxico (daño +1). Tensarse y golpear. Salud: X X X X X X"
+ },
+ {
+  "nombre": "Mariano R.",
+  "cita": "",
+  "paginaPdf": 201,
+  "pagina": 199,
+  "pf": {
+   "valor": 7,
+   "parcial": 1,
+   "total": 2
+  },
+  "pm": {
+   "valor": 6,
+   "parcial": 2,
+   "total": 4
+  },
+  "taras": [
+   "Miope",
+   "Discurso incoherente"
+  ],
+  "flipadas": [
+   "Verborrea anestésica",
+   "Protecciones flipadas (Protección 2; las lleva bajo la capa de leopardo)",
+   "Convocar esbirros (cuando señala a un pejota, se acerca un minero o aparece uno nuevo que ataca o que se pone en medio para proteger a su líder. Con 1 punto de daño se les quita de en medio. Pueden salir varios en el mismo turno si los pejotas hacen varias acciones a la vez. Pueden evitar que use esta flipada si tienen éxito en un chequeo de Estupidez o Asocialidad contra la PM6 de Mariano; eso le dejará aturdido o en evidencia)"
+  ],
+  "salud": 4,
+  "puteo": 0,
+  "bruto": "PF: 7 (1/2) PM: 6 (2/4) Taras: Miope. Discurso incoherente. Flipadas: Verborrea anestésica. Protecciones flipadas (Protección 2; las lleva bajo la capa de leopardo). Convocar esbirros (cuando señala a un pejota, se acerca un minero o aparece uno nuevo que ataca o que se pone en medio para proteger a su líder. Con 1 punto de daño se les quita de en medio. Pueden salir varios en el mismo turno si los pejotas hacen varias acciones a la vez. Pueden evitar que use esta flipada si tienen éxito en un chequeo de Estupidez o Asocialidad contra la PM6 de Mariano; eso le dejará aturdido o en evidencia). Salud: X X X X"
+ },
+ {
+  "nombre": "Latitatún",
+  "cita": "",
+  "paginaPdf": 201,
+  "pagina": 199,
+  "pf": {
+   "valor": 4,
+   "parcial": 3,
+   "total": 6
+  },
+  "pm": {
+   "valor": 9,
+   "parcial": 0,
+   "total": 1
+  },
+  "taras": [
+   "Le dio un aire de pequeño",
+   "Armadura pesada (y cutre)",
+   "Soldaduras reguleras"
+  ],
+  "flipadas": [
+   "Armadura de latas (Protección 2)",
+   "Cañón láser (daño +1; solo puede disparar dos veces durante la escena, luego necesita recargar la batería durante varios minutos)",
+   "Sierras en el antebrazo"
+  ],
+  "salud": 8,
+  "puteo": 0,
+  "bruto": "PF: 4 (3/6) PM: 9 (0/1) Taras: Le dio un aire de pequeño. Armadura pesada (y cutre). Soldaduras reguleras. Flipadas: Armadura de latas (Protección 2). Cañón láser (daño +1; solo puede disparar dos veces durante la escena, luego necesita recargar la batería durante varios minutos). Sierras en el antebrazo. Salud: X X X X X X X X"
+ },
+ {
+  "nombre": "El Gran Gato",
+  "cita": "",
+  "paginaPdf": 201,
+  "pagina": 199,
+  "pf": {
+   "valor": 3,
+   "parcial": 3,
+   "total": 6
+  },
+  "pm": {
+   "valor": 9,
+   "parcial": 0,
+   "total": 1
+  },
+  "taras": [
+   "Desbocado",
+   "Sordociego",
+   "Mutaciones inestables"
+  ],
+  "flipadas": [
+   "Latigazos tentaculares (dos ataques)",
+   "Estrangular",
+   "Onda atómica (mismo efecto que un explosivo medio; solo puede usarlo una vez)",
+   "Piel dura (Protección 2)",
+   "Regenerarse (necesita descansar dos turnos, pero recupera la mitad de la Salud perdida)"
+  ],
+  "salud": 8,
+  "puteo": 0,
+  "bruto": "PF: 3 (3/6) PM: 9 (0/1) Taras: Desbocado. Sordociego. Mutaciones inestables. Flipadas: Latigazos tentaculares (dos ataques). Estrangular. Onda atómica (mismo efecto que un explosivo medio; solo puede usarlo una vez). Piel dura (Protección 2). Regenerarse (necesita descansar dos turnos, pero recupera la mitad de la Salud perdida). Salud: X X X X X X X X"
+ }
+]

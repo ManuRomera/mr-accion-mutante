@@ -1,0 +1,196 @@
+<div class="am-hoja am-pejota">
+  <header class="am-cabecera">
+    <div class="am-retrato" data-action="retrato" data-tooltip="Encuadrar el retrato">
+      <img src="{{actor.img}}" alt="{{actor.name}}" data-retrato="{{actor.id}}">
+    </div>
+    <div class="am-ident">
+      <textarea class="am-nombre" name="name" rows="1" placeholder="Nombre" aria-label="Nombre">{{actor.name}}</textarea>
+      <div class="am-ident-fila">
+        <label><span class="am-etiqueta">Nombre real</span><input class="am-linea" type="text" name="system.nombreReal" value="{{system.nombreReal}}" placeholder="Si es que lo tiene"></label>
+        <label><span class="am-etiqueta">Mote</span><input class="am-linea" type="text" name="system.mote" value="{{system.mote}}"></label>
+      </div>
+      <label><span class="am-etiqueta">Cita</span><textarea class="am-linea" name="system.cita" rows="1" placeholder="¿Qué dice este pejota cuando abre la boca?">{{system.cita}}</textarea></label>
+    </div>
+    <div class="am-contadores">
+      <div class="am-chapa" data-tooltip="Puntos de puteo. Se gastan para marcar taras ajenas; los que te gastan a ti, los ganas. Al empezar la sesión vuelves a {{system.puteo.max}}.">
+        <span class="am-chapa-etq">Puteo</span>
+        <span class="am-chapa-valor">{{system.puteo.value}}<small>/{{system.puteo.max}}</small></span>
+        <span class="am-chapa-botones">
+          <button type="button" class="am-icono-boton" data-action="puteo" data-delta="-1" aria-label="Gastar un punto de puteo"><i class="fa-solid fa-minus" inert></i></button>
+          <button type="button" class="am-icono-boton" data-action="puteo" data-delta="1" aria-label="Ganar un punto de puteo"><i class="fa-solid fa-plus" inert></i></button>
+        </span>
+      </div>
+      <div class="am-chapa am-negra" data-tooltip="Pasta (ecus) que lleva encima">
+        <span class="am-chapa-etq">Pasta</span>
+        <input class="am-chapa-input" type="number" name="system.pasta" value="{{system.pasta}}" min="0" aria-label="Pasta">
+        <span class="am-chapa-etq">ecus</span>
+      </div>
+    </div>
+  </header>
+
+  <nav class="am-pestanas tabs" data-group="principal" aria-label="Secciones de la ficha">
+    {{#each pestanas}}<a data-action="tab" data-group="principal" data-tab="{{id}}" class="{{#if activa}}active{{/if}}"><i class="{{icono}}" inert></i> {{nombre}}</a>{{/each}}
+  </nav>
+
+  <div class="am-cuerpo">
+    {{!-- ───────────── FICHA ───────────── --}}
+    <section class="tab {{#if (eq tab 'ficha')}}active{{/if}}" data-group="principal" data-tab="ficha">
+      <div class="am-seccion">
+        <h2 class="am-banda"><i class="fa-solid fa-id-card" inert></i> Trasfondo
+          <span class="am-banda-extra">Cada rasgo vale como flipada una vez por aventura</span></h2>
+        <div class="am-trasfondo">
+          {{#each trasfondo}}
+          <div class="am-rasgo {{#if usado}}am-usado{{/if}}">
+            <span class="am-etiqueta">{{etiqueta}}</span>
+            <textarea class="am-linea" name="system.{{clave}}" rows="1" placeholder="{{ayuda}}">{{valor}}</textarea>
+            <input class="am-casilla" type="checkbox" name="system.trasfondoUsado.{{clave}}" {{checked usado}} data-tooltip="Usado en esta aventura (como flipada, o en tu contra por 2 de puteo)" aria-label="{{etiqueta}} usado en esta aventura">
+          </div>
+          {{/each}}
+        </div>
+      </div>
+
+      <div class="am-seccion">
+        <h2 class="am-banda"><i class="fa-solid fa-dice-d10" inert></i> Ineptitudes, flipadas y taras
+          <span class="am-banda-extra am-total-inep {{#unless repartoOk}}am-mal{{/unless}}" data-tooltip="Al crear al pejota se reparten 200 puntos">Suman <b>{{totalInep}}</b></span></h2>
+        <div class="am-ineptitudes">
+          {{#each ineps}}
+          <div class="am-inep" data-ineptitud="{{clave}}">
+            <div class="am-inep-cab">
+              <button type="button" class="am-boton am-inep-tirar" data-action="tirar" data-ineptitud="{{clave}}" data-tooltip="{{descripcion}}"><i class="fa-solid fa-dice-d10" inert></i><span>{{nombre}}</span></button>
+              <label class="am-inep-marca" data-tooltip="Se marca sola al sacar un cero a la izquierda (01-09). Con las cuatro marcadas, al acabar la sesión el pejota involuciona.">
+                <input class="am-casilla" type="checkbox" name="system.marcasInvolucion.{{clave}}" {{checked marca}}> Cero a la izquierda
+              </label>
+              {{#if aviso}}<span class="am-aviso-p">{{aviso}}</span>{{/if}}
+            </div>
+            <div class="am-inep-valor">
+              <input type="number" name="system.ineptitudes.{{clave}}" value="{{valor}}" min="1" max="100" aria-label="{{nombre}} (%)">
+              <small>%</small>
+            </div>
+            <div class="am-inep-col">
+              <span class="am-etiqueta"><i class="fa-solid fa-bolt" inert></i>Flipadas</span>
+              <div class="am-chips">
+                {{#each flipadas}}<span class="am-chip">{{this}}<button type="button" class="am-icono-boton" data-action="quitarTexto" data-lista="system.flipadas.{{../clave}}" data-indice="{{@index}}" aria-label="Quitar flipada"><i class="fa-solid fa-xmark" inert></i></button></span>{{/each}}
+                <span class="am-chip-nuevo"><input class="am-linea" type="text" name="nuevo.flipada.{{clave}}" data-nuevo="system.flipadas.{{clave}}" placeholder="+ flipada (Intro)"></span>
+              </div>
+            </div>
+            <div class="am-inep-col">
+              <span class="am-etiqueta"><i class="fa-solid fa-biohazard" inert></i>Taras permanentes</span>
+              <div class="am-chips">
+                {{#each taras}}<span class="am-chip am-tara">{{this}}<button type="button" class="am-icono-boton" data-action="quitarTexto" data-lista="system.taras.{{../clave}}" data-indice="{{@index}}" aria-label="Quitar tara"><i class="fa-solid fa-xmark" inert></i></button></span>{{/each}}
+                <span class="am-chip-nuevo"><input class="am-linea" type="text" name="nuevo.tara.{{clave}}" data-nuevo="system.taras.{{clave}}" placeholder="+ tara (Intro)"></span>
+              </div>
+            </div>
+          </div>
+          {{/each}}
+        </div>
+        {{#if system.puedeInvolucionar}}
+        <div class="am-estado-aviso"><i class="fa-solid fa-radiation" inert></i> Las cuatro ineptitudes marcadas: toca involucionar al acabar la sesión.
+          <button type="button" class="am-boton am-mini am-claro" data-action="involucionar" style="margin-left:auto;color:#fff;box-shadow:inset 0 0 0 2px #fff"><span>Involucionar</span></button></div>
+        {{/if}}
+      </div>
+
+      <div class="am-dos-columnas">
+        <div class="am-seccion">
+          <h2 class="am-banda"><i class="fa-solid fa-heart-crack" inert></i> Salud
+            <span class="am-banda-extra">{{salud.restante}}/{{salud.totalMax}}</span></h2>
+          <div class="am-salud">
+            {{#each tramos}}
+            <div class="am-tramo am-{{clave}}">
+              <span>{{nombre}}{{#if nota}}<small>{{nota}}</small>{{/if}}</span>
+              <div class="am-casillas">
+                {{#each casillas}}<button type="button" class="am-caja {{#if marcada}}am-marcada{{/if}}" data-action="salud" data-tramo="{{../clave}}" data-n="{{n}}" aria-label="{{../nombre}} {{n}}" aria-pressed="{{marcada}}"></button>{{/each}}
+              </div>
+            </div>
+            {{/each}}
+          </div>
+          {{#if system.kaput}}<div class="am-estado-aviso"><i class="fa-solid fa-skull" inert></i> ¡Kaput! Morirá en pocos minutos si nadie le estabiliza (movida de curar).</div>
+          {{else if system.tieneCritico}}<div class="am-estado-aviso"><i class="fa-solid fa-triangle-exclamation" inert></i> Daño crítico: –2 a cualquier P hasta bajar a grave. Solo se cura con atención médica.</div>{{/if}}
+          <div class="am-fila-botones">
+            <button type="button" class="am-boton am-mini" data-action="danar"><i class="fa-solid fa-burst" inert></i><span>Recibir daño</span></button>
+            <button type="button" class="am-boton am-mini am-claro" data-action="descansar"><i class="fa-solid fa-bed" inert></i><span>Descansar</span></button>
+          </div>
+          <div class="am-mini-datos" style="margin-top:.6rem">
+            <label><span class="am-etiqueta">Protección</span><span class="am-titular" style="font-size:1.4rem" data-tooltip="Armadura equipada{{#if system.cobertura}} + cobertura{{/if}}">{{system.proteccion}}</span></label>
+            <label><span class="am-etiqueta">Cobertura</span><input class="am-numero" type="number" name="system.cobertura" value="{{system.cobertura}}" min="0" max="3" data-tooltip="Protección 3 al cubrirse con éxito; se pierde al moverse"></label>
+            <label><span class="am-etiqueta">Puteo inicial</span><input class="am-numero" type="number" name="system.puteo.max" value="{{system.puteo.max}}" min="0" max="10"></label>
+          </div>
+        </div>
+
+        <div class="am-seccion">
+          <h2 class="am-banda"><i class="fa-solid fa-bandage" inert></i> Taras temporales
+            <span class="am-banda-extra">{{system.tarasTemporales.length}}/3</span></h2>
+          <div class="am-temporales">
+            {{#each temporales}}
+            <div class="am-hueco">
+              <span class="am-num">{{n}}</span>
+              {{#if texto}}
+                <span class="am-mano" style="flex:1">{{texto}}</span>
+                <button type="button" class="am-icono-boton" data-action="temporalAPermanente" data-indice="{{indice}}" data-tooltip="Convertir en permanente (hace hueco para otra temporal)"><i class="fa-solid fa-lock" inert></i></button>
+                <button type="button" class="am-icono-boton" data-action="quitarTexto" data-lista="system.tarasTemporales" data-indice="{{indice}}" data-tooltip="Curada"><i class="fa-solid fa-xmark" inert></i></button>
+              {{else}}
+                <input class="am-linea" type="text" name="nuevo.temporal.{{n}}" data-nuevo="system.tarasTemporales" data-max="3" placeholder="Hueco libre: escribe y pulsa Intro">
+              {{/if}}
+            </div>
+            {{/each}}
+          </div>
+          <p class="am-vacio">Una tara temporal convalida todo el daño de un golpe. Con tres, la cuarta obliga a pasar una a permanente.</p>
+        </div>
+      </div>
+    </section>
+
+    {{!-- ───────────── EQUIPO ───────────── --}}
+    <section class="tab {{#if (eq tab 'equipo')}}active{{/if}}" data-group="principal" data-tab="equipo">
+      <div class="am-inventario-resumen">
+        {{#each medidores}}
+        <div class="am-medidor">
+          <span class="am-etiqueta">{{nombre}} · {{usados}}/{{max}}{{#if nota}} <span class="am-aviso-p">{{nota}}</span>{{/if}}</span>
+          <div class="am-medidor-barra">{{#each barras}}<i class="{{clase}}"></i>{{/each}}</div>
+        </div>
+        {{/each}}
+      </div>
+      {{#each grupos}}
+      <div class="am-seccion">
+        <h2 class="am-banda"><i class="{{icono}}" inert></i> {{nombre}}</h2>
+        <div class="am-lista-items">
+          {{#each items}}
+          <div class="am-item" data-item-id="{{id}}" draggable="true">
+            <img src="{{img}}" alt="">
+            <div>
+              <div class="am-item-nombre" data-action="abrirItem">{{name}}</div>
+              <div class="am-item-datos">
+                {{#each datos}}<span>{{etq}} <b>{{valor}}</b></span>{{/each}}
+                {{#if calidad}}<span class="am-calidad" data-tooltip="Calidad: cada desastre usándolo puede quitarle un punto">{{#each calidad}}<button type="button" class="{{#if lleno}}am-lleno{{/if}}" data-action="calidad" data-n="{{n}}" aria-label="Calidad {{n}}"></button>{{/each}}</span>{{/if}}
+                {{#if tara}}<span class="am-chip am-tara" style="font-size:.8rem">{{tara}}</span>{{/if}}
+              </div>
+            </div>
+            <div class="am-item-acciones">
+              {{#if ubicacion}}<button type="button" class="am-ubicacion" data-action="ubicacion" data-tooltip="Dónde lo lleva (clic para cambiar)">{{ubicacion}}</button>{{/if}}
+              {{#if atacar}}<button type="button" class="am-boton am-mini am-rojo" data-action="atacar" data-tooltip="Atacar con esto"><i class="fa-solid fa-crosshairs" inert></i></button>{{/if}}
+              {{#if recargar}}<button type="button" class="am-boton am-mini am-claro" data-action="recargar" data-tooltip="Recargar (gasta una acción y munición)"><i class="fa-solid fa-rotate" inert></i></button>{{/if}}
+              {{#if usar}}<button type="button" class="am-boton am-mini" data-action="usarItem" data-tooltip="Usar"><i class="fa-solid fa-syringe" inert></i></button>{{/if}}
+              <button type="button" class="am-icono-boton" data-action="borrarItem" aria-label="Quitar"><i class="fa-solid fa-trash" inert></i></button>
+            </div>
+          </div>
+          {{else}}<div class="am-vacio">Nada.</div>{{/each}}
+        </div>
+      </div>
+      {{/each}}
+      <div class="am-suelta"><i class="fa-solid fa-hand-holding" inert></i> Arrastra aquí objetos del compendio «Equipo y arsenal». Los extras del concepto son gratis; lo demás se paga con pasta.</div>
+      <div class="am-seccion" style="margin-top:.8rem">
+        <h2 class="am-banda"><i class="fa-solid fa-gift" inert></i> Extras</h2>
+        <textarea class="am-area" name="system.extras" rows="3" placeholder="Extras del concepto (objetos gratis, Salud o puteo añadidos…)">{{system.extras}}</textarea>
+      </div>
+    </section>
+
+    {{!-- ───────────── TRASFONDO ───────────── --}}
+    <section class="tab {{#if (eq tab 'historia')}}active{{/if}}" data-group="principal" data-tab="historia">
+      {{#each textos}}
+      <div class="am-seccion">
+        <h2 class="am-banda"><i class="{{icono}}" inert></i> {{nombre}}</h2>
+        {{#if ../editable}}<prose-mirror name="system.{{clave}}" value="{{valor}}" toggled>{{{enriquecido}}}</prose-mirror>
+        {{else}}<div class="am-prosa">{{{enriquecido}}}</div>{{/if}}
+      </div>
+      {{/each}}
+    </section>
+  </div>
+</div>

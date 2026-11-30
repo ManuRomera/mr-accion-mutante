@@ -1,0 +1,53 @@
+<div class="am-hoja am-vehiculo">
+  <header class="am-cabecera">
+    <div class="am-retrato" data-action="retrato"><img src="{{actor.img}}" alt="{{actor.name}}" data-retrato="{{actor.id}}"></div>
+    <div class="am-ident">
+      <textarea class="am-nombre" name="name" rows="1" aria-label="Modelo">{{actor.name}}</textarea>
+      <div class="am-ident-fila">
+        <label class="am-inep-marca" style="color:#d8cfc1"><input class="am-casilla" type="checkbox" name="system.espacial" {{checked system.espacial}} style="border-color:#f2eee4"> Nave espacial</label>
+        {{#if system.pagina}}<span class="am-etiqueta">Manual, pág. {{system.pagina}}</span>{{/if}}
+      </div>
+    </div>
+    <div class="am-contadores">
+      <div class="am-chapa am-negra"><span class="am-chapa-etq">Pasta</span><input class="am-chapa-input" type="number" name="system.pasta" value="{{system.pasta}}" min="0" aria-label="Precio"><span class="am-chapa-etq">ecus</span></div>
+    </div>
+  </header>
+  <div class="am-cuerpo">
+    <div class="am-precariedades am-seccion">
+      <div class="am-prec">
+        <div class="am-prec-num"><input type="number" name="system.precariedad" value="{{system.precariedad}}" min="1" max="10" aria-label="Precariedad"></div>
+        <div class="am-prec-titulo">Precariedad</div>
+        <div class="am-prec-grado">{{grado}}</div>
+        <div class="am-prec-dano">La P de las movidas de riesgo al volante</div>
+        <div class="am-fila-botones"><button type="button" class="am-boton am-mini" data-action="conducir"><i class="fa-solid fa-dice-d10" inert></i><span>Conducción de riesgo</span></button></div>
+      </div>
+      <div class="am-prec">
+        <div class="am-prec-num" style="font-family:var(--am-f-titular);font-size:1.6rem">{{system.lenazo.parcial}}/{{system.lenazo.total}}</div>
+        <div class="am-prec-titulo">Leñazo</div>
+        <div class="am-prec-dano">Parcial <input class="am-numero" type="number" name="system.lenazo.parcial" value="{{system.lenazo.parcial}}" min="0"> total <input class="am-numero" type="number" name="system.lenazo.total" value="{{system.lenazo.total}}" min="0"></div>
+        <div class="am-prec-dano">Daño de un choque, a transeúntes y ocupantes</div>
+      </div>
+    </div>
+    <div class="am-seccion">
+      <h2 class="am-banda"><i class="fa-solid fa-car-burst" inert></i> Estructura<span class="am-banda-extra">{{system.estructuraRestante}}/{{system.estructura.max}}</span></h2>
+      {{#if muchas}}
+        <div class="am-mini-datos"><label><span class="am-etiqueta">Daño recibido</span><input class="am-numero" type="number" name="system.estructura.marcadas" value="{{system.estructura.marcadas}}" min="0"></label>
+          <label><span class="am-etiqueta">Estructura máxima</span><input class="am-numero" type="number" name="system.estructura.max" value="{{system.estructura.max}}" min="1"></label></div>
+      {{else}}
+        <div class="am-casillas">{{#each estructura}}<button type="button" class="am-caja {{#if marcada}}am-marcada{{/if}}" data-action="estructura" data-n="{{n}}" aria-label="Estructura {{n}}"></button>{{/each}}</div>
+        <div class="am-mini-datos" style="margin-top:.4rem"><label><span class="am-etiqueta">Estructura máxima</span><input class="am-numero" type="number" name="system.estructura.max" value="{{system.estructura.max}}" min="1"></label></div>
+      {{/if}}
+      {{#if system.escoñado}}<div class="am-estado-aviso"><i class="fa-solid fa-wrench" inert></i> Escoñado: no anda hasta que lo reparen.</div>{{/if}}
+    </div>
+    <div class="am-dos-columnas">
+      <div class="am-seccion"><h2 class="am-banda"><i class="fa-solid fa-bolt" inert></i> Flipadas</h2>
+        <div class="am-chips">{{#each system.flipadas}}<span class="am-chip">{{this}}<button type="button" class="am-icono-boton" data-action="quitarTexto" data-lista="system.flipadas" data-indice="{{@index}}" aria-label="Quitar"><i class="fa-solid fa-xmark" inert></i></button></span>{{/each}}
+          <span class="am-chip-nuevo"><input class="am-linea" type="text" name="nuevo.flipada" data-nuevo="system.flipadas" placeholder="+ flipada"></span></div></div>
+      <div class="am-seccion"><h2 class="am-banda"><i class="fa-solid fa-biohazard" inert></i> Taras</h2>
+        <div class="am-chips">{{#each system.taras}}<span class="am-chip am-tara">{{this}}<button type="button" class="am-icono-boton" data-action="quitarTexto" data-lista="system.taras" data-indice="{{@index}}" aria-label="Quitar"><i class="fa-solid fa-xmark" inert></i></button></span>{{/each}}
+          <span class="am-chip-nuevo"><input class="am-linea" type="text" name="nuevo.tara" data-nuevo="system.taras" placeholder="+ tara"></span></div></div>
+    </div>
+    <div class="am-seccion"><h2 class="am-banda"><i class="fa-solid fa-pen" inert></i> Notas</h2>
+      {{#if editable}}<prose-mirror name="system.notas" value="{{system.notas}}" toggled>{{{notas}}}</prose-mirror>{{else}}<div class="am-prosa">{{{notas}}}</div>{{/if}}</div>
+  </div>
+</div>

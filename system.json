@@ -1,29 +1,37 @@
 {
   "id": "mr-accion-mutante",
   "title": "MR- Acción Mutante",
-  "description": "Sistema completo para Foundry VTT (v13/v14) de Acción Mutante: El Juego de Rol (Nosolorol, escrito por José Lomo con Manuel J. Sueiro, basado en la película de Álex de la Iglesia y Jorge Guerricaechevarría). Incluye automatización total de chequeos 2d10 (Ineptitud y Precariedad, ¡A cien!, Cero a la izquierda, Casi éxito, Ups, Desastre), manipulación de dados en el chat (vuelta a la tortilla, tercer dado, repetir tirada), gestión de Salud en 3 tramos y convalidación por Taras temporales, Puteo y caducidad al final de sesión, 18 Movidas interactivas, Iniciativa 1d10 con «Putear la cola», fichas de Pejota (modo Fanzine y modo Ficha Oficial), Comando, Penejota/Grupo y Vehículo/Nave, Creador paso a paso, Panel del Dejota, los 6 pregenerados de «Los de Fidelkastro», compendios íntegros del manual y las 3 aventuras oficiales («Zirimiri», «Mi Pequeño Poni de los Cojones» y «Revelación Mariana») integradas con MR- Dirección.",
-  "version": "1.0.0",
+  "description": "Sistema no oficial para Foundry VTT (v13 y v14) de Acción Mutante: El Juego de Rol (Nosolorol). El manual y las tres aventuras, los seis pregenerados de Los de Fidelkastro, 68 penejotas, vehículos, naves y equipo sacados del libro; fichas con la estética del manual, chequeos 2d10 con flipadas, taras y puteo como en el libro, panel del dejota y creador de pejotas.",
+  "version": "2.0.0",
   "compatibility": {
     "minimum": "13",
-    "verified": "14"
+    "verified": "13.351"
   },
   "authors": [
     {
       "name": "José Lomo & Manuel J. Sueiro (Nosolorol)",
-      "flags": { "rol": "Juego original, textos y diseño" }
+      "flags": {
+        "rol": "Juego original, textos y diseño"
+      }
     },
     {
       "name": "Esther Sanz & Xavi Tárrega Ratón",
-      "flags": { "rol": "Diseño gráfico e ilustración original" }
+      "flags": {
+        "rol": "Diseño gráfico e ilustración original"
+      }
     },
     {
       "name": "Álex de la Iglesia & Jorge Guerricaechevarría",
-      "flags": { "rol": "Obra cinematográfica y guion original" }
+      "flags": {
+        "rol": "Obra cinematográfica y guion original"
+      }
     },
     {
       "name": "Manu Romera",
       "url": "https://github.com/ManuRomera",
-      "flags": { "rol": "Implementación y arquitectura para Foundry VTT" }
+      "flags": {
+        "rol": "Implementación y arquitectura para Foundry VTT"
+      }
     }
   ],
   "url": "https://github.com/ManuRomera/mr-accion-mutante",
@@ -48,103 +56,187 @@
   ],
   "documentTypes": {
     "Actor": {
-      "pejota": { "htmlFields": ["notas", "biografia"] },
-      "penejota": { "htmlFields": ["notas", "biografia"] },
-      "comando": { "htmlFields": ["notas"] },
-      "vehiculo": { "htmlFields": ["notas"] }
+      "pejota": {
+        "htmlFields": [
+          "notas",
+          "biografia"
+        ]
+      },
+      "penejota": {
+        "htmlFields": [
+          "notas",
+          "biografia"
+        ]
+      },
+      "comando": {
+        "htmlFields": [
+          "notas"
+        ]
+      },
+      "vehiculo": {
+        "htmlFields": [
+          "notas"
+        ]
+      }
     },
     "Item": {
-      "arma": { "htmlFields": ["descripcion"] },
-      "explosivo": { "htmlFields": ["descripcion"] },
-      "armadura": { "htmlFields": ["descripcion"] },
-      "equipo": { "htmlFields": ["descripcion"] },
-      "municion": { "htmlFields": ["descripcion"] },
-      "droga": { "htmlFields": ["descripcion"] },
-      "flipada": { "htmlFields": ["descripcion"] },
-      "tara": { "htmlFields": ["descripcion"] },
-      "concepto": { "htmlFields": ["descripcion"] }
+      "arma": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      },
+      "explosivo": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      },
+      "armadura": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      },
+      "equipo": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      },
+      "municion": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      },
+      "droga": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      },
+      "flipada": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      },
+      "tara": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      },
+      "concepto": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      }
     }
   },
   "packs": [
     {
       "name": "aventuras",
-      "label": "AM · Aventuras y Campaña Ranciapocalíptica",
+      "label": "Todo el contenido (importar)",
       "path": "packs/aventuras",
       "type": "Adventure",
       "system": "mr-accion-mutante",
-      "ownership": { "PLAYER": "NONE", "ASSISTANT": "OWNER" }
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
     },
     {
-      "name": "manual-y-ayudas",
-      "label": "AM · Manual, Chuleta y Aventuras",
-      "path": "packs/manual-y-ayudas",
+      "name": "manual",
+      "label": "Manual y aventuras",
+      "path": "packs/manual",
       "type": "JournalEntry",
       "system": "mr-accion-mutante",
-      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" }
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
     },
     {
       "name": "pejotas",
-      "label": "AM · Los de Fidelkastro (Pregenerados)",
+      "label": "Los de Fidelkastro",
       "path": "packs/pejotas",
       "type": "Actor",
       "system": "mr-accion-mutante",
-      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" }
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
     },
     {
-      "name": "penejotas-y-bichos",
-      "label": "AM · Penejotas, Opresores y Bichos",
-      "path": "packs/penejotas-y-bichos",
+      "name": "penejotas",
+      "label": "Penejotas y bichos",
+      "path": "packs/penejotas",
       "type": "Actor",
       "system": "mr-accion-mutante",
-      "ownership": { "PLAYER": "NONE", "ASSISTANT": "OWNER" }
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
     },
     {
       "name": "vehiculos-y-naves",
-      "label": "AM · Vehículos y Naves Espaciales",
+      "label": "Vehículos y naves",
       "path": "packs/vehiculos-y-naves",
       "type": "Actor",
       "system": "mr-accion-mutante",
-      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" }
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
     },
     {
       "name": "equipo-y-arsenal",
-      "label": "AM · Equipo, Arsenal, Explosivos y Drogas",
+      "label": "Equipo y arsenal",
       "path": "packs/equipo-y-arsenal",
       "type": "Item",
       "system": "mr-accion-mutante",
-      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" }
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
     },
     {
       "name": "taras-y-flipadas",
-      "label": "AM · Conceptos, Taras y Flipadas",
+      "label": "Conceptos, taras y flipadas",
       "path": "packs/taras-y-flipadas",
       "type": "Item",
       "system": "mr-accion-mutante",
-      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" }
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
     },
     {
       "name": "tablas",
-      "label": "AM · Tablas del Dejota",
+      "label": "Tablas del libro",
       "path": "packs/tablas",
       "type": "RollTable",
       "system": "mr-accion-mutante",
-      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" }
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
     },
     {
       "name": "escenas",
-      "label": "AM · Escenas y Planos Oficiales",
+      "label": "Escenas y planos",
       "path": "packs/escenas",
       "type": "Scene",
       "system": "mr-accion-mutante",
-      "ownership": { "PLAYER": "NONE", "ASSISTANT": "OWNER" }
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
     },
     {
       "name": "macros",
-      "label": "AM · Macros de Mesa",
+      "label": "Macros",
       "path": "packs/macros",
       "type": "Macro",
       "system": "mr-accion-mutante",
-      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" }
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
     }
   ],
   "packFolders": [
@@ -154,9 +246,9 @@
       "color": "#a81818",
       "packs": [
         "aventuras",
-        "manual-y-ayudas",
+        "manual",
         "pejotas",
-        "penejotas-y-bichos",
+        "penejotas",
         "vehiculos-y-naves",
         "equipo-y-arsenal",
         "taras-y-flipadas",

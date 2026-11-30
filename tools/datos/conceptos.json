@@ -1,0 +1,942 @@
+[
+ {
+  "nombre": "Androide jaqueado para la Causa",
+  "cita": "Orden no computable. Ruego permanezcan sentados mientras procedo al exterminio.",
+  "descripcion": "Fuiste diseñado para servir al empresario, pijo o funcionario de turno, pero ocurrió algo inesperado: puede que alguien te reprogramara o que un extraño virus del ultranet se filtrara en tu código fuente. Ahora sirves a la Causa Mutante y disfrutas de algo parecido al libre albedrío, aunque siempre estás a expensas de que el jáquer de turno te reprograme alguna que otra función.",
+  "pasta": 50,
+  "motes": [
+   "Erredós",
+   "Megadraif",
+   "Afrodita"
+  ],
+  "lugares": "Factoría Beta de Torrejón. Planta ImasDé de Castrourdiales. Huái-yí Robotics del planeta Chin-1RIA.",
+  "destacada": [
+   "debilidad",
+   "estupidez"
+  ],
+  "taras": [
+   {
+    "nombre": "Piezas defectuosas",
+    "ineptitud": "torpeza"
+   },
+   {
+    "nombre": "Pérdidas de aceite",
+    "ineptitud": "debilidad"
+   },
+   {
+    "nombre": "Procesador obsoleto",
+    "ineptitud": "estupidez"
+   },
+   {
+    "nombre": "Vocoder ridículo",
+    "ineptitud": "asocialidad"
+   }
+  ],
+  "flipadas": [
+   {
+    "nombre": "Abrelatas infalible",
+    "ineptitud": "torpeza"
+   },
+   {
+    "nombre": "Colleja de Farada",
+    "ineptitud": "debilidad"
+   },
+   {
+    "nombre": "Placa de memoria ampliada",
+    "ineptitud": "estupidez"
+   },
+   {
+    "nombre": "Hilo musical",
+    "ineptitud": "asocialidad"
+   }
+  ],
+  "extras": "Láser cicatrizante (+1 a P en movidas para curar) y chiflador sónico (+2 a P de cualquier amenaza presente, pero también causa 1 punto de daño a cualquier pejota que lo escuche). Ambas cosas se reparan gratis antes de cada nueva aventura."
+ },
+ {
+  "nombre": "Chapuzas",
+  "cita": "¿Qué coño quieres que haga con este cable? ¿Ponerme un lacito en la polla?",
+  "descripcion": "Harto de trabajar para los cuatro viejos del pueblo que te pagan a base de neolechugas, has decidido poner tus habilidades a disposición de la Causa Mutante. Con algo de suerte aprenderás nuevas chapuzas o rascarás más pasta de alguna parte, que falta te hace.",
+  "pasta": 300,
+  "motes": [
+   "Remaches",
+   "Limas",
+   "Chispas"
+  ],
+  "lugares": "Hay chapuzas en cualquier lugar, pero los mejores provienen de puebluchos sin recursos donde han tenido que aprender a apañárselas con lo mínimo de lo mínimo.",
+  "destacada": [
+   "torpeza"
+  ],
+  "taras": [
+   {
+    "nombre": "Tres dedos menos",
+    "ineptitud": "torpeza"
+   },
+   {
+    "nombre": "Espalda molida",
+    "ineptitud": "debilidad"
+   },
+   {
+    "nombre": "Si no lo hago así, no me sale",
+    "ineptitud": "estupidez"
+   },
+   {
+    "nombre": "Amigo de nadie, proveedor de todos",
+    "ineptitud": "asocialidad"
+   }
+  ],
+  "flipadas": [
+   {
+    "nombre": "Improvisar chapuzas",
+    "ineptitud": "torpeza"
+   },
+   {
+    "nombre": "Callos de acero",
+    "ineptitud": "debilidad"
+   },
+   {
+    "nombre": "Instrucciones y diagramas",
+    "ineptitud": "estupidez"
+   },
+   {
+    "nombre": "Serio pero majo",
+    "ineptitud": "asocialidad"
+   }
+  ],
+  "extras": "Cinturón de herramientas (+1 a P en movidas para reparar o escoñar objetos) y llave inglesa rompecráneos (daño +1). Ambas cosas se reparan gratis antes de cada nueva aventura."
+ },
+ {
+  "nombre": "Criador de bichos",
+  "cita": "¿Que de qué raza es? Pues lo que viene a ser un… neo… ¡neobraco terrier! ¿No conoces la raza, dices? No, no se ven muchos. Son muy exclusivos, ¿sabes? Vienen de Ucrania.",
+  "descripcion": "Aprendiste a encontrar los vertederos que usan los laboratorios y la industria genética para lanzar sus bichos fallidos y te especializaste en recogerlos, criarlos y, con suerte, entrenarlos y venderlos a personas que puedan necesitar sus siempre curiosas habilidades. Amas la diversidad y crees que hay que proteger a todas las criaturas mutantes y desvalidas. Eso te hace sentir una gran afinidad hacia la Causa Mutante.",
+  "pasta": 300,
+  "motes": [
+   "Garrapata",
+   "Angelcristo",
+   "Piojos"
+  ],
+  "lugares": "Polígono del Palmar. Parque industrial de Teixeiro. Polígono en cuarentena de Villaverde.",
+  "destacada": [
+   "asocialidad"
+  ],
+  "taras": [
+   {
+    "nombre": "Manco",
+    "ineptitud": "torpeza"
+   },
+   {
+    "nombre": "Alergias varias",
+    "ineptitud": "debilidad"
+   },
+   {
+    "nombre": "",
+    "ineptitud": "estupidez"
+   },
+   {
+    "nombre": "Olor a bicho",
+    "ineptitud": "asocialidad"
+   }
+  ],
+  "flipadas": [
+   {
+    "nombre": "Petar jaulas, cerraduras y candados",
+    "ineptitud": "torpeza"
+   },
+   {
+    "nombre": "Apresar y reducir",
+    "ineptitud": "debilidad"
+   },
+   {
+    "nombre": "Lenguaje no verbal",
+    "ineptitud": "estupidez"
+   },
+   {
+    "nombre": "Los bichos me adoran",
+    "ineptitud": "asocialidad"
+   }
+  ],
+  "extras": "Inyección estimulante (recupera 3 puntos de daño a cambio de la tara temporal «Bajo los efectos de las drogas» y un –2 a P de todas las amenazas durante el resto de la escena; consigues una nueva inyección antes de cada nueva aventura). Además, elige entre tener un bicho mordedor pequeño (daño +1 en mamporros cuerpo a cuerpo) o un bicho volador pequeño (puede mover cosas poco pesadas o despistar al enemigo, aumentando en 1 su P). Si el bicho muere por lo que sea, puedes adquirir o adiestrar otro antes de la siguiente aventura."
+ },
+ {
+  "nombre": "Cuatrero de las montañas",
+  "cita": "Nadie pasa por aquí sin pagar el impuesto revolucionario. Si no llevas pasta, ya puedes ir bajándote los pantalones.",
+  "descripcion": "Antes trabajabas en la mina o en una granja, pero aquello no era para ti. O puede que te echaran por alguna movida. Desde entonces te las has apañado rapiñando por las montañas. Te crees un bandido de los de antes, y a veces hasta te aplicas un código de honor (como robar solo a los pijos), pero si el hambre aprieta haces lo que haga falta. Los miembros de la Causa Mutante han comenzado a propagarse por tu zona y te consideran alguien útil en su lucha contra magnates mineros o granjeros explotadores, y eso te gusta. Tal vez podrías convertirte en su líder. Algún día.",
+  "pasta": 300,
+  "motes": [
+   "Capasucia",
+   "Robinjud",
+   "Corneja"
+  ],
+  "lugares": "Axturias. Cualquier colonia en zonas agrestes de los planetas del Sistema Exterior. Sierra de Gredos.",
+  "destacada": [
+   "debilidad"
+  ],
+  "taras": [
+   {
+    "nombre": "Cojera",
+    "ineptitud": "torpeza"
+   },
+   {
+    "nombre": "Famélico crónico",
+    "ineptitud": "debilidad"
+   },
+   {
+    "nombre": "Analfabeto",
+    "ineptitud": "estupidez"
+   },
+   {
+    "nombre": "Asilvestrao",
+    "ineptitud": "asocialidad"
+   }
+  ],
+  "flipadas": [
+   {
+    "nombre": "Trepar como un mono",
+    "ineptitud": "torpeza"
+   },
+   {
+    "nombre": "Resistir clima extremo",
+    "ineptitud": "debilidad"
+   },
+   {
+    "nombre": "Seguir rastros",
+    "ineptitud": "estupidez"
+   },
+   {
+    "nombre": "Pinta de malote",
+    "ineptitud": "asocialidad"
+   }
+  ],
+  "extras": "Bastón electrificado (daño +1; se repara gratis antes de cada nueva aventura) y añades 1 punto de Salud permanente a la franja de daños graves."
+ },
+ {
+  "nombre": "Currela insumiso",
+  "cita": "¿Habéis visto esto? ¡Le voy a meter este nuevo convenio a García por donde amargan los pepinos!",
+  "descripcion": "A tus colegas les faltan cojones. Y el sindicato, bueno, mucho lirili pero poco lerele. Es hora de subir las apuestas y joderle la vida al mamón de tu jefe. ¡Llegó el momento de la insumisión general! Y nada mejor que sumarte a la Causa Mutante para conseguirlo. Si te ayudan con lo tuyo, luego les apoyarás en otras movidas justas. Casi seguro.",
+  "pasta": 300,
+  "motes": [
+   "Carcoma",
+   "Tramontana",
+   "Pichabrava"
+  ],
+  "lugares": "Hospitalet de Llobregat. Móstoles. Casetas.",
+  "destacada": [
+   "asocialidad"
+  ],
+  "taras": [
+   {
+    "nombre": "Pulso precario",
+    "ineptitud": "torpeza"
+   },
+   {
+    "nombre": "Hernia discal",
+    "ineptitud": "debilidad"
+   },
+   {
+    "nombre": "Sordera",
+    "ineptitud": "estupidez"
+   },
+   {
+    "nombre": "Siempre crispado",
+    "ineptitud": "asocialidad"
+   }
+  ],
+  "flipadas": [
+   {
+    "nombre": "Escabullirse",
+    "ineptitud": "torpeza"
+   },
+   {
+    "nombre": "Dormir de pie",
+    "ineptitud": "debilidad"
+   },
+   {
+    "nombre": "Contratos, boletines y convenios",
+    "ineptitud": "estupidez"
+   },
+   {
+    "nombre": "Indignar y revolucionar",
+    "ineptitud": "asocialidad"
+   }
+  ],
+  "extras": "Herramienta asesina (daño +1; se repara gratis antes de cada nueva aventura) y añades 1 punto de puteo adicional permanente, que se recupera al comienzo de cada nueva sesión."
+ },
+ {
+  "nombre": "Despojo resurgido",
+  "cita": "Nada que perder, todo por incendiar. ¿Cuándo empezamos?",
+  "descripcion": "Te lo han quitado todo. Pero todo todo. Puede que te echaran del trabajo en el peor momento, que te desahuciaran tras servir de conejillo de indias en algún experimento secreto o que te quitaran de en medio por ser una molestia para el sistema. Sea como sea, te hicieron caer al pozo más chungo, ese del que casi nadie sale. Pero tú has encontrado fuerzas en la Causa Mutante para levantarte de nuevo y cagarte en la madre que los parió.",
+  "pasta": 10,
+  "motes": [
+   "Remendao",
+   "Mellada",
+   "Comerratas"
+  ],
+  "lugares": "En el suburbio de cualquier gran ciudad.",
+  "destacada": [
+   "torpeza",
+   "asocialidad"
+  ],
+  "taras": [
+   {
+    "nombre": "Muñones",
+    "ineptitud": "torpeza"
+   },
+   {
+    "nombre": "Catálogo andante de enfermedades",
+    "ineptitud": "debilidad"
+   },
+   {
+    "nombre": "Trauma",
+    "ineptitud": "estupidez"
+   },
+   {
+    "nombre": "Pinta chunga",
+    "ineptitud": "asocialidad"
+   }
+  ],
+  "flipadas": [
+   {
+    "nombre": "Vaciar bolsillos",
+    "ineptitud": "torpeza"
+   },
+   {
+    "nombre": "Mordisco caníbal",
+    "ineptitud": "debilidad"
+   },
+   {
+    "nombre": "Moverse por suburbios",
+    "ineptitud": "estupidez"
+   },
+   {
+    "nombre": "Dar miedo/lástima",
+    "ineptitud": "asocialidad"
+   }
+  ],
+  "extras": "Tenedor oxidado (daño +2, pero te causa la tara «Tétanos» cada vez que obtienes un desastre en un chequeo cuando lo usas. Cuando eso ocurra, perderás 1 punto de Salud cada hora hasta que recibas la vacuna antitetánica. El tenedor tiene 1 punto de Calidad, pero lo puedes reparar gratis antes de cada nueva aventura). Además, añades 1 punto de puteo adicional permanente, que se recupera al comienzo de cada nueva sesión."
+ },
+ {
+  "nombre": "Emprendedor",
+  "cita": "Huelo billetes. Cuéntame más.",
+  "descripcion": "Eres una persona lista que sabe montarse sus negocietes. Sueles conseguir que otros curren por ti y luego vendes el resultado al mejor precio, quedándote un pellizco de los que dejan cardenal. Puede que te dediques a un sector en concreto o que te vayas adaptando a la necesidad, pero siempre andas en mitad de fregados que mueven pasta. Los magnates locales te ven como una amenaza a su monopolio y eso te hace congraciarte con militantes de la Causa Mutante a los que sirves como proveedor habitual. A veces incluso colaboras en ciertas misiones para putear a tus rivales o sacar más tajada del asunto.",
+  "pasta": 1000,
+  "motes": [
+   "Cuentarrubias",
+   "Bienpeinao",
+   "Tiburón"
+  ],
+  "lugares": "Cualquier lugar donde haya oportunidades económicas, aunque abundan más en las grandes ciudades y en los planetas del Sector Interior.",
+  "destacada": [
+   "estupidez"
+  ],
+  "taras": [
+   {
+    "nombre": "No ha cogido una herramienta en su vida",
+    "ineptitud": "torpeza"
+   },
+   {
+    "nombre": "Sedentario",
+    "ineptitud": "debilidad"
+   },
+   {
+    "nombre": "Cuñadismo",
+    "ineptitud": "estupidez"
+   },
+   {
+    "nombre": "Tartaja",
+    "ineptitud": "asocialidad"
+   }
+  ],
+  "flipadas": [
+   {
+    "nombre": "Disparar a las piernas",
+    "ineptitud": "torpeza"
+   },
+   {
+    "nombre": "Hígado de acero",
+    "ineptitud": "debilidad"
+   },
+   {
+    "nombre": "Hacer las cuentas",
+    "ineptitud": "estupidez"
+   },
+   {
+    "nombre": "Déjame hacer una llamada",
+    "ineptitud": "asocialidad"
+   }
+  ],
+  "extras": "Libreta de contactos (+2 a P en chequeos de Asocialidad, pero, si te sale un desastre como resultado en movidas sociales, aparece alguien al que le debes pasta o dejaste tirado con algún negocio entre manos) y 500 ecus de pasta adicional que se recuperan al comenzar cada nueva aventura (no están sumados a tu pasta inicial, o sea, que empiezas con 1500 ecus si quieres quedarte este extra)."
+ },
+ {
+  "nombre": "Experto (técnico, ingeniero…)",
+  "cita": "Si consigues el equipo y me das un par de días, te monto el pollo.",
+  "descripcion": "Aprendiste algo útil en la uni o de manera autodidacta. Sea como sea, te dejaste los ojos mirando libros de letra minúscula o te freíste las retinas mirando pantallas verdes. Algunas grandes empresas te quisieron contratar, pero tienes tus motivos para no contribuir más a su asquerosa riqueza. Podrían ser ideales, ansias de venganza o que el jefe del comando local de Acción Mutante te cae bien, pero prefieres sumar tus conocimientos y habilidades a la Causa.",
+  "pasta": 1000,
+  "motes": [
+   "Lisensiada",
+   "Teclas",
+   "Lumbreras"
+  ],
+  "lugares": "Una gran ciudad en la Tierra o en las nuevas colonias del Espacio.",
+  "destacada": [
+   "estupidez"
+  ],
+  "taras": [
+   {
+    "nombre": "Manos de mantequilla",
+    "ineptitud": "torpeza"
+   },
+   {
+    "nombre": "Escuálido",
+    "ineptitud": "debilidad"
+   },
+   {
+    "nombre": "Cegarruto",
+    "ineptitud": "estupidez"
+   },
+   {
+    "nombre": "Sangre de horchata",
+    "ineptitud": "asocialidad"
+   }
+  ],
+  "flipadas": [
+   {
+    "nombre": "Manejar cacharros tecnológicos",
+    "ineptitud": "torpeza"
+   },
+   {
+    "nombre": "Resistir el sueño",
+    "ineptitud": "debilidad"
+   },
+   {
+    "nombre": "Diseñar tecnología compleja",
+    "ineptitud": "estupidez"
+   },
+   {
+    "nombre": "Camelar con tecnicismos",
+    "ineptitud": "asocialidad"
+   }
+  ],
+  "extras": "Ordenador portátil tuneado (ocupa 12 casillas de inventario, pero otorga +1 a P en chequeos de Estupidez relacionados con ordenadores) y una pistola láser casera (daño +1, inventario 3, recarga 5 y tara permanente «Disfuncional»; se repara gratis antes de cada nueva aventura)."
+ },
+ {
+  "nombre": "Máquina de matar",
+  "cita": "(ex-madero/militar/matón)",
+  "descripcion": "¡Te revieeennnto la cabeza! Hasta hace poco eras un perro rabioso dispuesto a lanzarte a morder a la mínima orden de tu amo, hasta que el amo te dejó con el culo al aire cuando menos te lo esperabas. Puede que te acusaran de un falso marrón, que te usaran de cabeza de turco o que te enviaran a una misión suicida en la que faltó el canto de un duro para que la espicharas. Desde aquello, decidiste que solo trabajarías para el señor Casernas. ¿Qué Casernas? El que tienes entre las piernas. La Causa Mutante te ha brindado la oportunidad de devolvérsela a esos desgraciados y no piensas desaprovecharla.",
+  "pasta": 1000,
+  "motes": [
+   "Panaera",
+   "Manofloja",
+   "Geyperman"
+  ],
+  "lugares": "Cualquier lugar.",
+  "destacada": [
+   "debilidad"
+  ],
+  "taras": [
+   {
+    "nombre": "Hipertrofia",
+    "ineptitud": "torpeza"
+   },
+   {
+    "nombre": "Miedo a las alturas",
+    "ineptitud": "debilidad"
+   },
+   {
+    "nombre": "Pánico a los niños",
+    "ineptitud": "estupidez"
+   },
+   {
+    "nombre": "Lenguaje violento",
+    "ineptitud": "asocialidad"
+   }
+  ],
+  "flipadas": [
+   {
+    "nombre": "Fuego de cobertura",
+    "ineptitud": "torpeza"
+   },
+   {
+    "nombre": "Derribar obstáculos",
+    "ineptitud": "debilidad"
+   },
+   {
+    "nombre": "Calibrar el peligro",
+    "ineptitud": "estupidez"
+   },
+   {
+    "nombre": "Crujir con la mirada",
+    "ineptitud": "asocialidad"
+   }
+  ],
+  "extras": "Fusil mastodóntico (daño +2, pero tiene la tara «Demasiado pesado»; puedes repararlo gratis antes de cada nueva aventura) y añades 1 punto adicional permanente de Salud a la franja de daños graves."
+ },
+ {
+  "nombre": "Granjero quemado",
+  "cita": "Veinte putos años sembrando el tinglao y ahora me quieren poner el espaciopuerto en mitad de la finca. ¡Se van a enterar estos!",
+  "descripcion": "Pocos conocen lo duro que es vivir en los márgenes de la civilización mejor que un granjero. Toda una vida currando para sacar algo comestible de la tierra o criar cuatro vacas para que luego llegue el opresor de turno dispuesto a comprar el fruto del esfuerzo por cuatro duros o incluso a expoliarte las tierras. Las filas de Acción Mutante están repletas de ganaderos, agricultores y granjeros que piensan luchar hasta la muerte por proteger lo que creen suyo.",
+  "motes": [
+   "Calabazas",
+   "Terruño",
+   "Semillas"
+  ],
+  "lugares": "Axturias o las zonas rurales no desérticas de la Península, como Nafarra o el Levante.",
+  "destacada": [
+   "torpeza"
+  ],
+  "taras": [
+   {
+    "nombre": "Dedos como berenjenas",
+    "ineptitud": "torpeza"
+   },
+   {
+    "nombre": "Úlcera gástrica",
+    "ineptitud": "debilidad"
+   },
+   {
+    "nombre": "Lerdo",
+    "ineptitud": "estupidez"
+   },
+   {
+    "nombre": "Sudor crónico",
+    "ineptitud": "asocialidad"
+   }
+  ],
+  "flipadas": [
+   {
+    "nombre": "Zanjar y vallar",
+    "ineptitud": "torpeza"
+   },
+   {
+    "nombre": "Escamochar",
+    "ineptitud": "debilidad"
+   },
+   {
+    "nombre": "Pronosticar el tiempo",
+    "ineptitud": "estupidez"
+   },
+   {
+    "nombre": "Chascarrillos y refranes",
+    "ineptitud": "asocialidad"
+   }
+  ],
+  "extras": "Hoz vintage (daño +1; puedes repararla gratis antes de cada nueva aventura) y añades 1 punto de puteo adicional permanente, que recuperas al comienzo de cada nueva sesión.",
+  "pasta": 300
+ },
+ {
+  "nombre": "Guerrillero de la Causa",
+  "cita": "¡Acción, venganza, violencia, progreso!",
+  "descripcion": "Poco importa a lo que te dedicaras antes, tu vida solo cobró sentido cuando te uniste a la Causa. Te llaman terrorista, pero aterrorizar es solo una parte del asunto. Tú has venido a reventar lo que haga falta para que se desmorone este tinglado que solo favorece a los cuatro opresores de mierda que han condenado al pueblo a la miseria. Y estás dispuesto a todo: antes muerto que oprimido.",
+  "pasta": 50,
+  "motes": [
+   "Trincheras",
+   "Rompetechos",
+   "Vangelsin"
+  ],
+  "lugares": "Están surgiendo por todas partes, a la sombra de la opresión y el borreguismo general.",
+  "destacada": [
+   "torpeza"
+  ],
+  "taras": [
+   {
+    "nombre": "Impaciente",
+    "ineptitud": "torpeza"
+   },
+   {
+    "nombre": "Tullido",
+    "ineptitud": "debilidad"
+   },
+   {
+    "nombre": "Inconsciente",
+    "ineptitud": "estupidez"
+   },
+   {
+    "nombre": "Intensito",
+    "ineptitud": "asocialidad"
+   }
+  ],
+  "flipadas": [
+   {
+    "nombre": "Puntería del copón",
+    "ineptitud": "torpeza"
+   },
+   {
+    "nombre": "Mantenerse en pie",
+    "ineptitud": "debilidad"
+   },
+   {
+    "nombre": "Planes destructivos",
+    "ineptitud": "estupidez"
+   },
+   {
+    "nombre": "Camaradería",
+    "ineptitud": "asocialidad"
+   }
+  ],
+  "extras": "Protecciones militares (Protección 1) y un subfusil «de confianza» (daño +1). Puedes reparar gratis ambas cosas antes de cada nueva aventura."
+ },
+ {
+  "nombre": "Iñaki",
+  "cita": "¿Tú qué presio me dise?",
+  "descripcion": "Vienes de fuera, eres un ilegal y se te nota. Eres moreno y apenas chapurreas el castellano. Sonríes, plantas tu puesto ambulante y corres como una gacela cuando llegan los pitufos, pero sabes que tarde o temprano te pillarán y, con suerte, solo te enviarán de vuelta de una patada en el culo. Pero la Causa Mutante te ofrece esperanza. Para ellos eres uno más, y hablan de un mundo que tiene mucho más sentido para ti que esta miseria donde le disparan a uno por intentar lamer las migajas.",
+  "pasta": 30,
+  "motes": [
+   "Tinatarner",
+   "Pelé",
+   "Kolacao"
+  ],
+  "lugares": "Un país centroafricano.",
+  "taras": [
+   {
+    "nombre": "Pie deforme",
+    "ineptitud": "torpeza"
+   },
+   {
+    "nombre": "Erección involuntaria debilitante",
+    "ineptitud": "debilidad"
+   },
+   {
+    "nombre": "No entiendo ni jota",
+    "ineptitud": "estupidez"
+   },
+   {
+    "nombre": "Acento incomprensible",
+    "ineptitud": "asocialidad"
+   }
+  ],
+  "flipadas": [
+   {
+    "nombre": "Salto de gacela",
+    "ineptitud": "torpeza"
+   },
+   {
+    "nombre": "Corredor de fondo",
+    "ineptitud": "debilidad"
+   },
+   {
+    "nombre": "Supervivencia urbana",
+    "ineptitud": "estupidez"
+   },
+   {
+    "nombre": "Buen rollito",
+    "ineptitud": "asocialidad"
+   }
+  ],
+  "extras": "Añades 2 puntos de puteo adicionales permanentes a tu reserva, que se recuperan al iniciar cada nueva sesión.",
+  "destacada": [
+   "torpeza",
+   "debilidad",
+   "asocialidad"
+  ]
+ },
+ {
+  "nombre": "Radical del ultranet",
+  "cita": "Estoy dentro, y lo que estoy leyendo te va a poner cachonda. ¿Cuál era mi porcentaje en esta operación, chata?",
+  "descripcion": "Hay quien te llama jáquer, ultranauta o infoxicador, poco importa el término. Sabes dónde está la información interesante y cómo moverla entre quien puede sacarle partido. Intentas aprovecharte de los datos que crees veraces y luego difundes mierda para despistar o mantener entretenidos a los que intentan controlar el cotarro. La información debería ser libre, pero mientras ellos la usen solo para su beneficio, piensas jugar a su mismo juego. Disfrutas colaborando con la Causa Mutante porque tu control de la información te convierte en alguien realmente útil. ¡Y es tan fácil tergiversar las cosas en tu propio beneficio!",
+  "pasta": 1000,
+  "motes": [
+   "Enterao",
+   "Jakerberri",
+   "Clavijas"
+  ],
+  "lugares": "Normalmente en una gran ciudad donde abunden las redes de comunicación. Cada vez son más frecuentes en los planetas del Sistema Interior.",
+  "destacada": [
+   "estupidez"
+  ],
+  "taras": [
+   {
+    "nombre": "Piernas tullidas",
+    "ineptitud": "torpeza"
+   },
+   {
+    "nombre": "Tirillas",
+    "ineptitud": "debilidad"
+   },
+   {
+    "nombre": "Paranoia",
+    "ineptitud": "estupidez"
+   },
+   {
+    "nombre": "Bicho raro",
+    "ineptitud": "asocialidad"
+   }
+  ],
+  "flipadas": [
+   {
+    "nombre": "Prótesis aerodeslizadoras",
+    "ineptitud": "torpeza"
+   },
+   {
+    "nombre": "Resistir torturas",
+    "ineptitud": "debilidad"
+   },
+   {
+    "nombre": "Jaquear sistemas",
+    "ineptitud": "estupidez"
+   },
+   {
+    "nombre": "Bulos creíbles",
+    "ineptitud": "asocialidad"
+   }
+  ],
+  "extras": "Ordenador portátil tuneado (ocupa 12 casillas de inventario, pero otorga +1 a P en chequeos de Estupidez relacionados con ordenadores) y pistola trucada (daño +1; puedes repararla gratis antes de cada nueva aventura)."
+ },
+ {
+  "nombre": "Minero insurrecto",
+  "cita": "¿Abrir brecha, dices? ¡Aparta, gañán!",
+  "descripcion": "Puteado en la mina hasta extremos inhumanos, tal vez hubieras seguido dejándote la piel allí a cambio de los cuatro chavos si al menos hubieran respetado tu trabajo, pero cuando empezaron las movidas se te hincharon las pelotas. Puede que tu mina estuviera en concurso de acreedores o que el jefe te presionara para que te largaras con un finiquito ridículo. Los del sindicato se portaron como unos moñas y no te quedó más que recurrir a militantes de la Causa. Ahora, o bien ya formas parte de Acción Mutante o eres simpatizante. ¡Y la lucha solo acaba de empezar!",
+  "pasta": 300,
+  "motes": [
+   "Mechas",
+   "Bocanegra",
+   "Renegrío"
+  ],
+  "lugares": "La mayoría de minas de la Península están cerradas o a punto de cerrar. Axturias tenía una industria minera efervescente hasta que comenzaron las prospecciones en planetas y asteroides del Sistema Interior. La principal industria minera está ahora en Chin-1RIA.",
+  "destacada": [
+   "debilidad"
+  ],
+  "taras": [
+   {
+    "nombre": "Tembleques",
+    "ineptitud": "torpeza"
+   },
+   {
+    "nombre": "Pulmones podridos",
+    "ineptitud": "debilidad"
+   },
+   {
+    "nombre": "Sordera",
+    "ineptitud": "estupidez"
+   },
+   {
+    "nombre": "Mugre perpetua",
+    "ineptitud": "asocialidad"
+   }
+  ],
+  "flipadas": [
+   {
+    "nombre": "Reptar y gatear",
+    "ineptitud": "torpeza"
+   },
+   {
+    "nombre": "Cabezadura",
+    "ineptitud": "debilidad"
+   },
+   {
+    "nombre": "Moverse a ciegas",
+    "ineptitud": "estupidez"
+   },
+   {
+    "nombre": "Levantar el ánimo",
+    "ineptitud": "asocialidad"
+   }
+  ],
+  "extras": "Herramientas para manipular explosivos (–1 a P en movidas para manipular explosivos) y un canario chivato que mejora en 2 la puntuación de tus tiradas de iniciativa."
+ },
+ {
+  "nombre": "Periodista",
+  "cita": "Puedo joderles la vida si confirmo ese soplo, pero voy a necesitar ayuda y protección de la gorda.",
+  "descripcion": "Los canales de radio y televisión legales se pueden contar con los dedos de una mano tullida, así que el control de la información por parte de los poderes fácticos es casi absoluto. Pero tú no te rindes y sueñas con el día en que la información sea libre. Tienes contactos en varias esferas, pero últimamente sientes apego por los métodos de Acción Mutante. Si hay una revolución en curso, quieres estar ahí cuando suceda.",
+  "pasta": 1000,
+  "motes": [
+   "Loislein",
+   "Carrascal",
+   "Chapas"
+  ],
+  "lugares": "Cualquiera, aunque esta profesión se estudia (y se curte) en las grandes ciudades. Dicen que los mejores periodistas están ahora en el planeta Carlsagan.",
+  "destacada": [
+   "estupidez"
+  ],
+  "taras": [
+   {
+    "nombre": "Equilibrio de mierda",
+    "ineptitud": "torpeza"
+   },
+   {
+    "nombre": "Déficit de vitaminas",
+    "ineptitud": "debilidad"
+   },
+   {
+    "nombre": "Lagunas mentales",
+    "ineptitud": "estupidez"
+   },
+   {
+    "nombre": "El tacto en el culo",
+    "ineptitud": "asocialidad"
+   }
+  ],
+  "flipadas": [
+   {
+    "nombre": "Caer de pie",
+    "ineptitud": "torpeza"
+   },
+   {
+    "nombre": "Patada en los huevos",
+    "ineptitud": "debilidad"
+   },
+   {
+    "nombre": "En tu fiesta me colé",
+    "ineptitud": "estupidez"
+   },
+   {
+    "nombre": "Cometarros",
+    "ineptitud": "asocialidad"
+   }
+  ],
+  "extras": "Añades 1 punto adicional de puteo permanente a tu reserva, que se recupera al comienzo de cada nueva sesión. Y un kit de maquillaje y ropa molona (–1 a P en chequeos de Asocialidad)."
+ },
+ {
+  "nombre": "Poli de gabardina",
+  "cita": "Mire, aquí tiene mi tarjeta, llámeme luego. Y no repita eso delante de mi compañero. Sí, el de la cara de facha.",
+  "descripcion": "Tienes el respeto de la gente y de muchos de tus compañeros, pero los jefazos (y los que les dan el aguinaldo) te tienen cruzado y esperan que alguna cagada tuya sirva de excusa para quitarte la placa o sacarte de circulación. Eso te obliga a jugar tus cartas con cuidado y a interpretar el papel de detective pasota mientras tratas de hacer lo correcto entre las sombras. Y lo correcto va a ser sumarse a la Causa Mutante y reventar el sistema desde dentro, por supuesto.",
+  "pasta": 1000,
+  "motes": [
+   "Comisaria",
+   "Murfy",
+   "Majoni"
+  ],
+  "lugares": "Los polis de gabardina suelen encontrarse casi exclusivamente en las grandes ciudades.",
+  "destacada": [
+   "estupidez"
+  ],
+  "taras": [
+   {
+    "nombre": "Mucosas resbaladizas",
+    "ineptitud": "torpeza"
+   },
+   {
+    "nombre": "Herida mal curada",
+    "ineptitud": "debilidad"
+   },
+   {
+    "nombre": "Rasgos esquizoides",
+    "ineptitud": "estupidez"
+   },
+   {
+    "nombre": "Carácter de mierda",
+    "ineptitud": "asocialidad"
+   }
+  ],
+  "flipadas": [
+   {
+    "nombre": "Sigiloso",
+    "ineptitud": "torpeza"
+   },
+   {
+    "nombre": "Rodillazo letal",
+    "ineptitud": "debilidad"
+   },
+   {
+    "nombre": "A mí no me la cuelas",
+    "ineptitud": "estupidez"
+   },
+   {
+    "nombre": "Autoridad peliculera",
+    "ineptitud": "asocialidad"
+   }
+  ],
+  "extras": "Pistola fiel (daño +1; puedes repararla gratis antes de cada nueva aventura) y 1 punto adicional de puteo permanente, que se recupera al comienzo de cada nueva sesión."
+ },
+ {
+  "nombre": "Señor Lobo (arreglador)",
+  "cita": "Eso que tú llamas problema es solo una pequeña incomodidad. Y si pagas trescientas cucas más, mañana ni te acordarás de ello.",
+  "descripcion": "Eres alguien que no existe en un mundo repleto de problemas por resolver. Te has especializado en librar al personal de todo tipo de marrones. No sueles tener demasiados escrúpulos, puede que ninguno, pero, ¡eh!, no eres un puto mercenario. De hecho, eres tú quien seleccionas a tus clientes. O eso es lo que vas diciendo por ahí. Y últimamente trabajas para Acción Mutante. Poca gente hay con marrones más gordos entre manos.",
+  "pasta": 1000,
+  "motes": [
+   "Papanoel",
+   "Fregonas",
+   "Bacalao"
+  ],
+  "lugares": "Nacen y se crían en cualquier parte, como las lagartijas, mientras haya problemas por resolver.",
+  "destacada": [
+   "estupidez"
+  ],
+  "taras": [
+   {
+    "nombre": "Cola vestigial incontrolable",
+    "ineptitud": "torpeza"
+   },
+   {
+    "nombre": "Monazo",
+    "ineptitud": "debilidad"
+   },
+   {
+    "nombre": "Compulsión absurda",
+    "ineptitud": "estupidez"
+   },
+   {
+    "nombre": "Voz ridícula",
+    "ineptitud": "asocialidad"
+   }
+  ],
+  "flipadas": [
+   {
+    "nombre": "Cuando crees que me ves, te equivocas",
+    "ineptitud": "torpeza"
+   },
+   {
+    "nombre": "Inmovilizar",
+    "ineptitud": "debilidad"
+   },
+   {
+    "nombre": "Un paso por delante",
+    "ineptitud": "estupidez"
+   },
+   {
+    "nombre": "Inalterable",
+    "ineptitud": "asocialidad"
+   }
+  ],
+  "extras": "500 ecus adicionales, que recuperas al comenzar cada nueva aventura (no están añadidos a tu pasta inicial; si te quedas este extra comenzarás con 1500 ecus), y añades 1 punto de puteo adicional permanente, que recuperas al principio de cada nueva sesión."
+ },
+ {
+  "nombre": "Trapichero/Traficante",
+  "cita": "¿Lo de siempre, amigo?",
+  "descripcion": "Vendes algunas cosas que el Estado dice que son ilegales pero que resulta que todo el mundo quiere. Sabes moverte por lugares sórdidos, hacerte ver entre los interesados y ser invisible para la poli. Te gustaría expandir el negocio, pero las leyes aprietan. La Causa Mutante promete cambios que te suenan bien, y piensas colaborar con ellos para destruir el chanchullo de los opresores hipócritas que trafican a lo grande con la misma mierda que tú mientras el Gobierno hace la vista gorda. O jugamos todos o rompemos la baraja, joder.",
+  "pasta": 1000,
+  "motes": [
+   "Virutas",
+   "Resinas",
+   "Chimos"
+  ],
+  "lugares": "En los suburbios de cualquier gran ciudad.",
+  "destacada": [
+   "asocialidad"
+  ],
+  "taras": [
+   {
+    "nombre": "Piernas asimétricas",
+    "ineptitud": "torpeza"
+   },
+   {
+    "nombre": "Tos chunga",
+    "ineptitud": "debilidad"
+   },
+   {
+    "nombre": "Olfato y gusto atrofiados",
+    "ineptitud": "estupidez"
+   },
+   {
+    "nombre": "Mocos tóxicos",
+    "ineptitud": "asocialidad"
+   }
+  ],
+  "flipadas": [
+   {
+    "nombre": "Zancadilla gitana",
+    "ineptitud": "torpeza"
+   },
+   {
+    "nombre": "Subidote",
+    "ineptitud": "debilidad"
+   },
+   {
+    "nombre": "Vender mierda a precio de oro",
+    "ineptitud": "estupidez"
+   },
+   {
+    "nombre": "Hacerte el longui",
+    "ineptitud": "asocialidad"
+   }
+  ],
+  "extras": "Navaja inseparable (daño +1; puedes repararla gratis antes de cada nueva aventura) y 1 punto de puteo adicional permanente, que recuperas al principio de cada sesión."
+ }
+]

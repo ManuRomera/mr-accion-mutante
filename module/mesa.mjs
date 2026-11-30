@@ -19,8 +19,6 @@ export function registrarAjustes() {
   reg("versionImportada", { type: String, default: "0.0.0" });
   reg("bienvenida", { type: String, default: "" });
   reg("puteoDejota", { type: Number, default: 4 });
-  reg("relojTiempo", { type: Number, default: 6 }); // 6 = Escaso (P6), 4 = Muy escaso (P4), 2 = Al límite (P2), 0 = Agotado
-  reg("factorIra", { type: Number, default: 1 }); // 1 a 5
 
   game.settings.register(ID, "asistenteAutomatico", {
     name: "Abrir asistente al crear un Pejota nuevo",
@@ -63,11 +61,7 @@ export async function cerrarSesionMesa({ finDeAventura = false } = {}) {
   if (game.user.isGM) {
     await game.settings.set(ID, "puteoDejota", calculo.puteoDejotaProximaSesion);
     for (const pj of lista) {
-      const cambios = {
-        "system.puteo.value": pj.system.puteo?.max ?? 1,
-        "system.oportunidadUps": false,
-        "system.bonoACien3d10": false
-      };
+      const cambios = { "system.puteo.value": pj.system.puteo?.max ?? 1, [`flags.${ID}.-=oportunidad`]: null };
       if (finDeAventura) {
         cambios["system.trasfondoUsado"] = {
           concepto: false,
@@ -79,6 +73,12 @@ export async function cerrarSesionMesa({ finDeAventura = false } = {}) {
         };
       }
       await pj.update(cambios);
+    }
+    if (finDeAventura) {
+      for (const c of game.actors.filter(a => a.type === "comando")) {
+        const lim = k => c.system[k].map(r => ({ ...r, usado: false }));
+        await c.update({ "system.bases": lim("bases"), "system.gentuza": lim("gentuza"), "system.objetivos": lim("objetivos") });
+      }
     }
   }
   return calculo;

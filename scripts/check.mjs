@@ -46,10 +46,13 @@ if (/(^|\}|\n)\s*(button|i|\.window-header|\*)\s*\{[^}]*font-family/i.test(css))
 }
 
 // 3. Verificar paquete de dirección
-const dirPack = JSON.parse(await fs.readFile("content/direccion-es.json", "utf8"));
-ok(
-  `Paquete content/direccion-es.json verificado (${dirPack.clocks?.length ?? 0} relojes, ${dirPack.milestones?.length ?? 0} hitos, ${dirPack.scenes?.length ?? 0} escenas)`
-);
+// Paquete de MR- Dirección: opcional (se genera aparte); si existe, tiene que ser JSON válido
+try {
+  const dirPack = JSON.parse(await fs.readFile("content/direccion-es.json", "utf8"));
+  ok(`Paquete content/direccion-es.json verificado (${dirPack.scenes?.length ?? 0} escenas)`);
+} catch (e) {
+  if (e.code !== "ENOENT") err(`content/direccion-es.json no es válido: ${e.message}`);
+}
 
 // 4. Verificar compendios _data/*.json, imágenes referenciadas y packs/*
 const RE_ID = /^[A-Za-z0-9]{16}$/;

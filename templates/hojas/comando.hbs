@@ -1,0 +1,52 @@
+<div class="am-hoja am-comando">
+  <header class="am-cabecera">
+    <div class="am-retrato" data-action="retrato" style="background:#161212"><img src="{{actor.img}}" alt="" data-retrato="{{actor.id}}" style="object-fit:contain;object-position:center"></div>
+    <div class="am-ident">
+      <span class="am-etiqueta">Nombre del comando</span>
+      <textarea class="am-nombre" name="name" rows="1" aria-label="Nombre del comando">{{actor.name}}</textarea>
+      <label><span class="am-etiqueta">Saludo secreto o contraseña</span><input class="am-linea" type="text" name="system.saludo" value="{{system.saludo}}" placeholder="Para reconoceros entre vosotros"></label>
+    </div>
+    <div class="am-contadores">
+      <div class="am-chapa"><span class="am-chapa-etq">Pasta común</span><input class="am-chapa-input" type="number" name="system.pasta" value="{{system.pasta}}" min="0" aria-label="Pasta común"><span class="am-chapa-etq">ecus</span></div>
+    </div>
+  </header>
+  <div class="am-cuerpo">
+    <div class="am-seccion">
+      <h2 class="am-banda"><i class="fa-solid fa-people-group" inert></i> Funciones del personal<span class="am-banda-extra">arrastra aquí a los pejotas</span></h2>
+      <div class="am-funciones">
+        {{#each funciones}}
+        <div class="am-funcion">
+          {{#if img}}<img src="{{img}}" alt="" data-action="abrirUuid" data-uuid="{{actorUuid}}" style="cursor:pointer">{{else}}<span></span>{{/if}}
+          <input class="am-linea" type="text" name="system.funciones.{{@index}}.nombre" value="{{nombre}}" placeholder="Pejota">
+          <input class="am-linea" type="text" name="system.funciones.{{@index}}.funcion" value="{{funcion}}" placeholder="Líder, artificiero, contable, maestro del disfraz…">
+          <button type="button" class="am-icono-boton" data-action="quitarFuncion" data-indice="{{@index}}" aria-label="Quitar"><i class="fa-solid fa-xmark" inert></i></button>
+        </div>
+        {{/each}}
+        <button type="button" class="am-boton am-mini am-claro" data-action="anadirFuncion" style="justify-self:start"><i class="fa-solid fa-plus" inert></i><span>Añadir miembro</span></button>
+      </div>
+    </div>
+    <p class="am-ayuda-movida">Las bases, la gentuza y los objetivos son rasgos de comando: valen como flipada una vez por aventura para todo el comando (si uno los tacha, nadie más los usa hasta la siguiente aventura).</p>
+    <div class="am-rasgos-comando am-seccion">
+      {{#each listas}}
+      <div>
+        <h2 class="am-banda"><i class="{{icono}}" inert></i> {{nombre}}</h2>
+        {{#each items}}
+        <div class="am-marcable {{#if usado}}am-usado{{/if}}">
+          <input class="am-casilla" type="checkbox" name="system.{{../clave}}.{{@index}}.usado" {{checked usado}} aria-label="Usado en esta aventura">
+          <input class="am-linea" type="text" name="system.{{../clave}}.{{@index}}.texto" value="{{texto}}">
+          <button type="button" class="am-icono-boton" data-action="quitarRasgo" data-lista="{{../clave}}" data-indice="{{@index}}" aria-label="Quitar"><i class="fa-solid fa-xmark" inert></i></button>
+        </div>
+        {{/each}}
+        <div class="am-marcable"><span style="width:1.15rem"></span><input class="am-linea" type="text" data-nuevo-rasgo="{{clave}}" placeholder="{{ayuda}} (Intro)"></div>
+      </div>
+      {{/each}}
+    </div>
+    <div class="am-dos-columnas">
+      <div class="am-seccion"><h2 class="am-banda"><i class="fa-solid fa-box-open" inert></i> Inventario común<span class="am-banda-extra">en la base; no cuenta espacios</span></h2>
+        <div class="am-chips">{{#each system.inventario}}<span class="am-chip">{{this}}<button type="button" class="am-icono-boton" data-action="quitarTexto" data-lista="system.inventario" data-indice="{{@index}}" aria-label="Quitar"><i class="fa-solid fa-xmark" inert></i></button></span>{{/each}}
+          <span class="am-chip-nuevo"><input class="am-linea" type="text" name="nuevo.inv" data-nuevo="system.inventario" placeholder="+ cacharro"></span></div></div>
+      <div class="am-seccion"><h2 class="am-banda"><i class="fa-solid fa-pen" inert></i> Notas</h2>
+        {{#if editable}}<prose-mirror name="system.notas" value="{{system.notas}}" toggled>{{{notas}}}</prose-mirror>{{else}}<div class="am-prosa">{{{notas}}}</div>{{/if}}</div>
+    </div>
+  </div>
+</div>

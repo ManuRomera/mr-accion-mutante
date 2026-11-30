@@ -1,0 +1,233 @@
+[
+ {
+  "nombre": "Motillo",
+  "paginaPdf": 83,
+  "pagina": 81,
+  "pasta": "500 ecus",
+  "precariedad": "6",
+  "leñazo": "2/3",
+  "estructura": "6",
+  "flipadas": "Muy manejable.",
+  "taras": "Se ahoga en las cuestas."
+ },
+ {
+  "nombre": "Moto de policía",
+  "paginaPdf": 83,
+  "pagina": 81,
+  "pasta": "20 000 ecus",
+  "precariedad": "4",
+  "leñazo": "2/5",
+  "estructura": "8",
+  "flipadas": "Minimetralleta (daño 2/4).",
+  "taras": "Pesa demasiado."
+ },
+ {
+  "nombre": "Coche viejo (Supermirafiori Turbo)",
+  "paginaPdf": 84,
+  "pagina": 82,
+  "pasta": "1500 ecus",
+  "precariedad": "6",
+  "leñazo": "2/4",
+  "estructura": "12",
+  "flipadas": "Ambientador de pino tóxico (arma arrojadiza: +1 a P de cualquier rival si se le lanza con éxito).",
+  "taras": "Solo sintoniza Radiolé (y no se puede apagar). Mierda incrustada perpetua."
+ },
+ {
+  "nombre": "Coche pijo",
+  "paginaPdf": 84,
+  "pagina": 82,
+  "pasta": "50 000 ecus",
+  "precariedad": "3",
+  "leñazo": "2/4",
+  "estructura": "10",
+  "flipadas": "Impresionante (+1 a P en chequeos de Asocialidad).",
+  "taras": "El navegador habla como una versión gangosa del coche fantástico."
+ },
+ {
+  "nombre": "Coche de policía (Seat Toledo)",
+  "paginaPdf": 84,
+  "pagina": 82,
+  "pasta": "30 000 ecus",
+  "precariedad": "4",
+  "leñazo": "2/4",
+  "estructura": "15",
+  "flipadas": "Láser aturdidor (provoca la tara temporal «Aturdido»). Foco cegador (provoca la tara temporal «Cegado»).",
+  "taras": "A veces se cala."
+ },
+ {
+  "nombre": "Camión Pegaso",
+  "paginaPdf": 85,
+  "pagina": 83,
+  "pasta": "60 000 ecus",
+  "precariedad": "5",
+  "leñazo": "3/6",
+  "estructura": "30",
+  "flipadas": "Super suspensión. Cabe de todo.",
+  "taras": "Pastillas de freno reguleras."
+ },
+ {
+  "nombre": "Excavadora",
+  "paginaPdf": 85,
+  "pagina": 83,
+  "pasta": "45 000 ecus",
+  "precariedad": "5",
+  "leñazo": "3/5",
+  "estructura": "30",
+  "flipadas": "Palazo neumático (daño 2/4)",
+  "taras": "Pastillas de freno reguleras."
+ },
+ {
+  "nombre": "Bugui (todoterreno descapotable del desierto)",
+  "paginaPdf": 85,
+  "pagina": 83,
+  "pasta": "6000 ecus",
+  "precariedad": "7",
+  "leñazo": "2/4",
+  "estructura": "9",
+  "flipadas": "Ultrasuspensión",
+  "taras": "Inestable. Cobertura mínima."
+ },
+ {
+  "nombre": "Sanxenxo Spyder",
+  "paginaPdf": 101,
+  "pagina": 99,
+  "pasta": "100 000 ecus",
+  "precariedad": "3",
+  "leñazo": "2/4",
+  "estructura": "13",
+  "flipadas": "Turbinas y reactores. Impresionante (+1 a P en chequeos de Asocialidad).",
+  "taras": "Hace un ruido de la hostia."
+ },
+ {
+  "nombre": "Las Torcuatas (moto con sidecar)",
+  "paginaPdf": 101,
+  "pagina": 99,
+  "pasta": "3000 ecus",
+  "precariedad": "5",
+  "leñazo": "2/5",
+  "estructura": "9",
+  "flipadas": "Modo kamikaze (sidecar explosivo). Minimetralleta (daño 2/4).",
+  "taras": "Más parches que un galeón pirata."
+ },
+ {
+  "nombre": "Mondongo (camionaco)",
+  "paginaPdf": 102,
+  "pagina": 100,
+  "pasta": "100 000 ecus",
+  "precariedad": "4",
+  "leñazo": "3/6",
+  "estructura": "30",
+  "flipadas": "Sala de control y espionaje (configuración 2). Modo pesadilla (configuración 3): daño +5 de cualquier leñazo.",
+  "taras": "Modo Transformer chungo (a veces se descuajaringa y se desconfigura)."
+ },
+ {
+  "nombre": "Lechera (furgón policial)",
+  "paginaPdf": 106,
+  "pagina": 104,
+  "pasta": "50 000 ecus",
+  "precariedad": "6",
+  "leñazo": "3/5",
+  "estructura": "20",
+  "flipadas": "Compartimentos secretos.",
+  "taras": "Pierde aceite."
+ },
+ {
+  "nombre": "Megacarguero Orzo-Wei",
+  "paginaPdf": 122,
+  "pagina": 120,
+  "pasta": "150 000 000 ecus",
+  "precariedad": "4",
+  "leñazo": "30/60",
+  "estructura": "350",
+  "flipadas": "Parachoques espacial imparable. Aspecto impresionante.",
+  "taras": "Leeeeeento."
+ },
+ {
+  "nombre": "Carguero frigorífico Virgen del Pilar II",
+  "paginaPdf": 122,
+  "pagina": 120,
+  "pasta": "20 000 000 de ecus",
+  "precariedad": "6",
+  "leñazo": "23/45",
+  "estructura": "150",
+  "flipadas": "Turbocompresores trucados. Bazuca de vacío (daño 15/30).",
+  "taras": "Sobrecalentamiento. Bichos en la bodega."
+ },
+ {
+  "nombre": "Carguero ligero Fitipaldi IV",
+  "paginaPdf": 123,
+  "pagina": 121,
+  "pasta": "300 000 ecus",
+  "precariedad": "7",
+  "leñazo": "13/25",
+  "estructura": "100",
+  "flipadas": "Escudo andorrano antidetección. Cañones láser baratos (daño 8/15). Remolque diésel.",
+  "taras": "De tercera mano. Juntas de vacío defectuosas. Se te pegan los pies al suelo. Los condensadores petardean."
+ },
+ {
+  "nombre": "Patrulla espacial",
+  "paginaPdf": 123,
+  "pagina": 121,
+  "pasta": "10 000 000 ecus",
+  "precariedad": "5",
+  "leñazo": "6/12",
+  "estructura": "50",
+  "flipadas": "Estructura reforzada (Protección 10). Metralleta espacial (daño 5/10).",
+  "taras": "Embrague espacial duro."
+ },
+ {
+  "nombre": "Lanzadera recreativa",
+  "paginaPdf": 124,
+  "pagina": 122,
+  "pasta": "80 000 000 ecus",
+  "precariedad": "4",
+  "leñazo": "13/25",
+  "estructura": "100",
+  "flipadas": "Diseño flipante. Última tecnología. Sirven whiskey bueno.",
+  "taras": "No está hecha para maniobras de riesgo."
+ },
+ {
+  "nombre": "Caza espacial Savoia",
+  "paginaPdf": 124,
+  "pagina": 122,
+  "pasta": "7 000 000 ecus",
+  "precariedad": "3",
+  "leñazo": "5/10",
+  "estructura": "40",
+  "flipadas": "La hostia de rápido. Muy manejable.",
+  "taras": "Le petardean los condensadores."
+ },
+ {
+  "nombre": "Galeón pirata Larra-on-2",
+  "paginaPdf": 126,
+  "pagina": 124,
+  "pasta": "500 000 ecus",
+  "precariedad": "7",
+  "leñazo": "15/30",
+  "estructura": "120",
+  "flipadas": "Turbo-boost (acorta distancias). Cañones de chatarra espacial (8/15 daño). Ganchos de tracción.",
+  "taras": "Comido por el óxido. Demasiadas reconstrucciones."
+ },
+ {
+  "nombre": "Monster truck",
+  "paginaPdf": 128,
+  "pagina": 126,
+  "pasta": "20 000 ecus",
+  "precariedad": "6",
+  "leñazo": "3/5",
+  "estructura": "25",
+  "flipadas": "Suspensiones tochas. Ruedas enormes.",
+  "taras": "Equilibrio regulero. Sucio de cojones."
+ },
+ {
+  "nombre": "Llamaja voladora RD500 (Gladiator edition)",
+  "paginaPdf": 131,
+  "pagina": 129,
+  "pasta": "20 000 ecus",
+  "precariedad": "5",
+  "leñazo": "2/4",
+  "estructura": "7",
+  "flipadas": "Volar a ras. Giros precisos.",
+  "taras": "Remendada. Humo tóxico."
+ }
+]

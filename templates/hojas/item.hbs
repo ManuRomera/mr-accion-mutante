@@ -1,0 +1,44 @@
+<div class="am-hoja am-item-hoja">
+  <header class="am-cabecera">
+    <div class="am-retrato" data-edit="img" data-action="imagen" data-tooltip="Cambiar la imagen"><img src="{{item.img}}" alt=""></div>
+    <div class="am-ident">
+      <span class="am-etiqueta">{{tipo}}</span>
+      <textarea class="am-nombre" name="name" rows="1" aria-label="Nombre">{{item.name}}</textarea>
+      {{#if system.cita}}<span class="am-cita-cab am-mano" style="color:#ffd56b">«{{system.cita}}»</span>{{/if}}
+    </div>
+  </header>
+  <div class="am-cuerpo">
+    {{#if campos.length}}
+    <div class="am-seccion am-rejilla">
+      {{#each campos}}
+      <label>
+        <span class="am-etiqueta">{{etq}}</span>
+        {{#if bool}}<input class="am-casilla" type="checkbox" name="{{nombre}}" {{checked valor}}>
+        {{else if texto}}<input class="am-linea" type="text" name="{{nombre}}" value="{{valor}}">
+        {{else if opciones}}<select class="am-select" name="{{nombre}}">{{selectOptions opciones selected=valor}}</select>
+        {{else}}<input class="am-numero" type="number" name="{{nombre}}" value="{{valor}}" min="{{min}}">{{/if}}
+      </label>
+      {{/each}}
+    </div>
+    {{/if}}
+    {{#if ejemplos}}
+    <div class="am-seccion"><h2 class="am-banda"><i class="fa-solid fa-lightbulb" inert></i> Ejemplos del manual<span class="am-banda-extra">arrastra esta idea a una ficha para elegir uno</span></h2>
+      <div class="am-ejemplos">{{#each ejemplos}}<span class="am-chip">{{this}}</span>{{/each}}</div></div>
+    {{/if}}
+    {{#if concepto}}
+    <div class="am-seccion"><h2 class="am-banda"><i class="fa-solid fa-id-card" inert></i> Del manual</h2>
+      <div class="am-rejilla">
+        <div><span class="am-etiqueta">Pasta inicial</span><span class="am-mano">{{system.pasta}} ecus</span></div>
+        <div><span class="am-etiqueta">Ineptitud destacada (la más baja)</span><span class="am-mano">{{concepto.destacada}}</span></div>
+        <div><span class="am-etiqueta">Motes</span><span class="am-mano">{{concepto.motes}}</span></div>
+      </div>
+      <p><b>Lugar de nacimiento:</b> {{system.lugares}}</p>
+      <p><b>Posibles taras:</b> {{concepto.taras}}</p>
+      <p><b>Posibles flipadas:</b> {{concepto.flipadas}}</p>
+      <p><b>Extras:</b> {{system.extras}}</p>
+    </div>
+    {{/if}}
+    <div class="am-seccion"><h2 class="am-banda"><i class="fa-solid fa-align-left" inert></i> Descripción</h2>
+      {{#if editable}}<prose-mirror name="system.descripcion" value="{{system.descripcion}}" toggled>{{{descripcion}}}</prose-mirror>{{else}}<div class="am-prosa">{{{descripcion}}}</div>{{/if}}</div>
+  </div>
+</div>

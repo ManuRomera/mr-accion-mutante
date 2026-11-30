@@ -1,0 +1,189 @@
+[
+ {
+  "categoria": "Prótesis, ciberimplantes y otros injertos",
+  "ineptitud": "torpeza",
+  "descripcion": "Llevas implantado o sujeto a tu cuerpo de manera permanente un objeto especialmente útil que puede mejorar tu agilidad o tu destreza. Deberías tener cuidado si eliges una flipada de este tipo, porque podrías quedarte sin tu cacharro en caso de que se rompa, se estropee o te lo roben. Aunque no estará apuntando en el inventario (porque forma parte de tu cuerpo), el dejota puede estimar que pierde puntos de Calidad cuando obtienes un resultado de desastre en los chequeos. No obstante, como se trata de una flipada, el dejota debería ser benévolo y permitir que reemplaces el cacharro por otro similar (entre aventura y aventura) o que te cambies esta flipada por otra en cuanto la historia permita justificarlo, aunque debería tratarse de algo similar (que supla al anterior, en cierta medida). Puede que la vieja batemuleta haya pasado a mejor vida, pero el nuevo muletarpón no suena nada mal. Por defecto, estos cacharros tienen Calidad 2. Si estamos hablando de un arma, hay que decidir si encaja mejor como flipada de Torpeza o de Debilidad. Todo lo que tenga que ver con disparar, lanzar cosas y combatir a distancia se quedaría en Torpeza, pero si hablamos de armas que golpean, rajan y sajan, debe pasar a Debilidad. Para determinar el daño puedes buscar un arma análoga en la tabla de armas (página 78) y anotar sus valores de daño parcial y total junto a la flipada. Estas armas no dan bonus al daño, su ventaja está en que al pejota le resultará más fácil acertar en sus ataques. Si el cacharro funciona a modo de vehículo (como un implante de pies rodantes o una silla de ruedas personalizada), el jugador y el dejota pueden decidir sus rasgos en base a las reglas y ejemplos de vehículos del capítulo «Reglas» (página 80).",
+  "ejemplos": [
+   "Antebrazo con pinchos",
+   "Injerto aerodeslizador",
+   "Andador con ultrasuspensión",
+   "Férula explosiva"
+  ]
+ },
+ {
+  "categoria": "Ataques especiales",
+  "ineptitud": "torpeza",
+  "descripcion": "Eres especialmente hábil con algún ataque que te permite impactar a distancia.",
+  "ejemplos": [
+   "Lapo tóxico/ácido/eléctrico/etcétera",
+   "Disparar a las piernas",
+   "Fuego de cobertura",
+   "Zancadilla gitana"
+  ]
+ },
+ {
+  "categoria": "Improvisar apaños",
+  "ineptitud": "torpeza",
+  "descripcion": "Se te da bien arreglar, remendar, modificar o destrozar ciertas cosas, aunque sea de manera precaria. Debería ser algo que tenga que ver con tu concepto o experiencia profesional, de modo que un «chispas» podría improvisar apaños eléctricos, una mercenaria podría arreglar un arma rota y un granjero, un vallado precario.",
+  "ejemplos": [
+   "Petar cerraduras y candados",
+   "Zanjar y vallar",
+   "Arreglar cacharros"
+  ]
+ },
+ {
+  "categoria": "Habilidad destacada",
+  "ineptitud": "torpeza",
+  "descripcion": "Se te da especialmente bien alguna maniobra de agilidad o destreza, pese a tu torpeza general.",
+  "ejemplos": [
+   "Trepar como un mono",
+   "Escabullirse",
+   "Vaciar bolsillos",
+   "Puntería del copón",
+   "Salto de gacela",
+   "Reptar y gatear",
+   "Caer de pie",
+   "Esconderse",
+   "Conducción de riesgo",
+   "§"
+  ]
+ },
+ {
+  "categoria": "Armas incorporadas",
+  "ineptitud": "debilidad",
+  "descripcion": "Ver la descripción anterior de prótesis, ciberimplantes y otros injertos, pero aplicado exclusivamente a un arma o ingenio que mejore la fuerza o la resistencia del pejota cuando se trate de mamporros cuerpo a cuerpo.",
+  "ejemplos": [
+   "Dedo meñique de acero",
+   "Colmillos biónicos de Drácula",
+   "Coderas rompetochas"
+  ]
+ },
+ {
+  "categoria": "Enajenaciones varias",
+  "ineptitud": "debilidad",
+  "descripcion": "A veces se te va la flapa y te creces. El efecto es breve, pero mientras dura eres capaz de dar canela de la buena y de aguantar leches que de otra forma te dejarían grogui.",
+  "ejemplos": [
+   "Subidote (cuando tomo eso)",
+   "No me calientes que me hundo"
+  ]
+ },
+ {
+  "categoria": "¿Un opresor?, ¡banzai! Maniobra efectiva",
+  "ineptitud": "debilidad",
+  "descripcion": "Sabes usar tu cuerpo para hacer más daño, eliminar obstáculos, reducir o hacer caer a los demás.",
+  "ejemplos": [
+   "De aquí no te mueves",
+   "Mordisco caníbal",
+   "Putorrodillazo del dolor"
+  ]
+ },
+ {
+  "categoria": "Resistencia asombrosa",
+  "ineptitud": "debilidad",
+  "descripcion": "Eres especialmente resistente ante ciertos elementos, fenómenos o sustancias o eres capaz de descansar en condiciones que para otros serían imposibles.",
+  "ejemplos": [
+   "Resistir el biruji/caloraco",
+   "Hígado de acero",
+   "Aguantar el sueño",
+   "Mantenerse en pie cuando todos caen",
+   "§"
+  ]
+ },
+ {
+  "categoria": "Apaños biotecnológicos",
+  "ineptitud": "estupidez",
+  "descripcion": "Has sufrido alguna intervención, más o menos consentida, que te dota de cierta habilidad o mejora intelectual o sensorial. No se trata de algo discreto y cómodo, por lo general son injertos gordos y molestos.",
+  "ejemplos": [
+   "Placa de memoria ampliada",
+   "Lupas de aumento",
+   "Ojo con rayos X",
+   "Procesador matemático"
+  ]
+ },
+ {
+  "categoria": "Sabes un huevo de algo en concreto",
+  "ineptitud": "estupidez",
+  "descripcion": "Sea porque has estudiado sobre ello o por la experiencia que puedas tener, eres una máquina en cierto tema.",
+  "ejemplos": [
+   "Instrucciones y diagramas",
+   "Contratos y convenios",
+   "Moverse por los suburbios",
+   "Hacer las cuentas",
+   "Diseñar cacharros electrónicos",
+   "Planes destructivos",
+   "Jaquear sistemas",
+   "Rutas y mapas",
+   "Supervivencia urbana"
+  ]
+ },
+ {
+  "categoria": "Concentración",
+  "ineptitud": "estupidez",
+  "descripcion": "Sabes concentrarte en alguna cosa que resulta muy útil. Gracias a esa gran capacidad de atención, puedes obtener información privilegiada o más completa, anticiparte o descubrir detalles que para otros pasan inadvertidos.",
+  "ejemplos": [
+   "Lenguaje no verbal",
+   "Seguir rastros",
+   "Calibrar el peligro",
+   "Moverse a ciegas",
+   "¡No me la cuelas!",
+   "Un paso por delante",
+   "§"
+  ]
+ },
+ {
+  "categoria": "Talento artístico",
+  "ineptitud": "asocialidad",
+  "descripcion": "Cualquiera que tenga una mínima sensibilidad en este mundo ranciapocalíptico destaca como un eructo en una ópera. Aunque algunos se reirán de ti, lo cierto es que tu talento puede ser útil en ciertas ocasiones.",
+  "ejemplos": [
+   "No me toques las palmas, que me conozco",
+   "La poeta del barrio",
+   "Dancing queen",
+   "Estilazo",
+   "Mortadelo (improvisar disfraces)"
+  ]
+ },
+ {
+  "categoria": "Personalidad tolerable",
+  "ineptitud": "asocialidad",
+  "descripcion": "Tienes cierto rasgo de personalidad que te hace más agradable o interesante para los demás en ciertas ocasiones.",
+  "ejemplos": [
+   "Seria pero maja",
+   "Buen rollito",
+   "Ánimo, tron",
+   "Cara de bueno"
+  ]
+ },
+ {
+  "categoria": "Afinidad",
+  "ineptitud": "asocialidad",
+  "descripcion": "Hay ciertos tipos de personas o criaturas con las que te llevas bien de manera natural. Puede que tenga que ver con tu profesión o que sea una afinidad natural e inexplicable, pero funciona.",
+  "ejemplos": [
+   "Los bichos te adoran",
+   "Haces gracia a los niños",
+   "Colega de los jevis"
+  ]
+ },
+ {
+  "categoria": "Malote",
+  "ineptitud": "asocialidad",
+  "descripcion": "Tienes facilidad para acojonar a los demás o parecer más duro de lo que en realidad eres.",
+  "ejemplos": [
+   "Crujir con la mirada",
+   "Autoridad peliculera",
+   "Inalterable"
+  ]
+ },
+ {
+  "categoria": "Camelar",
+  "ineptitud": "asocialidad",
+  "descripcion": "Se te da bien engañar a la gente o llevarla a tu terreno.",
+  "ejemplos": [
+   "Palabros técnicos",
+   "Bulos creíbles",
+   "Cometarros",
+   "Hacerte el longui",
+   "Vender mierda a precio de oro",
+   "Indignar y revolucionar"
+  ]
+ }
+]

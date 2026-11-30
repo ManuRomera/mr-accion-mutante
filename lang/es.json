@@ -1,18 +1,18 @@
 {
   "TYPES": {
     "Actor": {
-      "pejota": "Pejota (Mutante)",
-      "penejota": "Penejota / Grupo / Bicho",
-      "comando": "Comando de Acción Mutante",
-      "vehiculo": "Vehículo / Nave Espacial"
+      "pejota": "Pejota",
+      "penejota": "Penejota",
+      "comando": "Comando",
+      "vehiculo": "Vehículo o nave"
     },
     "Item": {
       "arma": "Arma",
       "explosivo": "Explosivo",
-      "armadura": "Armadura / Protección",
-      "equipo": "Útil / Herramienta",
+      "armadura": "Protección",
+      "equipo": "Útil o herramienta",
       "municion": "Munición",
-      "droga": "Droga / Estimulante",
+      "droga": "Droga",
       "flipada": "Flipada",
       "tara": "Tara",
       "concepto": "Concepto"

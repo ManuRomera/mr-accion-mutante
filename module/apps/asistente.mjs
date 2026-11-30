@@ -1,237 +1,148 @@
 /**
- * Asistente Ranciapocalíptico de Creación de Pejotas paso a paso (Capítulo 1, págs. 10–20).
+ * Creador de pejotas, siguiendo el capítulo 2 del manual: concepto, trasfondo, 200 puntos de ineptitudes,
+ * una tara permanente, una flipada por ineptitud y lo que da el concepto (pasta, extras, puteo).
  */
 import { ApplicationV2, esc } from "../compat.mjs";
 import { ConMemoria } from "../memoria.mjs";
-import { CONCEPTOS, INEPTITUDES, ORDEN_INEPTITUDES, EXTRAS_INICIALES } from "../datos.mjs";
+import { CONCEPTOS, TARAS, FLIPADAS, INEPTITUDES, ORDEN_INEPTITUDES } from "../datos.mjs";
+
+const PASOS = ["Concepto", "Trasfondo", "Ineptitudes", "Tara", "Flipadas", "Listo"];
 
 export class AsistentePejota extends ConMemoria(ApplicationV2) {
+  static MEMORIA = "asistente";
   static DEFAULT_OPTIONS = {
-    classes: ["mr-accion-mutante", "am-hoja", "am-asistente"],
-    position: { width: 680, height: 740 },
-    window: { title: "Creador Ranciapocalíptico de Pejotas", resizable: true, icon: "fa-solid fa-wand-magic-sparkles" }
+    classes: ["mr-accion-mutante", "am-asistente"],
+    position: { width: 820, height: 760 },
+    window: { title: "Creador de pejotas", resizable: true, icon: "fa-solid fa-wand-magic-sparkles" },
+    actions: { paso: AsistentePejota.#paso, concepto: AsistentePejota.#concepto, idea: AsistentePejota.#idea, crear: AsistentePejota.#crear }
   };
 
-  constructor(actor, options = {}) {
-    super({ ...options, memoria: `asistente.${actor?.id ?? "nuevo"}` });
-    this.actor = actor;
-    const c0 = CONCEPTOS[0];
-    this.estado = {
-      conceptoClave: c0.clave,
-      nombre: actor?.name || c0.motes[0],
-      mote: actor?.system?.mote || c0.motes[0],
-      lugarNacimiento: c0.lugares[0],
-      residencia: "Neobilbao",
-      quieresCargarte: "A los pijos de los Orujo y los Gordobil",
-      jugariasPellejo: "Por mis colegas del comando y un bocata de panceta",
-      cita: c0.cita,
-      ineptitudes: { torpeza: 50, debilidad: 50, estupidez: 50, asocialidad: 50 },
-      flipadas: {
-        torpeza: c0.flipadasSugeridas.torpeza[0],
-        debilidad: c0.flipadasSugeridas.debilidad[0],
-        estupidez: c0.flipadasSugeridas.estupidez[0],
-        asocialidad: c0.flipadasSugeridas.asocialidad[0]
-      },
-      tara1: c0.tarasSugeridas[0] || "Tuerto",
-      tara2: c0.tarasSugeridas[1] || "Bocachancla",
-      extra1: "salud-extra",
-      extra2: "puteo-extra",
-      ineptitudReducir: c0.ineptitudDestacada
+  static abrir(actor) { return new AsistentePejota({ actor }).render({ force: true }); }
+
+  constructor(opciones = {}) {
+    super(opciones);
+    this.actor = opciones.actor ?? null;
+    const s = this.actor?.system;
+    this.datos = {
+      paso: 0, concepto: s?.concepto ?? "", nombre: this.actor?.name ?? "", mote: s?.mote ?? "", cita: s?.cita ?? "",
+      lugarNacimiento: s?.lugarNacimiento ?? "", residencia: s?.residencia ?? "", quieresCargarte: s?.quieresCargarte ?? "", jugariasPellejo: s?.jugariasPellejo ?? "",
+      ineptitudes: s ? { ...s.ineptitudes } : { torpeza: 50, debilidad: 50, estupidez: 50, asocialidad: 50 },
+      tara: "", taraInep: "", flipadas: { torpeza: "", debilidad: "", estupidez: "", asocialidad: "" }
     };
   }
 
-  static abrir(actor) {
-    return new AsistentePejota(actor).render({ force: true });
-  }
-
-  get conceptoActual() {
-    return CONCEPTOS.find(c => c.clave === this.estado.conceptoClave) ?? CONCEPTOS[0];
-  }
+  get concepto() { return CONCEPTOS.find(c => c.nombre === this.datos.concepto) ?? null; }
 
   async _renderHTML() {
-    const e = this.estado;
-    const c = this.conceptoActual;
-    const sumaInep = ORDEN_INEPTITUDES.reduce((acc, k) => acc + (Number(e.ineptitudes[k]) || 0), 0);
-    const restantes = 200 - sumaInep;
-
-    const opcionesConcepto = CONCEPTOS.map(x =>
-      `<option value="${x.clave}" ${x.clave === e.conceptoClave ? "selected" : ""}>${esc(x.nombre)} (Pasta base: ${x.pastaInicial} ecus · Destaca: ${INEPTITUDES[x.ineptitudDestacada].nombre})</option>`
-    ).join("");
-
-    const filasIneptitud = ORDEN_INEPTITUDES.map(k => {
-      const info = INEPTITUDES[k];
-      const destacada = c.ineptitudDestacada === k;
-      return `<div class="am-asist-inep ${destacada ? "destacada" : ""}">
-        <label>
-          <span><i class="${info.icono}" inert></i> <b>${info.nombre}</b> ${destacada ? `<small class="am-tag-dano">Sugerida por concepto</small>` : ""}</span>
-          <input type="number" data-campo-inep="${k}" value="${e.ineptitudes[k]}" min="15" max="85" step="5"> %
-        </label>
-        <label class="am-campo">
-          <span>Flipada inicial de ${info.nombre}</span>
-          <input type="text" data-campo-flipada="${k}" value="${esc(e.flipadas[k])}">
-        </label>
+    const d = this.datos, c = this.concepto, paso = d.paso;
+    const nav = `<nav class="am-pestanas">${PASOS.map((p, i) => `<a data-action="paso" data-ir="${i}" class="${i === paso ? "active" : ""}"><b class="am-titular">${i + 1}</b> ${p}</a>`).join("")}</nav>`;
+    let cuerpo = "";
+    if (paso === 0) {
+      cuerpo = `<p class="am-ayuda-movida">El concepto resume en una frase a qué se dedica tu pejota. Puedes inventarte otro: escríbelo en el paso siguiente.</p>
+      <div class="am-rejilla" style="grid-template-columns:repeat(auto-fill,minmax(11rem,1fr))">${CONCEPTOS.map(x => `<button type="button" class="am-opcion" data-action="concepto" data-nombre="${esc(x.nombre)}" style="${x.nombre === d.concepto ? "background:var(--am-negro);color:#fff" : ""}">
+        <b>${esc(x.nombre)}</b><small>${x.pasta} ecus · ${x.destacada.map(k => INEPTITUDES[k].nombre).join(" o ") || "a elegir"}</small></button>`).join("")}</div>
+      ${c ? `<div class="am-seccion" style="margin-top:.8rem"><h2 class="am-banda">${esc(c.nombre)}</h2><p class="am-mano">«${esc(c.cita)}»</p><p>${esc(c.descripcion)}</p>
+        <p><b>Motes:</b> ${esc(c.motes.join(", "))} · <b>Lugar de nacimiento:</b> ${esc(c.lugares)}</p><p><b>Extras:</b> ${esc(c.extras)}</p></div>` : ""}`;
+    } else if (paso === 1) {
+      const campo = (k, etq, ayuda) => `<label><span class="am-etiqueta">${etq}</span><input class="am-linea" type="text" name="${k}" value="${esc(d[k])}" placeholder="${esc(ayuda)}"></label>`;
+      cuerpo = `<div class="am-campos">${campo("nombre", "Nombre", "Como le conoce su madre")}${campo("mote", "Mote", c?.motes.join(", ") ?? "")}${campo("concepto", "Concepto", "Uno de los del manual o uno propio")}</div>
+        ${campo("cita", "Cita", c?.cita ?? "Una frase que lo defina")}
+        <div class="am-campos">${campo("lugarNacimiento", "Lugar de nacimiento", c?.lugares ?? "")}${campo("residencia", "Residencia habitual", "")}</div>
+        <div class="am-campos">${campo("quieresCargarte", "¿A quién quieres cargarte?", "Un opresor, una corporación…")}${campo("jugariasPellejo", "¿Por quién te jugarías el pellejo?", "")}</div>
+        <p class="am-ayuda-movida">Estos rasgos de trasfondo valen como flipada una vez por aventura si la ficción lo justifica.</p>`;
+    } else if (paso === 2) {
+      const total = ORDEN_INEPTITUDES.reduce((n, k) => n + Number(d.ineptitudes[k]), 0);
+      cuerpo = `<p class="am-ayuda-movida">Reparte <b>200 puntos</b> entre las cuatro ineptitudes. Lo normal es entre 30 y 70 %: cuanto más alto, más inepto. La ineptitud destacada del concepto es la más baja.${c?.destacada.length ? ` Para ${esc(c.nombre)}: <b>${c.destacada.map(k => INEPTITUDES[k].nombre).join(" o ")}</b>.` : ""}</p>
+        <div class="am-ineptitudes">${ORDEN_INEPTITUDES.map(k => `<div class="am-inep" style="grid-template-columns:9rem 5rem minmax(0,1fr)">
+          <div><b class="am-titular" style="font-size:1.1rem">${INEPTITUDES[k].nombre}</b><br><small>${INEPTITUDES[k].descripcion}</small></div>
+          <div class="am-inep-valor"><input type="number" name="inep.${k}" value="${d.ineptitudes[k]}" min="1" max="100"><small>%</small></div>
+          <input type="range" name="rango.${k}" value="${d.ineptitudes[k]}" min="1" max="100" style="align-self:center;accent-color:#b3191f"></div>`).join("")}</div>
+        <div class="am-resumen-p" style="margin-top:.6rem"><span class="am-gordo">${total}</span><span class="am-desglose">${total === 200 ? "Reparto perfecto." : total > 200 ? `Te sobran ${total - 200} puntos.` : `Te faltan ${200 - total} puntos.`}</span></div>`;
+    } else if (paso === 3) {
+      const peor = ORDEN_INEPTITUDES.reduce((a, k) => (d.ineptitudes[k] > d.ineptitudes[a] ? k : a), "torpeza");
+      const sug = c ? c.taras.map(t => `<button type="button" class="am-chip" data-action="idea" data-tipo="tara" data-texto="${esc(t.nombre)}" data-inep="${t.ineptitud}">${esc(t.nombre)} <small>(${INEPTITUDES[t.ineptitud].corto})</small></button>`).join("") : "";
+      cuerpo = `<p class="am-ayuda-movida">Una tara permanente: lo habitual es que vaya con tu ineptitud más alta (${INEPTITUDES[peor].nombre}), pero vale cualquiera que encaje. Los demás pueden marcártela pagando puteo para joderte una tirada.</p>
+        <div class="am-campos"><label><span class="am-etiqueta">Tu tara</span><input class="am-linea" type="text" name="tara" value="${esc(d.tara)}" placeholder="Escríbela o elige abajo"></label>
+          <label><span class="am-etiqueta">Junto a</span><select class="am-select" name="taraInep">${ORDEN_INEPTITUDES.map(k => `<option value="${k}" ${(d.taraInep || peor) === k ? "selected" : ""}>${INEPTITUDES[k].nombre}</option>`).join("")}</select></label></div>
+        ${sug ? `<h2 class="am-subtitulo">Las de ${esc(c.nombre)}</h2><div class="am-chips">${sug}</div>` : ""}
+        <h2 class="am-subtitulo">Ideas del manual</h2>${ORDEN_INEPTITUDES.map(k => `<p><b>${INEPTITUDES[k].nombre}:</b> ${TARAS.filter(t => t.ineptitud === k).map(t => `<span data-tooltip="${esc(t.descripcion)}">${esc(t.categoria)}</span> (${t.ejemplos.map(e => `<a data-action="idea" data-tipo="tara" data-texto="${esc(e)}" data-inep="${k}">${esc(e)}</a>`).join(", ")})`).join(" · ")}</p>`).join("")}`;
+    } else if (paso === 4) {
+      cuerpo = `<p class="am-ayuda-movida">Una flipada por ineptitud: algo que se le da especialmente bien. Ni tan genérica que valga para todo ni tan concreta que no salga nunca. Si no se te ocurre, déjala en blanco y la decides en la primera sesión.</p>
+        <div class="am-ineptitudes">${ORDEN_INEPTITUDES.map(k => {
+          const del = c?.flipadas.filter(f => f.ineptitud === k).map(f => `<button type="button" class="am-chip" data-action="idea" data-tipo="flipada" data-inep="${k}" data-texto="${esc(f.nombre)}">${esc(f.nombre)}</button>`).join("") ?? "";
+          const ideas = FLIPADAS.filter(f => f.ineptitud === k).map(f => f.ejemplos.slice(0, 3).map(e => `<a data-action="idea" data-tipo="flipada" data-inep="${k}" data-texto="${esc(e)}">${esc(e)}</a>`).join(", ")).join(" · ");
+          return `<div class="am-inep" style="grid-template-columns:9rem minmax(0,1fr)"><b class="am-titular" style="font-size:1.05rem">${INEPTITUDES[k].nombre}</b>
+            <div><input class="am-linea" type="text" name="flip.${k}" value="${esc(d.flipadas[k])}" placeholder="Su flipada de ${INEPTITUDES[k].nombre.toLowerCase()}">
+            <div class="am-chips" style="margin-top:.3rem">${del}</div><small>${ideas}</small></div></div>`;
+        }).join("")}</div>`;
+    } else {
+      const puteoExtra = Number(c?.extras.match(/(\d+) puntos? de puteo/)?.[1] ?? (c?.extras.includes("1 punto de puteo") ? 1 : 0)) || 0;
+      cuerpo = `<div class="am-seccion"><h2 class="am-banda">${esc(d.nombre || "Pejota sin nombre")}${d.mote ? ` «${esc(d.mote)}»` : ""}</h2>
+        <p><b>Concepto:</b> ${esc(d.concepto || "—")} · <b>Pasta:</b> ${c?.pasta ?? 0} ecus · <b>Puteo:</b> ${1 + puteoExtra} · <b>Salud:</b> 5 leves, 4 graves, 3 críticas</p>
+        <p>${ORDEN_INEPTITUDES.map(k => `<b>${INEPTITUDES[k].nombre}</b> ${d.ineptitudes[k]} % (${esc(d.flipadas[k] || "sin flipada")})`).join(" · ")}</p>
+        <p><b>Tara permanente:</b> ${esc(d.tara || "—")}</p>
+        ${c ? `<p><b>Extras del concepto (gratis):</b> ${esc(c.extras)}</p><p class="am-ayuda-movida">Los extras que añaden Salud o puteo hay que aplicarlos a mano en la ficha si no salen aquí. Antes de la primera sesión puedes comprar equipo con tu pasta: arrástralo desde el compendio «Equipo y arsenal».</p>` : ""}
       </div>`;
-    }).join("");
-
-    const opcionesExtras = EXTRAS_INICIALES.map(ex =>
-      `<option value="${ex.clave}">${esc(ex.nombre)} — ${esc(ex.descripcion)}</option>`
-    ).join("");
-
-    return `<div class="am-ficha-contenedor am-asistente-cuerpo">
-      <div class="am-subbloque">
-        <h3>1 · Elige tu Concepto de Engendro (18 Conceptos del Manual)</h3>
-        <div class="am-grid-2">
-          <label class="am-campo">
-            <span>Concepto oficial</span>
-            <select data-accion="cambiar-concepto">${opcionesConcepto}</select>
-          </label>
-          <div style="display:flex;align-items:flex-end">
-            <button type="button" class="am-btn am-btn-secundario" data-accion="rellenar-sugerencias" style="width:100%">
-              <i class="fa-solid fa-dice" inert></i> Cargar sugerencias del concepto
-            </button>
-          </div>
-        </div>
-        <div class="am-grid-3" style="margin-top:6px">
-          <label class="am-campo"><span>Nombre</span><input type="text" data-campo="nombre" value="${esc(e.nombre)}"></label>
-          <label class="am-campo"><span>Mote</span><input type="text" data-campo="mote" value="${esc(e.mote)}"></label>
-          <label class="am-campo"><span>Lugar de nacimiento</span><input type="text" data-campo="lugarNacimiento" value="${esc(e.lugarNacimiento)}"></label>
-        </div>
-        <div class="am-grid-2" style="margin-top:6px">
-          <label class="am-campo"><span>¿A quién quieres cargarte?</span><input type="text" data-campo="quieresCargarte" value="${esc(e.quieresCargarte)}"></label>
-          <label class="am-campo"><span>¿Por quién te jugarías el pellejo?</span><input type="text" data-campo="jugariasPellejo" value="${esc(e.jugariasPellejo)}"></label>
-        </div>
-        <label class="am-campo" style="margin-top:6px"><span>Cita célebre</span><input type="text" data-campo="cita" value="${esc(e.cita)}"></label>
-      </div>
-
-      <div class="am-subbloque">
-        <div class="am-titulo-bloque-flex">
-          <h3>2 · Reparte 200 puntos porcentuales en Ineptitudes y elige 4 Flipadas</h3>
-          <span class="am-pildora ${restantes === 0 ? "am-pildora-exito" : "am-pildora-peligro"}">
-            Suma: ${sumaInep} / 200 % (${restantes === 0 ? "¡Clavao!" : `Faltan ${restantes} %`})
-          </span>
-        </div>
-        <div class="am-grid-2">${filasIneptitud}</div>
-      </div>
-
-      <div class="am-subbloque">
-        <h3>3 · Taras Permanentes (1 o 2) y 2 Extras Iniciales (pág. 19)</h3>
-        <div class="am-grid-2">
-          <label class="am-campo"><span>Tara permanente 1</span><input type="text" data-campo="tara1" value="${esc(e.tara1)}"></label>
-          <label class="am-campo"><span>Tara permanente 2 (opcional)</span><input type="text" data-campo="tara2" value="${esc(e.tara2)}"></label>
-        </div>
-        <div class="am-grid-2" style="margin-top:6px">
-          <label class="am-campo"><span>Extra inicial 1</span><select data-campo="extra1">${opcionesExtras}</select></label>
-          <label class="am-campo"><span>Extra inicial 2</span><select data-campo="extra2">${opcionesExtras}</select></label>
-        </div>
-      </div>
-
-      <div class="am-acciones-pie">
-        <button type="button" class="am-btn am-btn-primario" data-accion="aplicar-creacion">
-          <i class="fa-solid fa-skull-crossbones" inert></i> ¡Aplicar al Pejota (${c.pastaInicial} ecus base)!
-        </button>
-      </div>
-    </div>`;
+    }
+    const pie = `<div class="am-pie"><span class="am-pie-info">Paso ${paso + 1} de ${PASOS.length}</span>
+      ${paso > 0 ? `<button type="button" class="am-boton am-claro" data-action="paso" data-ir="${paso - 1}"><i class="fa-solid fa-arrow-left" inert></i><span>Atrás</span></button>` : ""}
+      ${paso < PASOS.length - 1 ? `<button type="button" class="am-boton am-rojo" data-action="paso" data-ir="${paso + 1}"><span>Siguiente</span><i class="fa-solid fa-arrow-right" inert></i></button>`
+        : `<button type="button" class="am-boton am-rojo" data-action="crear"><i class="fa-solid fa-check" inert></i><span>${this.actor ? "Volcar en la ficha" : "Crear el pejota"}</span></button>`}</div>`;
+    return `<div style="display:flex;flex-direction:column;min-height:100%">${nav}<div class="am-dialogo-cuerpo" style="flex:1">${cuerpo}</div>${pie}</div>`;
   }
 
   _replaceHTML(html, contenido) {
     contenido.innerHTML = html;
-    const e = this.estado;
-    contenido.querySelector('[data-campo="extra1"]').value = e.extra1;
-    contenido.querySelector('[data-campo="extra2"]').value = e.extra2;
-
-    contenido.querySelectorAll("[data-campo]").forEach(el => {
-      el.addEventListener("change", () => { e[el.dataset.campo] = el.value; });
-    });
-
-    contenido.querySelectorAll("[data-campo-inep]").forEach(el => {
-      el.addEventListener("change", () => {
-        e.ineptitudes[el.dataset.campoInep] = Number(el.value) || 50;
-        this.render();
-      });
-    });
-
-    contenido.querySelectorAll("[data-campo-flipada]").forEach(el => {
-      el.addEventListener("change", () => { e.flipadas[el.dataset.campoFlipada] = el.value; });
-    });
-
-    contenido.querySelector('[data-accion="cambiar-concepto"]')?.addEventListener("change", ev => {
-      e.conceptoClave = ev.target.value;
-      this.#cargarSugerenciasConcepto();
-      this.render();
-    });
-
-    contenido.querySelector('[data-accion="rellenar-sugerencias"]')?.addEventListener("click", () => {
-      this.#cargarSugerenciasConcepto();
-      this.render();
-    });
-
-    contenido.querySelector('[data-accion="aplicar-creacion"]')?.addEventListener("click", () => this.#guardarEnActor());
+    contenido.addEventListener("input", ev => this.#leer(ev.target));
   }
 
-  #cargarSugerenciasConcepto() {
-    const c = this.conceptoActual;
-    const e = this.estado;
-    e.mote = c.motes[Math.floor(Math.random() * c.motes.length)];
-    e.lugarNacimiento = c.lugares[Math.floor(Math.random() * c.lugares.length)];
-    e.cita = c.cita;
-    e.tara1 = c.tarasSugeridas[0] ?? "Tuerto";
-    e.tara2 = c.tarasSugeridas[1] ?? "";
-    for (const k of ORDEN_INEPTITUDES) {
-      e.flipadas[k] = c.flipadasSugeridas[k]?.[0] ?? "";
-      e.ineptitudes[k] = k === c.ineptitudDestacada ? 65 : 45;
-    }
+  #leer(el) {
+    const d = this.datos, n = el.name;
+    if (!n) return;
+    if (n.startsWith("inep.") || n.startsWith("rango.")) {
+      const k = n.split(".")[1];
+      d.ineptitudes[k] = Math.max(1, Math.min(100, Number(el.value) || 1));
+      const par = this.element.querySelector(`[name="${n.startsWith("inep.") ? "rango" : "inep"}.${k}"]`);
+      if (par) par.value = d.ineptitudes[k];
+      const total = ORDEN_INEPTITUDES.reduce((s, x) => s + Number(d.ineptitudes[x]), 0);
+      const g = this.element.querySelector(".am-gordo"), t = this.element.querySelector(".am-resumen-p .am-desglose");
+      if (g) g.textContent = total;
+      if (t) t.textContent = total === 200 ? "Reparto perfecto." : total > 200 ? `Te sobran ${total - 200} puntos.` : `Te faltan ${200 - total} puntos.`;
+    } else if (n.startsWith("flip.")) d.flipadas[n.split(".")[1]] = el.value;
+    else d[n] = el.value;
   }
 
-  async #guardarEnActor() {
-    if (!this.actor) return;
-    const e = this.estado;
-    const c = this.conceptoActual;
-    const inep = { ...e.ineptitudes };
-    let pasta = c.pastaInicial;
-    let puteoMax = 1;
-    let graveMax = 4;
-    let criticoMax = 3;
-    const extrasElegidos = [e.extra1, e.extra2];
+  static #paso(event, b) { this.datos.paso = Number(b.dataset.ir); this.render(); }
 
-    for (const ex of extrasElegidos) {
-      if (ex === "reducir-ineptitud") inep[c.ineptitudDestacada] = Math.max(10, inep[c.ineptitudDestacada] - 5);
-      if (ex === "puteo-extra") puteoMax += 1;
-      if (ex === "mucha-pasta") pasta += 5000;
-      if (ex === "salud-extra") {
-        if (graveMax === 4) graveMax = 5;
-        else criticoMax = 4;
-      }
-    }
+  static #concepto(event, b) {
+    const c = CONCEPTOS.find(x => x.nombre === b.dataset.nombre);
+    this.datos.concepto = c.nombre;
+    if (!this.datos.cita) this.datos.cita = c.cita;
+    this.render();
+  }
 
-    const tarasPerm = [e.tara1.trim(), e.tara2.trim()].filter(Boolean);
-    const nombresExtras = extrasElegidos.map(cl => EXTRAS_INICIALES.find(x => x.clave === cl)?.nombre ?? cl);
+  static #idea(event, b) {
+    if (b.dataset.tipo === "tara") { this.datos.tara = b.dataset.texto; this.datos.taraInep = b.dataset.inep; }
+    else this.datos.flipadas[b.dataset.inep] = b.dataset.texto;
+    this.render();
+  }
 
-    await this.actor.update({
-      name: e.nombre.trim() || this.actor.name,
-      "system.mote": e.mote.trim(),
-      "system.concepto": c.nombre,
-      "system.cita": e.cita.trim(),
-      "system.lugarNacimiento": e.lugarNacimiento.trim(),
-      "system.residencia": e.residencia.trim(),
-      "system.quieresCargarte": e.quieresCargarte.trim(),
-      "system.jugariasPellejo": e.jugariasPellejo.trim(),
-      "system.ineptitudes": inep,
-      "system.flipadas": {
-        torpeza: [e.flipadas.torpeza].filter(Boolean),
-        debilidad: [e.flipadas.debilidad].filter(Boolean),
-        estupidez: [e.flipadas.estupidez].filter(Boolean),
-        asocialidad: [e.flipadas.asocialidad].filter(Boolean)
-      },
-      "system.tarasPermanentes": tarasPerm,
-      "system.pasta": pasta,
-      "system.puteo.value": puteoMax,
-      "system.puteo.max": puteoMax,
-      "system.salud.grave.max": graveMax,
-      "system.salud.critico.max": criticoMax,
-      "system.extras": nombresExtras
-    });
-
-    ui.notifications.info(`¡Pejota «${this.actor.name}» (${c.nombre}) creado y listo para sembrar el caos!`);
-    await this.close();
+  static async #crear() {
+    const d = this.datos, c = this.concepto;
+    const total = ORDEN_INEPTITUDES.reduce((s, k) => s + Number(d.ineptitudes[k]), 0);
+    if (total !== 200 && !(await foundry.applications.api.DialogV2.confirm({ window: { title: "Reparto" }, content: `<p>Las ineptitudes suman ${total}, no 200. ¿Crear igualmente?</p>`, rejectClose: false }))) return;
+    const puteoExtra = Number(c?.extras.match(/(\d+) puntos? de puteo/)?.[1] ?? (c?.extras.includes("1 punto de puteo") ? 1 : 0)) || 0;
+    const taraInep = d.taraInep || ORDEN_INEPTITUDES.reduce((a, k) => (d.ineptitudes[k] > d.ineptitudes[a] ? k : a), "torpeza");
+    const system = {
+      mote: d.mote, concepto: d.concepto, cita: d.cita, lugarNacimiento: d.lugarNacimiento, residencia: d.residencia,
+      quieresCargarte: d.quieresCargarte, jugariasPellejo: d.jugariasPellejo, ineptitudes: d.ineptitudes,
+      flipadas: Object.fromEntries(ORDEN_INEPTITUDES.map(k => [k, d.flipadas[k] ? [d.flipadas[k]] : []])),
+      taras: Object.fromEntries(ORDEN_INEPTITUDES.map(k => [k, k === taraInep && d.tara ? [d.tara] : []])),
+      puteo: { value: 1 + puteoExtra, max: 1 + puteoExtra }, pasta: c?.pasta ?? 0, extras: c?.extras ?? ""
+    };
+    const nombre = d.nombre || d.mote || "Pejota sin nombre";
+    if (this.actor) await this.actor.update({ name: nombre, system });
+    else (await Actor.create({ name: nombre, type: "pejota", system }))?.sheet.render(true);
+    this.close();
   }
 }

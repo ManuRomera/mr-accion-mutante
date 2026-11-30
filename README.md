@@ -1,128 +1,70 @@
 <p align="center">
-  <img src="docs/img/banner.webp" alt="MR- Acción Mutante: Sistema y Campaña Ranciapocalíptica para Foundry VTT" width="100%">
+  <img src="docs/img/banner.webp" alt="MR- Acción Mutante · sistema para Foundry VTT" width="100%">
 </p>
 
 <p align="center">
   <a href="https://github.com/ManuRomera"><img alt="Manu Romera · Digital RPG Design" src="https://raw.githubusercontent.com/ManuRomera/ManuRomera/main/badges/mr-firma.svg" height="28"></a>
-  <a href="https://github.com/ManuRomera/mr-accion-mutante/releases/latest"><img alt="Versión" src="https://img.shields.io/github/v/release/ManuRomera/mr-accion-mutante?style=for-the-badge&color=c41e24&label=release"></a>
-  <img alt="Foundry VTT v13 | v14" src="https://img.shields.io/badge/Foundry%20VTT-v13%20%7C%20v14-57d8c8?style=for-the-badge">
-  <a href="https://github.com/ManuRomera/mr-accion-mutante/releases"><img alt="Descargas" src="https://raw.githubusercontent.com/ManuRomera/ManuRomera/main/badges/descargas/mr-accion-mutante.svg"></a>
-  <img alt="Nosolorol" src="https://img.shields.io/badge/Acci%C3%B3n%20Mutante-Nosolorol-111111?style=for-the-badge">
+  <img alt="Foundry VTT v13" src="https://img.shields.io/badge/Foundry%20VTT-v13-b3191f?style=for-the-badge">
+  <img alt="Acción Mutante · Nosolorol" src="https://img.shields.io/badge/Acci%C3%B3n%20Mutante-Nosolorol-161212?style=for-the-badge">
   <img alt="Idioma" src="https://img.shields.io/badge/idioma-castellano-750000?style=for-the-badge">
-  <a href="LICENSE"><img alt="Licencia MIT" src="https://img.shields.io/badge/license-MIT-2b3245?style=for-the-badge"></a>
 </p>
 
-<h3 align="center">Sistema completo no oficial para Foundry VTT de <em>Acción Mutante: El Juego de Rol</em> (Nosolorol). Incluye automatización integral del motor 2d10 (Ineptitud & Precariedad), fichas con Vista Oficial, Asistente de creación, Panel del Dejota, compendios completos y las 3 aventuras oficiales integradas con <strong>MR- Dirección</strong>.</h3>
+<h3 align="center">Sistema no oficial para Foundry VTT de <em>Acción Mutante: El Juego de Rol</em> (Nosolorol). El manual entero, los seis pregenerados de <em>Los de Fidelkastro</em>, todos los penejotas, el equipo, las naves y las tres aventuras, con fichas que parecen la hoja del libro rellenada a rotulador.</h3>
 
-> [!IMPORTANT]
-> Este sistema es compatible tanto con **Foundry VTT v13** como con **Foundry VTT v14**. Se integra de forma nativa con [**MR- Dirección**](https://github.com/ManuRomera/mr-direccion) (escenas ilustradas a pantalla completa, relojes en tiempo real y figuras de cuerpo entero escaladas por perspectiva).
+---
 
+## Así se ve
+
+<p align="center"><img src="docs/img/ficha-pejota.webp" alt="Ficha de Mantécora" width="100%"></p>
 <p align="center">
-  <a href="https://github.com/ManuRomera/mr-accion-mutante/releases/latest/download/mr-accion-mutante.zip"><strong>⬇️ Descargar última versión</strong></a>
-  ·
-  <a href="#-instalación"><strong>⚡ Instalar</strong></a>
-  ·
-  <a href="#-qué-trae-el-sistema"><strong>📦 Contenido</strong></a>
-  ·
-  <a href="#-automatización-y-mecánicas"><strong>🎯 Mecánicas</strong></a>
+  <img src="docs/img/chequeo.webp" alt="Diálogo de chequeo y tarjetas del chat" width="49%">
+  <img src="docs/img/aventura.webp" alt="Revelación Mariana y la ficha del Gran Gato" width="49%">
 </p>
 
----
+## Qué trae
 
-## 🎯 Así se ve
-
-<p align="center">
-  <img src="docs/img/foundry-ficha-pejota.webp" alt="Ficha interactiva de Pejota con Vista Oficial" width="49%">
-  <img src="docs/img/foundry-ficha-comando.webp" alt="Ficha del Comando con Vista Oficial" width="49%">
-</p>
-<p align="center">
-  <img src="docs/img/foundry-portada.webp" alt="Escena de portada" width="32%">
-  <img src="docs/img/foundry-bar.webp" alt="Bar de Rekalde en Zirimiri" width="32%">
-  <img src="docs/img/foundry-zigurat.webp" alt="Plano táctico del Zigurat" width="32%">
-</p>
-
----
-
-## ⚡ Se instala solo
-
-Al crear un mundo con **MR- Acción Mutante** y entrar como Dejota (GM), el sistema detecta si el mundo está vacío y te ofrece la elección:
-- **«Importar todo al mundo»**: Despliega inmediatamente en tu barra de directorios todas las carpetas organizadas por categorías (Personajes, Enemigos, Vehículos, Escenas, Diarios, Tablas y Macros) y te asigna las macros esenciales directamente en la barra rápida.
-- **«Dejar solo en los compendios»**: Mantiene el mundo limpio para importar únicamente lo que necesites en cada sesión.
-
-Puedes volver a importar o restaurar contenidos en cualquier momento desde **Configuración del mundo → MR- Acción Mutante**.
-
----
-
-## 🎲 Automatización y mecánicas
-
-- **Motor puro 2d10 (Ineptitud & Precariedad):**
-  - Chequeos con lectura simultánea del d100 contra la **Ineptitud** elegida (`> %`) y del dado de unidades contra la **Precariedad** (`<= P`, considerando el `0` en unidades como `10` y `00` como `100 %`).
-  - Detección automática de **«¡A cien!»** (éxito crítico) y de **«Cero a la izquierda»** (`01` a `09`), marcando la casilla de Involución correspondiente.
-  - Resolución con los 5 desenlaces del manual: **¡A cien!**, **Éxito**, **Casi éxito** (con selector de asumir daño o echarse atrás), **Ups** (concesión de oportunidad de `+2 P`) y **Desastre** (degradación de protección o tara temporal y `+1 Puteo` al bote del DJ).
-- **Manipulación de dados en el chat:**
-  - Botones interactivos con sincronización por socket para **Dar la vuelta a la tortilla** (intercambiar decenas y unidades), **Tirar un 3.er dado** (sustitución por la mejor o peor combinación) o **Repetir los 2d10**.
-- **Salud y Convalidación por Taras temporales:**
-  - 3 tramos de salud: Leve, Grave y Crítico.
-  - Descuento automático de Protección.
-  - Convalidación de cualquier impacto por una **Tara temporal**, convirtiendo automáticamente una en permanente si se alcanza una 4.ª tara.
-  - Reposo breve y reposo por horas con o sin atención médica (al curar la última casilla Grave se borran automáticamente todas las Leves).
-- **Iniciativa de Acción Mutante:**
-  - Tirada de `1d10` con orden inverso (**el valor más bajo actúa antes**; `0` de emboscada va primero).
-  - Desempate automático a favor de Penejotas y después por menor `%` de Torpeza.
-  - Acción de **«Putear la cola»** para el Dejota (paga 1 pt de Puteo para adelantar a un enemigo al principio del asalto).
-
----
-
-## 📦 Qué trae el sistema
-
-| Recurso | Detalle |
+| | |
 |---|---|
-| **Aventuras Oficiales (`aventuras`)** | Documento `Adventure` con la campaña completa y las 3 aventuras oficiales: *Zirimiri*, *Mi Pequeño Poni de los Cojones* y *Revelación Mariana*. |
-| **Pejotas y Comando (`pejotas`)** | Los 6 pregenerados oficiales de **Los de Fidelkastro** (*Fidelkastro*, *Riki*, *La Txurri*, *Pimiento*, *Krakem* y *el Profesor*) con equipo, armas y movidas embebidas, figuras de cuerpo entero y la ficha del Comando. |
-| **Penejotas y Bichos (`penejotas-y-bichos`)** | 23 fichas completas de antagonistas, bandas y fauna salvaje del manual y las aventuras (*Cayetana Orujo*, *Androides Orujo*, *el Mekes*, *Comando Agapimú*, *Minero Mecánico*, *Tiburón del Desierto*, *Ciervo Alado de Axturias*, *Mariano R.*, *el Gran Gato*, etc.). |
-| **Arsenal, Equipo y Drogas (`equipo-y-arsenal`)** | 48 objetos detallados: armas de fuego, armas cuerpo a cuerpo, explosivos, armaduras con RD, munición, drogas ranciapocalípticas y equipo vario. |
-| **Taras y Flipadas (`taras-y-flipadas`)** | 24 ítems: los 18 Conceptos del manual, las Taras de creación y las Flipadas. |
-| **Escenas y Planos (`escenas`)** | 9 escenas ilustradas y planos tácticos limpios de maqueta (*El Zigurat*, *La Trampa Hidráulica*, *El Sistema Lácteo*, etc.) con notas de mapa enlazadas a los diarios. |
-| **Herramientas de Mesa (`macros`)** | Asistente de creación de PJ en 6 pasos, Panel del Dejota (reloj de tiempo, reserva de puteo, factor ira y cierre de sesión con caducidad), selector de Movidas y oráculos. |
+| **Manual** | Diarios con el texto del libro, capítulo a capítulo: introducción, creación de pejotas, reglas, el mundo ranciapocalíptico, consejos para el dejota y la chuleta. Las tablas del libro (amenazas, penejotas, armas, explosivos, protecciones, útiles, drogas, tiempo y rutas) y cada resultado con su icono. |
+| **Aventuras** | *Zirimiri*, *Mi Pequeño Poni de los Cojones* y *Revelación Mariana*, más las ideas para aventuras. Cada ficha de penejota del texto enlaza a su actor. |
+| **Los de Fidelkastro** | Fidelkastro, Mantécora, HDemeí, Golum, Juliana y Güiliver con sus números, flipadas, taras, extras, aspecto, personalidad y trasfondo, y su comando. |
+| **Penejotas** | Los 68 bloques de estadísticas del libro (opresores, oprimidos, el Espacio, el mundo mutante y las tres aventuras), con PF, PM, daño, taras, flipadas y Salud. |
+| **Vehículos y naves** | Los 21 del libro y la Yegua de HDemeí. |
+| **Equipo** | Útiles y herramientas, arsenal, munición, explosivos, protecciones y drogas, con los precios y valores de las tablas. |
+| **Ideas** | Los 18 conceptos, las taras y flipadas de ejemplo por ineptitud y las taras temporales. Se arrastran a una ficha y se elige el ejemplo. |
+| **Tablas** | Las puertas del zigurat, la reacción al globazo y tablas de ideas de taras y flipadas. |
+| **Escenas** | Doce fondos propios para las aventuras (sin personajes) y los planos del libro: el zigurat, la trampa hidráulica y el Sistema Lácteo. |
 
----
+## En la mesa
 
-## ⚡ Instalación
+- **Chequeo**: el nombre de la ineptitud en la ficha abre el diálogo. Eliges movida y P (con los grados de amenaza a la vista); si hay un penejota fijado como objetivo, su PF o PM y su daño. Los dados se leen solos: decenas y unidades contra la ineptitud, unidades contra la P. Éxito, casi éxito, ups, desastre, ¡a cien! y cero a la izquierda (que marca la casilla de involución).
+- **Después de tirar**, la tarjeta ofrece lo que el libro permite: activar flipadas (cada una una vez por chequeo, también los rasgos de trasfondo una vez por aventura) con sus tres efectos; marcar una tara del pejota pagando puteo, que pasa al puteado; el tercer dado eligiendo qué dado sustituye; decidir el casi éxito; elegir el premio de ¡a cien!; aplicar el daño (descontando la Protección) o convalidarlo con una tara temporal; el desastre con tara o Calidad.
+- **Mamporros**: cola de iniciativa del libro (el que empieza va primero, el más bajo antes, los penejotas con su P y ganando los empates), «¡Ha empezado él!» y «Putear la cola» en el menú del combate.
+- **Panel del dejota**: su reserva de puteo, los pejotas de un vistazo, las tablas de amenaza y el cierre de sesión con la caducidad del puteo (y el de aventura, que borra los rasgos usados).
+- **Creador de pejotas** en seis pasos, como en el capítulo 2: concepto, trasfondo, 200 puntos, tara, flipadas y lo que da el concepto.
+- **Dados propios** para Dice So Nice: decenas rojo, unidades negro, tercer dado ámbar, con el 0 en vez del 10.
+- **Accesibilidad** en cada ventana (tamaño del texto, modo oscuro de papel quemado, alto contraste, letra legible, menos movimiento) y ventanas que se escalan para caber en cualquier pantalla.
 
-### Desde Foundry VTT (Recomendado)
+Al entrar como dejota en un mundo vacío, el sistema ofrece importarlo todo ordenado en carpetas.
 
-1. En la pantalla principal de Foundry VTT, ve a la pestaña **Sistemas de juego** (*Game Systems*).
-2. Pulsa en **Instalar sistema** (*Install System*).
-3. En el campo **URL del manifiesto**, pega el siguiente enlace:
-   ```text
-   https://github.com/ManuRomera/mr-accion-mutante/releases/latest/download/system.json
-   ```
-4. Pulsa **Instalar**. Crea tu mundo seleccionando el sistema **MR- Acción Mutante**.
+## Instalación
 
-### Instalación manual
+Repositorio privado: instala desde la release con el manifiesto o descomprime el zip en `Data/systems/mr-accion-mutante/`.
 
-Descarga el archivo [`mr-accion-mutante.zip`](https://github.com/ManuRomera/mr-accion-mutante/releases/latest/download/mr-accion-mutante.zip) de la última release y descomprime su contenido dentro de la carpeta `Data/systems/mr-accion-mutante/` de tu instalación de Foundry VTT.
-
----
-
-## 🔧 Desarrollo y verificación
+## Desarrollo
 
 ```bash
-export PATH="/opt/homebrew/bin:/usr/local/bin:$PATH"
-npm test          # Pruebas unitarias completas del motor puro (node --test)
-node scripts/check.mjs   # Auditoría de manifiesto, rutas de arte, compendios y CSS
-node scripts/build.mjs   # Compilación de _data/*.json a LevelDB y generación de dist/
+npm run datos   # vuelve a sacar del PDF los datos (tools/libro) y genera _data y module/libro.mjs
+npm test        # pruebas del motor con los ejemplos del manual
+npm run check   # manifiesto, compendios e imágenes
+npm run build   # packs LevelDB y dist/mr-accion-mutante.zip
 ```
 
----
+El arte se procesa con `tools/arte.py` (figuras del libro, láminas propias y escenas), la interfaz con `tools/ui_assets.py` y el banner con `tools/banner.py`. La auditoría está en [`docs/AUDITORIA.md`](docs/AUDITORIA.md).
 
-## 📜 Créditos y aviso
+## Créditos
 
-- **Obra original:** *Acción Mutante: El Juego de Rol*, escrito por **José Lomo** con **Manuel J. Sueiro**, ilustrado por **Esther Sanz** y **Xavi Tárrega Ratón** (© Nosolorol Ediciones).
-- **Basado en la película homónima de:** **Álex de la Iglesia** y **Jorge Guerricaechevarría** (© 1993 El Deseo / Iberoamericana Films).
-- **Diseño, programación y adaptación a Foundry VTT:** **Manu Romera** (MR · Digital RPG Design).
-- **Licencia:** Licencia MIT para el código del sistema. Consulta [`NOTICE.md`](NOTICE.md) y [`LICENSE`](LICENSE).
+- *Acción Mutante: El Juego de Rol*, de José Lomo con Manuel J. Sueiro, ilustrado por Esther Sanz y Xavi Tárrega Ratón, © Nosolorol Ediciones. Basado en la película de Álex de la Iglesia y Jorge Guerricaechevarría.
+- Adaptación a Foundry: Manu Romera. Ver [`NOTICE.md`](NOTICE.md).
 
-<p align="center">
-  <sub>MR- · Manu Romera · <a href="https://github.com/ManuRomera">github.com/ManuRomera</a></sub>
-</p>
+<p align="center"><sub>MR · Manu Romera · <a href="https://github.com/ManuRomera">github.com/ManuRomera</a></sub></p>

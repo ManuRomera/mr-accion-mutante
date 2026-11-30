@@ -27,6 +27,11 @@ for (const pack of manifest.packs) {
 
   for (const raw of docs) {
     const d = structuredClone(raw);
+    if (d._carpeta) {
+      delete d._carpeta;
+      await db.put(`!folders!${d._id}`, d);
+      continue;
+    }
 
     if (pack.type === "JournalEntry" && Array.isArray(d.pages)) {
       const pageIds = [];
@@ -71,7 +76,7 @@ for (const pack of manifest.packs) {
   }
 
   await db.close();
-  console.log(`  [OK] Pack ${pack.name} (${pack.type}): ${docs.length} documento(s)`);
+  console.log(`  [OK] Pack ${pack.name} (${pack.type}): ${docs.filter(d => !d._carpeta).length} documento(s)`);
 }
 
 // 2. Empaquetado en dist/mr-accion-mutante.zip y dist/system.json usando carpeta temporal

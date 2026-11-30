@@ -1,0 +1,466 @@
+{
+ "utiles": [
+  {
+   "nombre": "Alicates y otras herramientas similares",
+   "pasta": 10,
+   "inventario": 1,
+   "pagina": 76
+  },
+  {
+   "nombre": "Billetera, tarjetero",
+   "pasta": 25,
+   "inventario": 1,
+   "pagina": 76
+  },
+  {
+   "nombre": "Caja herramientas básica",
+   "pasta": 100,
+   "inventario": 8,
+   "pagina": 76
+  },
+  {
+   "nombre": "Calculadora",
+   "pasta": 25,
+   "inventario": 1,
+   "pagina": 76
+  },
+  {
+   "nombre": "Ciberpatinete plegable",
+   "pasta": 300,
+   "inventario": 6,
+   "pagina": 76
+  },
+  {
+   "nombre": "Gafas de sol",
+   "pasta": 100,
+   "inventario": 1,
+   "pagina": 76
+  },
+  {
+   "nombre": "Juego de cartas",
+   "pasta": 25,
+   "inventario": 1,
+   "pagina": 76
+  },
+  {
+   "nombre": "Kit de maquillaje",
+   "pasta": 100,
+   "inventario": 2,
+   "pagina": 76
+  },
+  {
+   "nombre": "Libreta de notas, agenda",
+   "pasta": 10,
+   "inventario": 1,
+   "pagina": 76
+  },
+  {
+   "nombre": "Linterna de petaca",
+   "pasta": 25,
+   "inventario": 1,
+   "pagina": 76
+  },
+  {
+   "nombre": "Muda de repuesto",
+   "pasta": 50,
+   "inventario": 2,
+   "pagina": 76
+  },
+  {
+   "nombre": "Navaja suiza",
+   "pasta": 100,
+   "inventario": 1,
+   "pagina": 76
+  },
+  {
+   "nombre": "Novelilla barata",
+   "pasta": 10,
+   "inventario": 1,
+   "pagina": 76
+  },
+  {
+   "nombre": "Ordenador «portátil»",
+   "pasta": 1500,
+   "inventario": 10,
+   "pagina": 76
+  },
+  {
+   "nombre": "Paquete de clínex, tabaco o chicles",
+   "pasta": 10,
+   "inventario": 1,
+   "pagina": 76
+  },
+  {
+   "nombre": "Pastillero",
+   "pasta": 10,
+   "inventario": 1,
+   "pagina": 76
+  },
+  {
+   "nombre": "Peluco",
+   "pasta": 50,
+   "inventario": 1,
+   "pagina": 76
+  },
+  {
+   "nombre": "Petaca",
+   "pasta": 50,
+   "inventario": 1,
+   "pagina": 76
+  },
+  {
+   "nombre": "Radio AM/FM portátil",
+   "pasta": 50,
+   "inventario": 2,
+   "pagina": 76
+  },
+  {
+   "nombre": "Tupper y cubiertos",
+   "pasta": 25,
+   "inventario": 2,
+   "pagina": 76
+  },
+  {
+   "nombre": "Vaso con pajita",
+   "pasta": 10,
+   "inventario": 1,
+   "pagina": 76
+  },
+  {
+   "nombre": "Vidroncámara con consola de monitorización",
+   "pasta": 1500,
+   "inventario": 15,
+   "pagina": 76
+  },
+  {
+   "nombre": "Zapatos de repuesto",
+   "pasta": 50,
+   "inventario": 2,
+   "pagina": 76
+  }
+ ],
+ "armas": [
+  {
+   "nombre": "Navaja",
+   "pasta": 25,
+   "inventario": 1,
+   "recarga": 0,
+   "parcial": 0,
+   "total": 1,
+   "cuerpo": true,
+   "nota": "",
+   "pagina": 78
+  },
+  {
+   "nombre": "Porra, bate, extintor",
+   "pasta": 25,
+   "inventario": 3,
+   "recarga": 0,
+   "parcial": 0,
+   "total": 1,
+   "cuerpo": true,
+   "nota": "",
+   "pagina": 78
+  },
+  {
+   "nombre": "Machete, cuchillo carnicero",
+   "pasta": 50,
+   "inventario": 1,
+   "recarga": 0,
+   "parcial": 1,
+   "total": 2,
+   "cuerpo": true,
+   "nota": "",
+   "pagina": 78
+  },
+  {
+   "nombre": "Pistola automática",
+   "pasta": 500,
+   "inventario": 1,
+   "recarga": 2,
+   "parcial": 1,
+   "total": 3,
+   "cuerpo": false,
+   "nota": "",
+   "pagina": 78
+  },
+  {
+   "nombre": "Revólver tocho",
+   "pasta": 750,
+   "inventario": 2,
+   "recarga": 3,
+   "parcial": 2,
+   "total": 3,
+   "cuerpo": false,
+   "nota": "",
+   "pagina": 78
+  },
+  {
+   "nombre": "Super pistola de rayos láser",
+   "pasta": 6000,
+   "inventario": 2,
+   "recarga": 8,
+   "parcial": 2,
+   "total": 3,
+   "cuerpo": false,
+   "nota": "",
+   "pagina": 78
+  },
+  {
+   "nombre": "Subfusil",
+   "pasta": 1500,
+   "inventario": 3,
+   "recarga": 4,
+   "parcial": 2,
+   "total": 4,
+   "cuerpo": false,
+   "nota": "",
+   "pagina": 78
+  },
+  {
+   "nombre": "Fusil",
+   "pasta": 2500,
+   "inventario": 4,
+   "recarga": 6,
+   "parcial": 3,
+   "total": 4,
+   "cuerpo": false,
+   "nota": "",
+   "pagina": 78
+  },
+  {
+   "nombre": "Rifle",
+   "pasta": 1500,
+   "inventario": 4,
+   "recarga": 1,
+   "parcial": 2,
+   "total": 4,
+   "cuerpo": false,
+   "nota": "Puede disparar la hostia de lejos.",
+   "pagina": 78
+  },
+  {
+   "nombre": "Escopeta",
+   "pasta": 600,
+   "inventario": 4,
+   "recarga": 1,
+   "parcial": 2,
+   "total": 5,
+   "cuerpo": false,
+   "nota": "",
+   "pagina": 78
+  },
+  {
+   "nombre": "Escopeta de doble cañón",
+   "pasta": 900,
+   "inventario": 4,
+   "recarga": 1,
+   "parcial": 3,
+   "total": 5,
+   "cuerpo": false,
+   "nota": "",
+   "pagina": 78
+  },
+  {
+   "nombre": "Ametralladora",
+   "pasta": 6000,
+   "inventario": 6,
+   "recarga": 4,
+   "parcial": 3,
+   "total": 6,
+   "cuerpo": false,
+   "nota": "",
+   "pagina": 78
+  },
+  {
+   "nombre": "Super fusil láser",
+   "pasta": 15000,
+   "inventario": 6,
+   "recarga": 8,
+   "parcial": 4,
+   "total": 6,
+   "cuerpo": false,
+   "nota": "",
+   "pagina": 78
+  },
+  {
+   "nombre": "Enorme arma futurista",
+   "pasta": 25000,
+   "inventario": 10,
+   "recarga": 8,
+   "parcial": 5,
+   "total": 10,
+   "cuerpo": false,
+   "nota": "",
+   "pagina": 78
+  }
+ ],
+ "explosivos": [
+  {
+   "nombre": "Explosivo menor",
+   "pasta": 100,
+   "inventario": 1,
+   "estabilidad": 7,
+   "parcial": 2,
+   "total": 3,
+   "pagina": 79
+  },
+  {
+   "nombre": "Explosivo menor (casero)",
+   "pasta": 20,
+   "inventario": 2,
+   "estabilidad": 4,
+   "parcial": 1,
+   "total": 2,
+   "pagina": 79
+  },
+  {
+   "nombre": "Explosivo medio",
+   "pasta": 300,
+   "inventario": 2,
+   "estabilidad": 8,
+   "parcial": 3,
+   "total": 5,
+   "pagina": 79
+  },
+  {
+   "nombre": "Explosivo medio (casero)",
+   "pasta": 50,
+   "inventario": 3,
+   "estabilidad": 5,
+   "parcial": 2,
+   "total": 4,
+   "pagina": 79
+  },
+  {
+   "nombre": "Explosivo mayor",
+   "pasta": 500,
+   "inventario": 3,
+   "estabilidad": 9,
+   "parcial": 4,
+   "total": 7,
+   "pagina": 79
+  },
+  {
+   "nombre": "Explosivo mayor (casero)",
+   "pasta": 125,
+   "inventario": 4,
+   "estabilidad": 6,
+   "parcial": 3,
+   "total": 6,
+   "pagina": 79
+  },
+  {
+   "nombre": "Detonador y cables",
+   "pasta": 50,
+   "inventario": 1,
+   "estabilidad": 0,
+   "parcial": 0,
+   "total": 0,
+   "pagina": 79
+  },
+  {
+   "nombre": "Detonador y cables (casero)",
+   "pasta": 15,
+   "inventario": 1,
+   "estabilidad": 0,
+   "parcial": 0,
+   "total": 0,
+   "pagina": 79
+  }
+ ],
+ "protecciones": [
+  {
+   "nombre": "Ropa reforzada",
+   "proteccion": 1,
+   "tara": "",
+   "pasta": 100,
+   "pagina": 80
+  },
+  {
+   "nombre": "Protecciones deportivas varias",
+   "proteccion": 2,
+   "tara": "Incómodas",
+   "pasta": 200,
+   "pagina": 80
+  },
+  {
+   "nombre": "Indumentaria antidisturbios",
+   "proteccion": 3,
+   "tara": "Pesada",
+   "pasta": 500,
+   "pagina": 80
+  },
+  {
+   "nombre": "Exoesqueleto metálico y otras molonidades futuristas",
+   "proteccion": 4,
+   "tara": "Complicado",
+   "pasta": 0,
+   "pagina": 80
+  }
+ ],
+ "drogas": [
+  {
+   "nombre": "Estimulante «A tono»",
+   "pasta": 50,
+   "efecto": "+1 a cualquier P durante el resto de la escena (máximo 10).",
+   "secundarios": "Tara temporal «Drogado».",
+   "modP": 1,
+   "cura": 0,
+   "pagina": 72
+  },
+  {
+   "nombre": "Estimulante «Subidote»",
+   "pasta": 100,
+   "efecto": "+3 a cualquier P durante el resto de la escena (máximo 10).",
+   "secundarios": "Tara temporal «Drogado» y daño +2 al acabar la escena.",
+   "modP": 3,
+   "cura": 0,
+   "pagina": 72
+  },
+  {
+   "nombre": "Calmante «Suavex»",
+   "pasta": 50,
+   "efecto": "Elimina 1 punto de daño.",
+   "secundarios": "Tara temporal «Drogado».",
+   "modP": 0,
+   "cura": 1,
+   "pagina": 72
+  },
+  {
+   "nombre": "Calmante «Relax»",
+   "pasta": 100,
+   "efecto": "Elimina 3 puntos de daño.",
+   "secundarios": "Tara temporal «Drogado» y –2 a cualquier P durante el resto de la escena (mínimo 1).",
+   "modP": -2,
+   "cura": 3,
+   "pagina": 72
+  }
+ ],
+ "municion": [
+  {
+   "nombre": "Caja de munición (pistola, rifle o escopeta)",
+   "pasta": 50,
+   "inventario": 1,
+   "usos": 3,
+   "nota": "Permite recargar tres veces el arma antes de agotarse.",
+   "pagina": 78
+  },
+  {
+   "nombre": "Caja de munición",
+   "pasta": 50,
+   "inventario": 1,
+   "usos": 1,
+   "nota": "Permite cargar por completo el arma una vez.",
+   "pagina": 78
+  },
+  {
+   "nombre": "Cargador especial para armas láser",
+   "pasta": 1000,
+   "inventario": 1,
+   "usos": 1,
+   "nota": "Recarga un arma láser. Una batería nueva precargada vale unos 250 ecus.",
+   "pagina": 78
+  }
+ ]
+}

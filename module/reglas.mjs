@@ -16,7 +16,7 @@ export function infoAmenaza(precariedad) {
 
 /**
  * Calcula la bonificación a la Precariedad por taras marcadas en un Penejota durante el turno:
- * +2 por la primera tara marcada y +1 por cada tara adicional en el mismo turno (pág. 34).
+ * +2 por la primera tara marcada y +1 por cada tara adicional en el mismo turno.
  */
 export function bonificadorTarasPnj(tarasMarcadas = 0) {
   const n = Math.max(0, Math.floor(Number(tarasMarcadas) || 0));
@@ -24,7 +24,7 @@ export function bonificadorTarasPnj(tarasMarcadas = 0) {
 }
 
 /**
- * Calcula la Precariedad efectiva para el chequeo y conserva la Precariedad inicial para las consecuencias (pág. 25).
+ * Calcula la Precariedad efectiva para el chequeo y conserva la Precariedad inicial para las consecuencias.
  */
 export function calcularPrecariedad({
   precariedadBase = 6,
@@ -113,7 +113,7 @@ export function calcularPrecariedad({
  * Convierte los dos d10 (decenas 0–9 y unidades 0–9) en porcentaje (1–100) y valor de unidades (1–10).
  * En Acción Mutante:
  * - «00» en el par porcentual es 100 % («¡A cien!»).
- * - «0» en el dado de unidades equivale a 10 al comparar contra la Precariedad (pág. 21).
+ * - «0» en el dado de unidades equivale a 10 al comparar contra la Precariedad.
  */
 export function interpretarDados(decenas, unidades) {
   const d = acota(Math.floor(Number(decenas) || 0), 0, 9);
@@ -147,14 +147,16 @@ export function evaluarChequeo({
   danoArma = 0,
   atacantesExtra = 0,
   danoParcialFijo = null,
-  danoTotalFijo = null
+  danoTotalFijo = null,
+  esExplosivo = false
 } = {}) {
   const dados = interpretarDados(decenas, unidades);
   const inep = acota(Math.round(Number(ineptitudValor) || 50), 1, 100);
   const pEf = acota(Math.round(Number(precariedadEfectiva) || 6), 1, 10);
   const pBase = acota(Math.round(Number(precariedadBase) || pEf), 1, 10);
 
-  const bienIneptitud = dados.aCien || dados.porcentaje > inep;
+  // Cero a la izquierda (01-09): siempre como ups o desastre, según el dado de unidades.
+  const bienIneptitud = dados.aCien || (!dados.ceroIzquierda && dados.porcentaje > inep);
   const bienAmenaza = dados.aCien || dados.valorUnidades <= pEf;
 
   let resultado = "desastre";
@@ -185,6 +187,7 @@ export function evaluarChequeo({
   let otorgaOportunidad = false;
   let exigeTaraOCalidad = false;
   let proteccionCobertura = 0;
+  let taraFija = "";
 
   const esExito = resultado === "exito" || resultado === "aCien";
 
@@ -198,7 +201,7 @@ export function evaluarChequeo({
     } else if (resultado === "ups") {
       otorgaOportunidad = true;
     } else if (resultado === "desastre") {
-      // En «Atacar» (pág. 61), el Desastre causa el daño PARCIAL del enemigo más tara temporal o pérdida de Calidad.
+      // En «Atacar», el Desastre causa el daño PARCIAL del enemigo más tara temporal o pérdida de Calidad.
       danoRecibido = dParcial;
       exigeTaraOCalidad = true;
     }
@@ -206,9 +209,10 @@ export function evaluarChequeo({
     if (esExito) {
       danoRecibido = 0;
     } else if (resultado === "casi") {
-      danoRecibido = dParcial + extraAtq;
+      // Varios atacantes: en un casi éxito se añade 1 punto al daño parcial (no uno por atacante).
+      danoRecibido = dParcial + (extraAtq > 0 ? 1 : 0);
     } else if (resultado === "ups") {
-      // En «Defenderse» (pág. 62), el Ups sufre el daño TOTAL pero otorga oportunidad (+2 P).
+      // En «Defenderse», el Ups sufre el daño TOTAL pero otorga oportunidad (+2 P).
       danoRecibido = dTotal + extraAtq;
       otorgaOportunidad = true;
     } else if (resultado === "desastre") {
@@ -220,14 +224,17 @@ export function evaluarChequeo({
       danoRecibido = 0;
       proteccionCobertura = 3;
     } else if (resultado === "casi") {
+      // Puede tener éxito asumiendo el daño parcial de una amenaza cercana o echarse atrás (pierde la acción).
+      exigeEleccionCasi = true;
       danoRecibido = dParcial;
       proteccionCobertura = 3;
     } else if (resultado === "ups") {
       danoRecibido = dTotal;
       otorgaOportunidad = true;
     } else if (resultado === "desastre") {
-      danoRecibido = dTotal;
-      exigeTaraOCalidad = true;
+      // Explosivo: daño completo; en combate: daño parcial de una amenaza cercana. Siempre la tara «Desorientado».
+      danoRecibido = esExplosivo ? dTotal : dParcial;
+      taraFija = "Desorientado";
     }
   } else {
     if (esExito) {
@@ -260,12 +267,13 @@ export function evaluarChequeo({
     exigeEleccionCasi,
     otorgaOportunidad,
     exigeTaraOCalidad,
-    proteccionCobertura
+    proteccionCobertura,
+    taraFija
   };
 }
 
 /**
- * «Darle la vuelta a la tortilla»: intercambia los dados de decenas y unidades (pág. 28).
+ * «Darle la vuelta a la tortilla»: intercambia los dados de decenas y unidades.
  */
 export function vueltaALaTortilla(decenas, unidades) {
   return interpretarDados(unidades, decenas);
@@ -342,7 +350,7 @@ export function estadoSaludPejota(salud = {}) {
 
 /**
  * Aplica puntos de daño a la Salud de un Pejota descontando la Protección y rellenando
- * de izquierda a derecha y de arriba abajo: Leve → Grave → Crítico (pág. 66).
+ * de izquierda a derecha y de arriba abajo: Leve → Grave → Crítico.
  */
 export function aplicarDanoPejota(salud, danoBruto, proteccion = 0) {
   const est = estadoSaludPejota(salud);
@@ -387,7 +395,7 @@ export function aplicarDanoPejota(salud, danoBruto, proteccion = 0) {
 }
 
 /**
- * Convalida cualquier cantidad de daño sufrido en un ataque a cambio de apuntarse 1 Tara Temporal (pág. 33 y 68).
+ * Convalida cualquier cantidad de daño sufrido en un ataque a cambio de apuntarse 1 Tara Temporal.
  * - Máximo 3 taras temporales.
  * - Si ya tiene 3 taras temporales y menos de 4 taras permanentes, puede convertir 1 temporal en permanente
  *   para dejar hueco a la nueva tara temporal.
@@ -417,13 +425,13 @@ export function convalidarDanoPorTara({
     const idx = acota(indiceConvertirAPermanente, 0, temp.length - 1);
     const [convertida] = temp.splice(idx, 1);
     perm.push(convertida);
-    temp.push(nombre);
+    // El libro: no se apunta la nueva; convertir la temporal en permanente ya convalida el golpe y deja el hueco libre.
     return {
       ok: true,
       convertidaAPermanente: convertida,
       tarasTemporales: temp,
       tarasPermanentes: perm,
-      mensaje: `La tara temporal «${convertida}» pasa a ser PERMANENTE y el daño se convalida por «${nombre}».`
+      mensaje: `La tara temporal «${convertida}» pasa a ser permanente: con eso queda convalidado el golpe.`
     };
   }
 
@@ -437,7 +445,7 @@ export function convalidarDanoPorTara({
 }
 
 /**
- * Calcula y aplica el descanso o reposo de un Pejota (pág. 69):
+ * Calcula y aplica el descanso o reposo de un Pejota:
  * - `"breve"` (unos minutos): borra todas las casillas de daño Leve.
  * - `"horas"`: cada hora cura 1 casilla Grave o 1 Tara temporal (con atención médica, el tiempo total se reduce a la mitad redondeando hacia arriba).
  * - Al curar la última casilla de daño Grave, se borra automáticamente todo el daño Leve.
@@ -514,7 +522,7 @@ export function aplicarReposo({
 }
 
 /**
- * Calcula la ocupación de inventario (Encima [8], Minúsculos [ilimitados], Macuto [15]) y la penalización a Torpeza (pág. 73).
+ * Calcula la ocupación de inventario (Encima [8], Minúsculos [ilimitados], Macuto [15]) y la penalización a Torpeza.
  */
 export function calcularInventario(items = []) {
   let huecosEncima = 0;
@@ -524,9 +532,8 @@ export function calcularInventario(items = []) {
   for (const it of items) {
     const sys = it.system ?? it;
     if (sys.ubicacion === "base") continue;
-    const esp = Math.max(0, Math.floor(Number(sys.espacios) || 0));
-    const cant = Math.max(1, Math.floor(Number(sys.cantidad) || 1));
-    const totalEsp = esp * cant;
+    const esp = Math.max(0, Math.floor(Number(sys.inventario ?? sys.espacios) || 0));
+    const totalEsp = esp;
 
     if (esp === 0) {
       minusculos.push(it);
@@ -560,7 +567,7 @@ export function calcularInventario(items = []) {
 }
 
 /**
- * Calcula el precio de un objeto según su Calidad (pág. 75):
+ * Calcula el precio de un objeto según su Calidad:
  * - Calidad 1 (Baja / Viejo / Barato): mitad de precio (×0.5).
  * - Calidad 2 (Estándar): precio de tabla (×1).
  * - Calidad 3 (Superior): doble de precio (×2).
@@ -574,7 +581,7 @@ export function calcularPrecioPorCalidad(precioBase, calidad = 2) {
 }
 
 /**
- * Calcula la caducidad de Puntos de Puteo al final de una sesión (pág. 35):
+ * Calcula la caducidad de Puntos de Puteo al final de una sesión:
  * - Si la suma de puntos de puteo que conservan todos los Pejotas supera `(numPejotas + 1)`,
  *   el exceso pasa a engrosar la reserva inicial del Dejota en la siguiente sesión.
  * - Cada Pejota vuelve a su puntuación permanente inicial (1 base + extras).
@@ -596,7 +603,7 @@ export function calcularCaducidadPuteo({ puteosActualesPejotas = [], numPejotas 
 }
 
 /**
- * Ordena combatientes según las reglas de Iniciativa de Acción Mutante (pág. 65):
+ * Ordena combatientes según las reglas de Iniciativa de Acción Mutante:
  * - Quien inicia las hostilidades por sorpresa tiene valor 0 (va primero).
  * - El valor MÁS BAJO actúa antes (1 va antes que 10).
  * - En caso de empate: un Penejota va antes que un Pejota; entre Pejotas, va antes quien tenga MENOR % de Torpeza.
@@ -616,7 +623,7 @@ export function ordenarColaIniciativa(combatientes = []) {
 }
 
 /**
- * Aplica la Involución de un Pejota al final de la sesión cuando tiene las 4 ineptitudes marcadas (pág. 36):
+ * Aplica la Involución de un Pejota al final de la sesión cuando tiene las 4 ineptitudes marcadas:
  * - Suma +5 % a una ineptitud elegida que esté por debajo del 90 %.
  * - Borra las 4 marcas de involución.
  */

@@ -1,665 +1,466 @@
 /**
- * Tarjetas de chat interactivas, diálogo de chequeos y automatización de Movidas,
- * Flipadas, Puteo, Consecuencias y Convalidación de daño por Tara para MR- Acción Mutante.
+ * Chequeos de Acción Mutante: diálogo para plantear la movida, tarjeta de chat y todo lo que el libro deja hacer
+ * después de tirar (flipadas, marcar taras pagando puteo, casi éxito, ¡a cien!, consecuencias).
  */
 import { DialogV2, aplicarModo, alRenderizarMensaje, esc } from "./compat.mjs";
 import { ID, obtenerPuteoDejota, ajustarPuteoDejota, emitirSocket } from "./mesa.mjs";
-import { INEPTITUDES, ORDEN_INEPTITUDES, MOVIDAS, CATALOGO_TARAS } from "./datos.mjs";
-import { calcularPrecariedad, evaluarChequeo, vueltaALaTortilla, aplicarTercerDado, infoAmenaza } from "./reglas.mjs";
+import { INEPTITUDES, ORDEN_INEPTITUDES, MOVIDAS, TABLA_AMENAZAS, TARAS_TEMPORALES } from "./datos.mjs";
+import { calcularPrecariedad, evaluarChequeo, vueltaALaTortilla, infoAmenaza } from "./reglas.mjs";
+import { tiradaD10, colorear } from "./dados.mjs";
 
-/** Construye el HTML de la tarjeta de chat a partir del estado guardado en `flags["mr-accion-mutante"]`. */
-export function renderizarTarjetaChequeo(estado) {
-  const ev = estado.evaluacion;
-  const mov = MOVIDAS.find(m => m.clave === estado.movidaClave) ?? MOVIDAS[0];
-  const inepInfo = INEPTITUDES[estado.ineptitud] ?? INEPTITUDES.torpeza;
-  const textoMovida = mov.resultados?.[ev.resultado === "aCien" ? "exito" : ev.resultado] ?? "";
-
-  const claseResultado = {
-    aCien: "am-res-acien",
-    exito: "am-res-exito",
-    casi: "am-res-casi",
-    ups: "am-res-ups",
-    desastre: "am-res-desastre"
-  }[ev.resultado] ?? "am-res-desastre";
-
-  const desgloseHtml = (estado.precariedadInfo?.desglose ?? [])
-    .map(d => `<span class="am-chip">${esc(d.etiqueta)} <b>${d.valor > 0 ? `+${d.valor}` : d.valor}</b></span>`)
-    .join("");
-
-  const historialHtml = (estado.historial ?? [])
-    .map(h => `<div class="am-chat-historial-item"><i class="fa-solid fa-dice" inert></i> ${esc(h)}</div>`)
-    .join("");
-
-  const botonesManipulacion = `
-    <div class="am-chat-bloque am-chat-manipulacion">
-      <div class="am-chat-subtitulo"><i class="fa-solid fa-bolt" inert></i> Flipadas y Puteo (Manipular dados)</div>
-      <div class="am-chat-botones">
-        <button type="button" class="am-btn-chat" data-am-accion="tortilla" data-modo="flipada" data-tooltip="Darle la vuelta a la tortilla: intercambia decenas (${ev.decenas}) y unidades (${ev.unidades})">
-          <i class="fa-solid fa-repeat" inert></i> Vuelta a la tortilla (${ev.unidades}${ev.decenas})
-        </button>
-        <button type="button" class="am-btn-chat" data-am-accion="tercer-dado" data-modo="flipada" data-tooltip="Tirar un tercer d10 y sustituir el dado que más te convenga">
-          <i class="fa-solid fa-dice-d10" inert></i> 3.er dado (Flipada)
-        </button>
-        <button type="button" class="am-btn-chat" data-am-accion="repetir" data-modo="flipada" data-tooltip="Volver a tirar los dos d10 desde cero">
-          <i class="fa-solid fa-rotate" inert></i> Repetir 2d10
-        </button>
-        <button type="button" class="am-btn-chat am-btn-puteo" data-am-accion="putear-tirada" data-tooltip="El Dejota gasta 1 Puteo (que gana el Pejota) para activar una Tara y empeorar la tirada">
-          <i class="fa-solid fa-skull" inert></i> Putear tirada (+1 Puteo al PJ)
-        </button>
-      </div>
-    </div>`;
-
-  let botonesResolucion = "";
-
-  if (ev.resultado === "aCien" && !estado.bonoACienAplicado) {
-    botonesResolucion += `
-      <div class="am-chat-bloque am-chat-acien">
-        <div class="am-chat-subtitulo">¡A CIEN! (100 %) · Elige tu ventaja gratuita:</div>
-        <div class="am-chat-botones">
-          <button type="button" class="am-btn-chat am-btn-exito" data-am-accion="acien-dano">
-            <i class="fa-solid fa-explosion" inert></i> +2 al daño en este ataque
-          </button>
-          <button type="button" class="am-btn-chat am-btn-exito" data-am-accion="acien-3d10">
-            <i class="fa-solid fa-dice" inert></i> Tirar 3d10 en el próximo chequeo
-          </button>
-          ${estado.objetivoUuid ? `<button type="button" class="am-btn-chat am-btn-exito" data-am-accion="acien-tara">
-            <i class="fa-solid fa-bullseye" inert></i> Marcar tara gratis en ${esc(estado.objetivoNombre || "objetivo")}
-          </button>` : ""}
-        </div>
-      </div>`;
+/* ───────────── Textos ───────────── */
+const BASICA = {
+  clave: "basica", nombre: "Chequeo", ineptitudes: [], reglaP: "",
+  descripcion: "Ineptitud contra la P de la amenaza.",
+  resultados: {
+    exito: "Consigue lo que se proponía, sin efectos nocivos colaterales.",
+    casi: "Puede echarse atrás (como si no se hubiese planteado la movida) o tener éxito a cambio de asumir las consecuencias parciales de la amenaza.",
+    ups: "No le salen las cosas como había planeado, pero aparece una oportunidad para hacerlas de otro modo: un giro de guion que obliga a resolver la movida con otro enfoque.",
+    desastre: "No logra lo que pretendía y sufre las consecuencias totales de la amenaza. Además, el dejota elige entre una tara temporal o quitar un nivel de Calidad a un objeto que estuviera usando."
   }
+};
+const RES = {
+  aCien: { palabra: "¡A cien!", sentido: "¡Sí, y la hostia!" }, exito: { palabra: "Éxito", sentido: "¡Sí!" },
+  casi: { palabra: "Casi éxito", sentido: "Sí, pero…" }, ups: { palabra: "Ups", sentido: "No, pero…" }, desastre: { palabra: "Desastre", sentido: "No, y además…" }
+};
+const ACIEN = "Se sobrepone tanto a su ineptitud que ignora cualquier amenaza: éxito y, además, elige uno de tres premios.";
+const EFECTOS = {
+  tortilla: "Darle la vuelta a la tortilla (cambiar decenas por unidades)",
+  tercero: "Tirar un tercer dado y sustituir uno de los dos",
+  repetir: "Repetir la tirada por completo"
+};
+export const movida = clave => MOVIDAS.find(m => m.clave === clave) ?? BASICA;
+const nombreInep = k => INEPTITUDES[k]?.nombre ?? k;
 
-  if (ev.exigeEleccionCasi && !estado.decisionCasi) {
-    botonesResolucion += `
-      <div class="am-chat-bloque am-chat-casi">
-        <div class="am-chat-subtitulo">Casi éxito · ¿Asumes las consecuencias parciales o te echas atrás?</div>
-        <div class="am-chat-botones">
-          <button type="button" class="am-btn-chat am-btn-aviso" data-am-accion="casi-asumir">
-            <i class="fa-solid fa-fire" inert></i> Asumir (${ev.danoRecibido > 0 ? `Sufrir ${ev.danoRecibido} daño` : "+1 Puteo al Dejota"}) y lograrlo
-          </button>
-          <button type="button" class="am-btn-chat" data-am-accion="casi-retirarse">
-            <i class="fa-solid fa-person-walking-arrow-loop-left" inert></i> Echarse atrás (Sin daño)
-          </button>
-        </div>
-      </div>`;
-  } else if (estado.decisionCasi) {
-    botonesResolucion += `<div class="am-chat-nota-estado">${estado.decisionCasi === "asumir" ? "✔ Consecuencias parciales asumidas: ¡objetivo logrado!" : "↩ El pejota se echó atrás sin sufrir daño."}</div>`;
-  }
-
-  if (ev.otorgaOportunidad && !estado.oportunidadAnotada) {
-    botonesResolucion += `
-      <div class="am-chat-bloque">
-        <div class="am-chat-botones">
-          <button type="button" class="am-btn-chat am-btn-exito" data-am-accion="anotar-oportunidad">
-            <i class="fa-solid fa-lightbulb" inert></i> Anotar Oportunidad (+2 a P en siguiente acción)
-          </button>
-          ${estado.movidaClave === "tiempo" ? `<button type="button" class="am-btn-chat am-btn-aviso" data-am-accion="bajar-reloj">
-            <i class="fa-solid fa-hourglass-half" inert></i> Bajar reloj de tiempo (−2 P)
-          </button>` : ""}
-        </div>
-      </div>`;
-  }
-
-  const mostrarDanoInfligido = ev.danoInfligido > 0 && (ev.resultado !== "casi" || estado.decisionCasi === "asumir") && !estado.danoInfligidoAplicado;
-  const mostrarDanoRecibido = ev.danoRecibido > 0 && (ev.resultado !== "casi" || estado.decisionCasi === "asumir") && !estado.danoRecibidoAplicado;
-
-  if (mostrarDanoInfligido || mostrarDanoRecibido || (ev.exigeTaraOCalidad && !estado.desastreResuelto)) {
-    botonesResolucion += `<div class="am-chat-bloque am-chat-consecuencias">
-      <div class="am-chat-subtitulo"><i class="fa-solid fa-heart-crack" inert></i> Aplicar consecuencias en mesa</div>
-      <div class="am-chat-botones">
-        ${mostrarDanoInfligido ? `<button type="button" class="am-btn-chat am-btn-exito" data-am-accion="infligir-dano">
-          <i class="fa-solid fa-crosshairs" inert></i> Infligir ${ev.danoInfligido} daño${estado.objetivoNombre ? ` a ${esc(estado.objetivoNombre)}` : ""}
-        </button>` : ""}
-        ${mostrarDanoRecibido ? `<button type="button" class="am-btn-chat am-btn-peligro" data-am-accion="sufrir-dano">
-          <i class="fa-solid fa-heart-crack" inert></i> Aplicar ${ev.danoRecibido} daño a Salud
-        </button>
-        <button type="button" class="am-btn-chat am-btn-aviso" data-am-accion="convalidar-tara" data-tooltip="Convalida todo el daño de este ataque a cambio de apuntarte 1 Tara Temporal (pág. 68)">
-          <i class="fa-solid fa-bandage" inert></i> Convalidar ${ev.danoRecibido} daño por Tara temporal
-        </button>` : ""}
-        ${ev.exigeTaraOCalidad && !estado.desastreResuelto ? `
-        <button type="button" class="am-btn-chat am-btn-peligro" data-am-accion="desastre-tara">
-          <i class="fa-solid fa-face-dizzy" inert></i> Añadir Tara temporal (Desastre)
-        </button>
-        <button type="button" class="am-btn-chat am-btn-peligro" data-am-accion="desastre-calidad">
-          <i class="fa-solid fa-screwdriver-wrench" inert></i> Bajar Calidad / Protección (−1)
-        </button>` : ""}
-      </div>
-    </div>`;
-  }
-
-  return `<div class="mr-accion-mutante am-tarjeta-chat ${claseResultado}">
-    <header class="am-chat-cabecera">
-      <div class="am-chat-movida">${esc(mov.nombre)}</div>
-      <div class="am-chat-sub">${esc(inepInfo.nombre)} (${ev.ineptitudValor} %) · Precariedad efectiva <b>P${ev.precariedadEfectiva}</b> <small>(Base P${ev.precariedadBase}: daño ${ev.danoParcialBase}/${ev.danoTotalBase})</small></div>
-    </header>
-
-    <div class="am-chat-dados-grid">
-      <div class="am-chat-dado-caja ${ev.bienIneptitud ? "am-ok" : "am-mal"}">
-        <span class="am-dado-etiq">DECENAS + UNIDADES</span>
-        <div class="am-dados-par">
-          <span class="am-d10 am-d10-dec" title="Dado de decenas">${ev.decenas}</span>
-          <span class="am-d10 am-d10-uni" title="Dado de unidades">${ev.unidades}</span>
-          <span class="am-igual">=</span>
-          <strong class="am-porcentaje">${ev.porcentaje} %</strong>
-        </div>
-        <small>${ev.bienIneptitud ? `Supera ${inepInfo.nombre} (> ${ev.ineptitudValor} %)` : `Falla ${inepInfo.nombre} (≤ ${ev.ineptitudValor} %)`}</small>
-      </div>
-
-      <div class="am-chat-dado-caja ${ev.bienAmenaza ? "am-ok" : "am-mal"}">
-        <span class="am-dado-etiq">UNIDADES VS AMENAZA</span>
-        <div class="am-dados-par">
-          <strong class="am-porcentaje">${ev.valorUnidades}</strong>
-          <span class="am-igual">vs</span>
-          <strong class="am-porcentaje">P${ev.precariedadEfectiva}</strong>
-        </div>
-        <small>${ev.bienAmenaza ? `Supera amenaza (≤ P${ev.precariedadEfectiva})` : `Sufre amenaza (> P${ev.precariedadEfectiva})`}</small>
-      </div>
-    </div>
-
-    ${desgloseHtml ? `<div class="am-chat-chips">${desgloseHtml}</div>` : ""}
-
-    <div class="am-chat-resultado-banner ${claseResultado}">
-      <span>${esc(ev.etiquetaResultado)}</span>
-    </div>
-
-    ${ev.ceroIzquierda ? `<div class="am-chat-alerta-involucion">
-      <i class="fa-solid fa-radiation" inert></i> <b>¡CERO A LA IZQUIERDA (${ev.textoPorcentaje})!</b> Se ha marcado la casilla de involución de <b>${esc(inepInfo.nombre)}</b>.
-    </div>` : ""}
-
-    <p class="am-chat-texto-movida">${esc(textoMovida)}</p>
-
-    ${historialHtml ? `<div class="am-chat-historial">${historialHtml}</div>` : ""}
-
-    ${botonesResolucion}
-    ${botonesManipulacion}
-  </div>`;
+/* ───────────── Diálogo de chequeo ───────────── */
+function opcionesMovidas(sel) {
+  const grupos = [
+    ["Movidas generales", ["basica", "oposicion-o-competicion", "colaborar", "luchar-contra-el-tiempo", "saber-o-recordar", "curar"]],
+    ["Mamporros", ["atacar", "defenderse", "cubrirse", "moverse"]],
+    ["Equipo", ["regatear", "endeudarse", "robar", "reparar-objetos", "esconar-objetos-o-jaquear-sistemas", "manipular-explosivos"]],
+    ["Vehículos", ["viajar", "conduccion-de-riesgo-con-vehiculos-terre", "conduccion-de-riesgo-con-naves-espaciale"]]
+  ];
+  const usadas = new Set(grupos.flatMap(g => g[1]));
+  grupos.push(["Movidas de las aventuras", MOVIDAS.filter(m => !usadas.has(m.clave)).map(m => m.clave)]);
+  return grupos.map(([g, claves]) => `<optgroup label="${g}">${claves.map(k => {
+    const m = movida(k);
+    return `<option value="${m.clave}" ${m.clave === sel ? "selected" : ""}>${esc(m.nombre)}</option>`;
+  }).join("")}</optgroup>`).join("");
 }
 
-/** Publica un chequeo de Acción Mutante evaluando los 2d10 (o 3d10 si tenía el bono de ¡A cien!). */
-export async function ejecutarChequeo({
-  actor,
-  ineptitud = "torpeza",
-  movidaClave = "basica",
-  precariedadBase = 6,
-  tieneMacuto = false,
-  sobrecargaHuecos = 0,
-  tieneCritico = false,
-  accionesExtra = 0,
-  tarasMarcadasPnj = 0,
-  defensaTotalPnj = false,
-  reintento = false,
-  currarselo = false,
-  aliados = 0,
-  oportunidadUps = false,
-  bonificadorExtra = 0,
-  esCuerpoACuerpo = false,
-  danoArma = 0,
-  armaId = "",
-  atacantesExtra = 0,
-  objetivoUuid = "",
-  objetivoNombre = "",
-  danoParcialFijo = null,
-  danoTotalFijo = null,
-  usar3d10 = false
-} = {}) {
-  const ineptitudValor = Number(actor?.system?.ineptitudes?.[ineptitud]) || 50;
-  const precariedadInfo = calcularPrecariedad({
-    precariedadBase,
-    ineptitud,
-    tieneMacuto,
-    sobrecargaHuecos,
-    tieneCritico,
-    accionesExtra,
-    tarasMarcadasPnj,
-    defensaTotalPnj,
-    reintento,
-    currarselo,
-    aliados,
-    oportunidadUps,
-    bonificadorExtra
-  });
+export async function dialogoChequeo(actor, opciones = {}) {
+  if (!actor) return ui.notifications.warn("Elige un pejota (asígnale uno a tu usuario o abre su ficha).");
+  const s = actor.system;
+  const objetivo = game.user.targets?.first()?.actor ?? null;
+  const conPrec = objetivo && ["penejota", "vehiculo"].includes(objetivo.type);
+  const oportunidad = actor.getFlag(ID, "oportunidad");
+  const tresDados = s.aCienTresDados;
+  const armas = actor.items.filter(i => i.type === "arma");
+  let movSel = opciones.movida ?? "basica";
+  let inepSel = opciones.ineptitud ?? movida(movSel).ineptitudes[0] ?? "torpeza";
+  const pInicial = opciones.p ?? (objetivo?.type === "penejota" ? objetivo.system[inepSel === "estupidez" || inepSel === "asocialidad" ? "pm" : "pf"].valor
+    : objetivo?.type === "vehiculo" ? objetivo.system.precariedad : movida(movSel).p ?? 6);
 
-  const roll = await new Roll(usar3d10 ? "3d10" : "2d10").evaluate();
-  const resultadosDados = roll.terms[0].results.map(r => r.result % 10);
-  let decenas = resultadosDados[0];
-  let unidades = resultadosDados[1];
-  const historial = [];
+  const ineps = ORDEN_INEPTITUDES.map(k => `<label class="am-opcion" data-tooltip="${esc(INEPTITUDES[k].descripcion)}"><input type="radio" name="ineptitud" value="${k}" ${k === inepSel ? "checked" : ""}>
+    <b>${INEPTITUDES[k].nombre}</b><strong>${s.ineptitudes[k]}%</strong><small>${k === "torpeza" && s.inventario.penalizacionTorpeza ? `carga ${s.inventario.penalizacionTorpeza}` : "&nbsp;"}</small></label>`).join("");
+  const amenazas = Array.from({ length: 10 }, (_, i) => i + 1).map(p => `<label class="am-opcion"><input type="radio" name="p" value="${p}" ${p === pInicial ? "checked" : ""}><strong>${p}</strong></label>`).join("");
+  const grados = [...TABLA_AMENAZAS].reverse().map(a => `<span>${a.grado}<small>${a.parcial || "—"} / ${a.total} de daño</small></span>`).join("");
+  const objetivoHtml = conPrec ? `<div class="am-objetivo"><img src="${objetivo.img}" alt=""><div><b>${esc(objetivo.name)}</b><br><small>${objetivo.type === "penejota" ? "Penejota" : "Vehículo"} fijado como objetivo</small></div>
+    ${objetivo.type === "penejota" ? `<span class="am-pf-pm"><label class="am-opcion"><input type="radio" name="prec" value="pf" ${!["estupidez", "asocialidad"].includes(inepSel) ? "checked" : ""}><b>PF</b><strong>${objetivo.system.pf.valor}</strong><small>${objetivo.system.pf.parcial}/${objetivo.system.pf.total}</small></label>
+    <label class="am-opcion"><input type="radio" name="prec" value="pm" ${["estupidez", "asocialidad"].includes(inepSel) ? "checked" : ""}><b>PM</b><strong>${objetivo.system.pm.valor}</strong><small>${objetivo.system.pm.parcial}/${objetivo.system.pm.total}</small></label></span>` : ""}</div>` : "";
+  const armasHtml = `<option value="">A pelo (cuerpo a cuerpo: 1 de daño)</option>` + armas.map(a => `<option value="${a.id}" ${a.id === opciones.armaId ? "selected" : ""}>${esc(a.name)} · ${a.system.cuerpo ? `+${a.system.danoParcial}/+${a.system.danoTotal}` : `${a.system.danoParcial}/${a.system.danoTotal}`}${a.system.recarga ? ` · recarga ${a.system.recargaActual}/${a.system.recarga}` : ""}</option>`).join("");
+  const tarasPnj = objetivo?.type === "penejota" ? objetivo.system.taras.length + objetivo.system.tarasTemporales.length : 0;
 
-  if (usar3d10 && resultadosDados.length === 3) {
-    // Prueba las 6 permutaciones posibles de 2 dados entre los 3 lanzados y elige la más favorable
-    const [a, b, c] = resultadosDados;
-    const pares = [[a, b], [b, a], [a, c], [c, a], [b, c], [c, b]];
-    const peso = { aCien: 5, exito: 4, casi: 3, ups: 2, desastre: 1 };
-    let mejor = null;
-    for (const [d, u] of pares) {
-      const cand = evaluarChequeo({
-        decenas: d,
-        unidades: u,
-        ineptitudValor,
-        precariedadEfectiva: precariedadInfo.precariedadEfectiva,
-        precariedadBase: precariedadInfo.precariedadBase,
-        movidaClave,
-        esCuerpoACuerpo,
-        danoArma,
-        atacantesExtra,
-        danoParcialFijo,
-        danoTotalFijo
-      });
-      const score = peso[cand.resultado] * 1000 + (cand.ceroIzquierda ? -50 : 0) + cand.porcentaje;
-      if (!mejor || score > mejor.score) mejor = { d, u, score };
-    }
-    decenas = mejor.d;
-    unidades = mejor.u;
-    historial.push(`Bono ¡A cien! (3d10: ${a}, ${b}, ${c}) → elegidos ${decenas} y ${unidades}`);
-  }
+  const contenido = `<div class="am-chequeo">
+    ${objetivoHtml}
+    <div><span class="am-etiqueta">Movida</span>
+      <select name="movida" class="am-select">${opcionesMovidas(movSel)}</select>
+      <p class="am-ayuda-movida" data-ayuda></p></div>
+    <div><span class="am-etiqueta">Ineptitud</span><div class="am-chequeo-ineps">${ineps}</div></div>
+    <div><span class="am-etiqueta">Precariedad de la amenaza (P)</span><div class="am-amenazas">${amenazas}</div><div class="am-amenazas-grados">${grados}</div></div>
+    <div class="am-campos" data-solo="atacar"><label><span class="am-etiqueta">Arma</span><select name="arma" class="am-select">${armasHtml}</select></label></div>
+    <div class="am-campos" data-solo="defenderse"><label><span class="am-etiqueta">Atacantes además del más peligroso</span><input type="number" name="extra" class="am-numero" value="0" min="0" max="10"></label></div>
+    <details class="am-desplegable" ${oportunidad || tarasPnj ? "open" : ""}><summary>Lo que mueve la P</summary><div class="am-modificadores">
+      <label><input type="checkbox" class="am-casilla" name="currarselo"> Se lo ha currado <b>+1</b></label>
+      <label><input type="checkbox" class="am-casilla" name="escenario"> Uso creativo del escenario <b>+1</b></label>
+      <label><input type="checkbox" class="am-casilla" name="oportunidad" ${oportunidad ? "checked" : ""}> Otro enfoque tras un ups <b>+2</b></label>
+      <label><input type="checkbox" class="am-casilla" name="reintento"> Reintenta el mismo chequeo <b>–2</b></label>
+      <label class="am-num">Aliados que colaboran <input type="number" name="aliados" class="am-numero" value="0" min="0" max="6"><b>+1 c/u</b></label>
+      <label class="am-num">Acciones extra este turno <input type="number" name="acciones" class="am-numero" value="0" min="0" max="4"><b>–2 c/u</b></label>
+      ${objetivo?.type === "penejota" ? `<label class="am-num">Taras marcadas al penejota <input type="number" name="tarasPnj" class="am-numero" value="${objetivo.system.tarasMarcadas}" min="0" max="6"><b>+2, +1…</b></label>
+      <label><input type="checkbox" class="am-casilla" name="defensaTotal" ${objetivo.system.defensaTotal ? "checked" : ""}> El penejota solo se defiende <b>–2</b></label>` : ""}
+      <label class="am-num">Otro modificador <input type="number" name="otro" class="am-numero" value="0" min="-6" max="6"></label>
+    </div></details>
+    <div class="am-resumen-p"><span class="am-gordo" data-p>P6</span><span class="am-desglose" data-desglose></span></div>
+  </div>`;
 
-  const evaluacion = evaluarChequeo({
-    decenas,
-    unidades,
-    ineptitudValor,
-    precariedadEfectiva: precariedadInfo.precariedadEfectiva,
-    precariedadBase: precariedadInfo.precariedadBase,
-    movidaClave,
-    esCuerpoACuerpo,
-    danoArma,
-    atacantesExtra,
-    danoParcialFijo,
-    danoTotalFijo
-  });
-
-  // Actualizaciones automáticas en el Pejota tras tirar (consumo de Oportunidad Ups, bono 3d10, recarga de arma y marca de Cero a la izquierda)
-  if (actor?.type === "pejota" && actor.isOwner) {
-    const cambiosActor = {};
-    if (oportunidadUps && actor.system.oportunidadUps) cambiosActor["system.oportunidadUps"] = false;
-    if (usar3d10 && actor.system.bonoACien3d10) cambiosActor["system.bonoACien3d10"] = false;
-    if (evaluacion.ceroIzquierda) cambiosActor[`system.marcasInvolucion.${ineptitud}`] = true;
-    if (Object.keys(cambiosActor).length) await actor.update(cambiosActor);
-
-    if (armaId) {
-      const arma = actor.items.get(armaId);
-      if (arma && arma.system.recarga > 0 && arma.system.recargaActual > 0) {
-        await arma.update({ "system.recargaActual": Math.max(0, arma.system.recargaActual - 1) });
-      }
-    }
-  }
-
-  const estado = {
-    actorUuid: actor?.uuid ?? "",
-    actorNombre: actor?.name ?? "Pejota",
-    ineptitud,
-    movidaClave,
-    precariedadInfo,
-    evaluacion,
-    esCuerpoACuerpo,
-    danoArma,
-    armaId,
-    atacantesExtra,
-    objetivoUuid,
-    objetivoNombre,
-    danoParcialFijo,
-    danoTotalFijo,
-    historial
+  const leer = form => {
+    const fd = new foundry.applications.ux.FormDataExtended(form).object;
+    const mov = movida(fd.movida);
+    const inep = fd.ineptitud;
+    let pBase = Number(fd.p) || 6;
+    let danoFijo = null;
+    if (objetivo?.type === "penejota" && fd.prec) { const pr = objetivo.system[fd.prec]; danoFijo = { parcial: pr.parcial, total: pr.total }; }
+    const calc = calcularPrecariedad({
+      precariedadBase: pBase, ineptitud: inep, tieneMacuto: s.inventario.tieneMacuto, sobrecargaHuecos: s.inventario.sobrecargaHuecos,
+      tieneCritico: s.tieneCritico, accionesExtra: Number(fd.acciones) || 0, tarasMarcadasPnj: Number(fd.tarasPnj) || 0,
+      defensaTotalPnj: Boolean(fd.defensaTotal), reintento: Boolean(fd.reintento), currarselo: Boolean(fd.currarselo),
+      aliados: Number(fd.aliados) || 0, oportunidadUps: Boolean(fd.oportunidad),
+      bonificadorExtra: (Number(fd.otro) || 0) + (fd.escenario ? 1 : 0)
+    });
+    if (fd.escenario) calc.desglose = calc.desglose.map(d => d.etiqueta === "Modificador / Calidad" ? { ...d, etiqueta: "Escenario y otros" } : d);
+    const arma = fd.arma ? actor.items.get(fd.arma) : null;
+    return { fd, mov, inep, calc, danoFijo, arma, extra: Number(fd.extra) || 0 };
   };
 
-  const datosMensaje = aplicarModo({
-    speaker: ChatMessage.getSpeaker({ actor }),
-    content: renderizarTarjetaChequeo(estado),
-    flags: { [ID]: estado }
-  });
-
-  return ChatMessage.create(datosMensaje);
-}
-
-/** Abre el diálogo interactivo para configurar y lanzar cualquier Chequeo o Movida. */
-export async function dialogoChequeo(actor, opciones = {}) {
-  const inepInicial = opciones.ineptitud || "torpeza";
-  const movidaInicial = opciones.movidaClave || "basica";
-
-  // Detectar objetivo seleccionado en el lienzo
-  const targetToken = game.user?.targets?.first();
-  const targetActor = targetToken?.actor ?? null;
-  const pBaseInicial = opciones.precariedadBase
-    ?? (targetActor?.type === "penejota"
-      ? (inepInicial === "asocialidad" || inepInicial === "estupidez" ? targetActor.system.pm : targetActor.system.pf)
-      : 6);
-
-  const armas = actor?.items?.filter(i => i.type === "arma") ?? [];
-  const armaElegida = opciones.armaId ? actor.items.get(opciones.armaId) : armas[0];
-
-  const tieneMacuto = Boolean(actor?.system?.inventario?.tieneMacuto);
-  const sobrecarga = Number(actor?.system?.inventario?.sobrecargaHuecos) || 0;
-  const tieneCritico = Boolean(actor?.system?.tieneCritico);
-  const tieneOportunidad = Boolean(actor?.system?.oportunidadUps);
-  const tiene3d10 = Boolean(actor?.system?.bonoACien3d10);
-  const tarasPnj = Number(targetActor?.system?.tarasMarcadasTurno) || 0;
-  const defTotalPnj = Boolean(targetActor?.system?.defensaTotal);
-
-  const opcionesMovida = MOVIDAS.map(m =>
-    `<option value="${m.clave}" data-ineptitud="${m.ineptitud}" data-p="${m.precariedadBase}" ${m.clave === movidaInicial ? "selected" : ""}>${esc(m.nombre)}</option>`
-  ).join("");
-
-  const opcionesIneptitud = ORDEN_INEPTITUDES.map(k => {
-    const val = actor?.system?.ineptitudes?.[k] ?? 50;
-    return `<option value="${k}" ${k === inepInicial ? "selected" : ""}>${INEPTITUDES[k].nombre} (${val} %)</option>`;
-  }).join("");
-
-  const opcionesArma = `<option value="" data-dano="0" data-subtipo="distancia">— Sin arma / A pelo —</option>` +
-    armas.map(a => `<option value="${a.id}" data-dano="${a.system.dano}" data-subtipo="${a.system.subtipo}" ${armaElegida?.id === a.id ? "selected" : ""}>${esc(a.name)} (Daño ${a.system.dano}${a.system.recarga ? ` · Recarga ${a.system.recargaActual}/${a.system.recarga}` : ""})</option>`).join("");
-
-  const contenido = `<form class="mr-accion-mutante am-form-chequeo">
-    ${targetActor ? `<div class="am-objetivo-banner"><i class="fa-solid fa-crosshairs" inert></i> Objetivo fijado: <b>${esc(targetActor.name)}</b> (PF ${targetActor.system.pf ?? "—"} · PM ${targetActor.system.pm ?? "—"})</div>` : ""}
-    <div class="am-grid-2">
-      <label class="am-campo">
-        <span>Movida</span>
-        <select name="movidaClave">${opcionesMovida}</select>
-      </label>
-      <label class="am-campo">
-        <span>Ineptitud a chequear</span>
-        <select name="ineptitud">${opcionesIneptitud}</select>
-      </label>
-    </div>
-
-    <div class="am-grid-3">
-      <label class="am-campo">
-        <span>Precariedad inicial (P 1–10)</span>
-        <input type="number" name="precariedadBase" value="${pBaseInicial}" min="1" max="10">
-      </label>
-      <label class="am-campo">
-        <span>Acciones extra este turno (−2 P c/u)</span>
-        <input type="number" name="accionesExtra" value="0" min="0" max="4">
-      </label>
-      <label class="am-campo">
-        <span>Taras marcadas en PNJ (+2/+1 P)</span>
-        <input type="number" name="tarasMarcadasPnj" value="${tarasPnj}" min="0" max="6">
-      </label>
-    </div>
-
-    <div class="am-grid-3">
-      <label class="am-campo">
-        <span>Arma empleada (si atacas)</span>
-        <select name="armaId">${opcionesArma}</select>
-      </label>
-      <label class="am-campo">
-        <span>Aliados colaborando (+1 P c/u)</span>
-        <input type="number" name="aliados" value="0" min="0" max="5">
-      </label>
-      <label class="am-campo">
-        <span>Modificador extra a la P</span>
-        <input type="number" name="bonificadorExtra" value="${opciones.bonificadorExtra ?? 0}" min="-6" max="6">
-      </label>
-    </div>
-
-    <fieldset class="am-caja-modificadores">
-      <legend>Circunstancias y fluctuación de Precariedad</legend>
-      <div class="am-checks-grid">
-        <label><input type="checkbox" name="tieneMacuto" ${tieneMacuto ? "checked" : ""}> Macuto cargado (−1 P en Torpeza)</label>
-        <label><input type="checkbox" name="tieneCritico" ${tieneCritico ? "checked" : ""}> Herida Crítica (−2 P)</label>
-        <label><input type="checkbox" name="reintento"> Reintento de chequeo (−2 P)</label>
-        <label><input type="checkbox" name="defensaTotalPnj" ${defTotalPnj ? "checked" : ""}> Oponente en defensa total (−2 P)</label>
-        <label><input type="checkbox" name="currarselo"> Currárselo (+1 P)</label>
-        <label><input type="checkbox" name="oportunidadUps" ${tieneOportunidad ? "checked" : ""}> Oportunidad de «Ups» (+2 P)</label>
-        <label><input type="checkbox" name="esCuerpoACuerpo" ${opciones.esCuerpoACuerpo ? "checked" : ""}> Ataque cuerpo a cuerpo (+1 daño)</label>
-        <label><input type="checkbox" name="usar3d10" ${tiene3d10 ? "checked" : ""}> Bono ¡A cien! (Tirar 3d10)</label>
-      </div>
-    </fieldset>
-  </form>`;
+  const pintar = form => {
+    const { mov, calc, danoFijo } = leer(form);
+    const am = infoAmenaza(calc.precariedadBase);
+    form.querySelector("[data-p]").textContent = `P${calc.precariedadEfectiva}`;
+    const dano = danoFijo ? `${danoFijo.parcial}/${danoFijo.total}` : `${am.parcial || "narrativas"}/${am.total}`;
+    form.querySelector("[data-desglose]").innerHTML = `Amenaza <b>${am.grado.toLowerCase()}</b> (P${calc.precariedadBase}): consecuencias parciales/totales <b>${dano}</b>.`
+      + (calc.desglose.length ? `<br>${calc.desglose.map(d => `${esc(d.etiqueta)} ${d.valor > 0 ? "+" : ""}${d.valor}`).join(" · ")}` : "")
+      + (tresDados ? "<br><b>¡A cien!</b> pendiente: tiras 3 dados y te quedas con los dos mejores." : "");
+    form.querySelector("[data-ayuda]").innerHTML = `${esc(mov.descripcion.slice(0, 260))}${mov.descripcion.length > 260 ? "…" : ""}${mov.reglaP ? `<br><b>P:</b> ${esc(mov.reglaP)}` : ""}`;
+    for (const el of form.querySelectorAll("[data-solo]")) el.hidden = el.dataset.solo !== mov.clave;
+  };
 
   return DialogV2.wait({
-    window: { title: `Chequeo Ranciapocalíptico · ${actor?.name ?? "Mesa"}`, icon: "fa-solid fa-dice" },
-    position: { width: 540 },
+    window: { title: `Chequeo · ${actor.name}`, icon: "fa-solid fa-dice-d10" },
+    classes: ["mr-accion-mutante", "am-dialogo-chequeo"],
+    position: { width: 640 },
     content: contenido,
-    buttons: [
-      {
-        action: "tirar",
-        label: "¡Tirar 2d10!",
-        icon: "fa-solid fa-dice-d10",
-        default: true,
-        callback: (_event, button) => {
-          const form = button.form;
-          const armaSel = form.armaId.selectedOptions[0];
-          const danoArma = Number(armaSel?.dataset?.dano ?? 0);
-          const esCaC = form.esCuerpoACuerpo.checked || armaSel?.dataset?.subtipo === "cuerpo";
-          return ejecutarChequeo({
-            actor,
-            movidaClave: form.movidaClave.value,
-            ineptitud: form.ineptitud.value,
-            precariedadBase: Number(form.precariedadBase.value) || 6,
-            accionesExtra: Number(form.accionesExtra.value) || 0,
-            tarasMarcadasPnj: Number(form.tarasMarcadasPnj.value) || 0,
-            aliados: Number(form.aliados.value) || 0,
-            bonificadorExtra: Number(form.bonificadorExtra.value) || 0,
-            tieneMacuto: form.tieneMacuto.checked,
-            sobrecargaHuecos: sobrecarga,
-            tieneCritico: form.tieneCritico.checked,
-            reintento: form.reintento.checked,
-            defensaTotalPnj: form.defensaTotalPnj.checked,
-            currarselo: form.currarselo.checked,
-            oportunidadUps: form.oportunidadUps.checked,
-            esCuerpoACuerpo: esCaC,
-            danoArma,
-            armaId: form.armaId.value,
-            usar3d10: form.usar3d10.checked,
-            objetivoUuid: targetActor?.uuid ?? "",
-            objetivoNombre: targetActor?.name ?? "",
-            danoParcialFijo: opciones.danoParcialFijo ?? null,
-            danoTotalFijo: opciones.danoTotalFijo ?? null
-          });
+    render: (_ev, dialog) => {
+      const form = dialog.element.querySelector("form");
+      form.addEventListener("change", ev => {
+        if (ev.target.name === "movida") {
+          const m = movida(ev.target.value);
+          if (m.ineptitudes.length === 1) form.querySelector(`input[name=ineptitud][value=${m.ineptitudes[0]}]`).checked = true;
+          if (m.p && !conPrec) form.querySelector(`input[name=p][value="${m.p}"]`).checked = true;
         }
-      },
+        if (ev.target.name === "prec") form.querySelector(`input[name=p][value="${objetivo.system[ev.target.value].valor}"]`).checked = true;
+        pintar(form);
+      });
+      pintar(form);
+    },
+    buttons: [
+      { action: "tirar", label: tresDados ? "¡Tirar 3d10!" : "¡Tirar 2d10!", icon: "fa-solid fa-dice-d10", default: true,
+        callback: (_e, boton) => {
+          const { mov, inep, calc, danoFijo, arma, extra, fd } = leer(boton.form);
+          return ejecutarChequeo({ actor, ineptitud: inep, movidaClave: mov.clave, calc, danoFijo, arma, atacantesExtra: extra,
+            objetivo: conPrec ? objetivo : null, precObjetivo: fd.prec ?? "pf", tresDados, oportunidad: Boolean(fd.oportunidad) });
+        } },
       { action: "cancelar", label: "Cancelar", icon: "fa-solid fa-xmark" }
     ],
     rejectClose: false
   });
 }
 
-/** Actualiza un mensaje de chat de forma segura tanto si pulsa el GM como un jugador. */
-async function guardarEstadoMensaje(mensaje, nuevoEstado) {
-  const cambios = {
-    content: renderizarTarjetaChequeo(nuevoEstado),
-    [`flags.${ID}`]: nuevoEstado
-  };
-  if (mensaje.isAuthor || game.user.isGM) {
-    await mensaje.update(cambios);
-  } else {
-    emitirSocket({ accion: "actualizarMensaje", messageId: mensaje.id, cambios });
-  }
+/* ───────────── Tirada y evaluación ───────────── */
+function evaluar(estado, d, u) {
+  return evaluarChequeo({
+    decenas: d, unidades: u, ineptitudValor: estado.ineptitudValor, precariedadEfectiva: estado.pEfectiva, precariedadBase: estado.pBase,
+    movidaClave: estado.movida, esCuerpoACuerpo: estado.arma ? estado.arma.cuerpo : estado.movida === "atacar",
+    danoArma: estado.arma ? estado.arma.total : 0, atacantesExtra: estado.atacantesExtra,
+    danoParcialFijo: estado.danoFijo?.parcial ?? null, danoTotalFijo: estado.danoFijo?.total ?? null
+  });
 }
 
-/** Registra los manejadores interactivos de todas las tarjetas de chat del sistema. */
+const PESO = { aCien: 5, exito: 4, casi: 3, ups: 2, desastre: 1 };
+const mejorDe = (estado, pares) => pares.map(([d, u]) => ({ d, u, ev: evaluar(estado, d, u) }))
+  .sort((a, b) => (PESO[b.ev.resultado] - PESO[a.ev.resultado]) || (a.ev.ceroIzquierda - b.ev.ceroIzquierda) || (b.ev.porcentaje - a.ev.porcentaje))[0];
+
+/** Tira d10 (cada uno con su color en Dice So Nice) y devuelve sus valores 0-9. */
+const tirarD10 = async (n, papeles) => {
+  const r = colorear(await tiradaD10(n, papeles).evaluate());
+  if (game.dice3d) await game.dice3d.showForRoll(r, game.user, true);
+  return r.dice.map(d => d.results[0].result % 10);
+};
+
+export async function ejecutarChequeo({ actor, ineptitud, movidaClave = "basica", calc, danoFijo = null, arma = null, atacantesExtra = 0,
+  objetivo = null, precObjetivo = "pf", tresDados = false, oportunidad = false }) {
+  const s = actor.system;
+  const estado = {
+    actorUuid: actor.uuid, actorId: actor.id, actorNombre: actor.name, actorImg: actor.img, ineptitud, ineptitudValor: s.ineptitudes[ineptitud],
+    movida: movidaClave, pBase: calc.precariedadBase, pEfectiva: calc.precariedadEfectiva, desglose: calc.desglose,
+    danoFijo, atacantesExtra, arma: arma ? { id: arma.id, nombre: arma.name, parcial: arma.system.danoParcial, total: arma.system.danoTotal + (arma.system.cuerpo ? 0 : 0), cuerpo: arma.system.cuerpo } : null,
+    objetivo: objetivo ? { uuid: objetivo.uuid, nombre: objetivo.name, img: objetivo.img, tipo: objetivo.type, prec: precObjetivo } : null,
+    flipadasUsadas: [], tarasMarcadas: [], historial: []
+  };
+  const dados = await tirarD10(tresDados ? 3 : 2);
+  let [d, u] = dados;
+  if (tresDados) {
+    const [a, b, c] = dados;
+    ({ d, u } = mejorDe(estado, [[a, b], [b, a], [a, c], [c, a], [b, c], [c, b]]));
+    estado.historial.push(`¡A cien! anterior: tres dados (${a}, ${b}, ${c}); se queda con ${d} y ${u}.`);
+  }
+  estado.dados = { d, u };
+  estado.ev = evaluar(estado, d, u);
+  const cambios = {};
+  if (estado.ev.ceroIzquierda) cambios[`system.marcasInvolucion.${ineptitud}`] = true;
+  if (tresDados) cambios["system.aCienTresDados"] = false;
+  if (Object.keys(cambios).length) await actor.update(cambios);
+  if (oportunidad) await actor.unsetFlag(ID, "oportunidad");
+  if (arma?.system.recarga > 0 && movidaClave === "atacar") await arma.update({ "system.recargaActual": Math.max(0, arma.system.recargaActual - 1) });
+  return ChatMessage.create(aplicarModo({ speaker: ChatMessage.getSpeaker({ actor }), content: tarjeta(estado), flags: { [ID]: { chequeo: estado } } }));
+}
+
+/* ───────────── Tarjeta ───────────── */
+function tarjeta(e) {
+  const ev = e.ev, mov = movida(e.movida), res = RES[ev.resultado];
+  const clave = ev.resultado === "aCien" ? "exito" : ev.resultado;
+  const texto = ev.resultado === "aCien" ? ACIEN : (mov.resultados?.[clave] ?? BASICA.resultados[clave]);
+  const am = infoAmenaza(e.pBase);
+  const pnj = e.danoFijo ? ` · ${esc(e.objetivo?.nombre ?? "penejota")} ${e.objetivo?.prec?.toUpperCase() ?? ""}` : "";
+  const bloques = [];
+
+  if (ev.ceroIzquierda) bloques.push(`<div class="am-t-aviso"><i class="fa-solid fa-radiation" inert></i> Cero a la izquierda: se marca la casilla de ${nombreInep(e.ineptitud)}.</div>`);
+  if (e.flipadasUsadas.length || e.tarasMarcadas.length) {
+    bloques.push(`<div class="am-t-aviso"><i class="fa-solid fa-bolt" inert></i> ${[...e.flipadasUsadas.map(f => `Flipada «${esc(f)}»`), ...e.tarasMarcadas.map(t => `Tara «${esc(t)}» marcada`)].join(" · ")}</div>`);
+  }
+
+  // Resolver lo que pide el resultado
+  if (ev.resultado === "aCien" && !e.premio) {
+    bloques.push(`<div class="am-t-bloque"><p>¡A cien! Elige un premio</p><div class="am-t-botones">
+      ${e.movida === "atacar" ? `<button type="button" class="am-boton am-rojo" data-am="acien-dano"><i class="fa-solid fa-burst" inert></i><span>+2 al daño</span></button>` : ""}
+      <button type="button" class="am-boton" data-am="acien-dados"><i class="fa-solid fa-dice" inert></i><span>3 dados en el próximo chequeo</span></button>
+      <button type="button" class="am-boton" data-am="acien-tara"><i class="fa-solid fa-biohazard" inert></i><span>Marcar gratis una tara de un penejota</span></button></div></div>`);
+  }
+  if (ev.exigeEleccionCasi && !e.decisionCasi) {
+    const parcial = ev.danoRecibido > 0 ? `asumir ${ev.danoRecibido} de daño` : "asumir consecuencias narrativas";
+    bloques.push(`<div class="am-t-bloque"><p>Casi éxito: ¿lo consigue?</p><div class="am-t-botones">
+      <button type="button" class="am-boton am-rojo" data-am="casi-asumir"><i class="fa-solid fa-fire" inert></i><span>Sí, ${parcial}</span></button>
+      <button type="button" class="am-boton am-claro" data-am="casi-atras"><i class="fa-solid fa-person-walking-arrow-loop-left" inert></i><span>Echarse atrás</span></button></div></div>`);
+  }
+  const casiResuelto = !ev.exigeEleccionCasi || e.decisionCasi === "asumir";
+  if (ev.otorgaOportunidad && !e.oportunidadAnotada) {
+    bloques.push(`<div class="am-t-bloque"><p>Ups: aparece una oportunidad</p><div class="am-t-botones">
+      <button type="button" class="am-boton am-claro" data-am="oportunidad"><i class="fa-solid fa-lightbulb" inert></i><span>Apuntar +2 a la P en su próxima acción con otro enfoque</span></button></div></div>`);
+  }
+  const conseq = [];
+  if (casiResuelto && ev.danoInfligido > 0 && !e.infligido) {
+    const total = ev.danoInfligido + (e.premio === "dano" ? 2 : 0);
+    conseq.push(`<button type="button" class="am-boton am-rojo" data-am="infligir"><i class="fa-solid fa-crosshairs" inert></i><span>Hacer ${total} de daño${e.objetivo ? ` a ${esc(e.objetivo.nombre)}` : " al objetivo"}</span></button>`);
+  }
+  if (casiResuelto && ev.danoRecibido > 0 && !e.recibido) {
+    conseq.push(`<button type="button" class="am-boton" data-am="recibir"><i class="fa-solid fa-heart-crack" inert></i><span>${esc(e.actorNombre)} recibe ${ev.danoRecibido}</span></button>`);
+    conseq.push(`<button type="button" class="am-boton am-claro" data-am="sin-dano" data-tooltip="Si no procede el daño, el dejota se queda 1 punto de puteo"><i class="fa-solid fa-hand" inert></i><span>Sin daño: +1 puteo al dejota</span></button>`);
+  }
+  if (casiResuelto && !ev.danoRecibido && ev.resultado === "casi" && e.decisionCasi === "asumir" && !e.recibido) {
+    conseq.push(`<button type="button" class="am-boton am-claro" data-am="sin-dano"><i class="fa-solid fa-hand" inert></i><span>Consecuencia narrativa: +1 puteo al dejota</span></button>`);
+  }
+  if (ev.exigeTaraOCalidad && !e.desastreResuelto) {
+    conseq.push(`<button type="button" class="am-boton am-rojo" data-am="desastre-tara"><i class="fa-solid fa-bandage" inert></i><span>Tara temporal</span></button>`);
+    conseq.push(`<button type="button" class="am-boton am-claro" data-am="desastre-calidad"><i class="fa-solid fa-screwdriver-wrench" inert></i><span>${e.movida === "defenderse" ? "–1 a la Protección" : "–1 a la Calidad del objeto"}</span></button>`);
+  }
+  if (ev.taraFija && !e.desastreResuelto) conseq.push(`<button type="button" class="am-boton am-rojo" data-am="tara-fija"><i class="fa-solid fa-bandage" inert></i><span>Tara «${esc(ev.taraFija)}»</span></button>`);
+  if (ev.proteccionCobertura && casiResuelto && !e.cobertura) conseq.push(`<button type="button" class="am-boton" data-am="cobertura"><i class="fa-solid fa-shield-halved" inert></i><span>Protección 3 mientras no se mueva</span></button>`);
+  if (conseq.length) bloques.push(`<div class="am-t-bloque"><p>Consecuencias${ev.resultado === "desastre" ? " · el dejota elige" : ""}</p><div class="am-t-botones">${conseq.join("")}</div></div>`);
+
+  // Cambiar el resultado: flipadas del pejota (si no ha salido bien) y taras marcadas por otros (si no ha salido fatal)
+  const cambiar = [];
+  if (!["exito", "aCien"].includes(ev.resultado)) cambiar.push(`<button type="button" class="am-boton" data-am="flipada"><i class="fa-solid fa-bolt" inert></i><span>Usar una flipada</span></button>`);
+  if (ev.resultado !== "desastre") cambiar.push(`<button type="button" class="am-boton am-claro" data-am="putear"><i class="fa-solid fa-biohazard" inert></i><span>Marcarle una tara (1 de puteo)</span></button>`);
+  if (cambiar.length) bloques.push(`<div class="am-t-bloque"><p>¿Cambiar el resultado?</p><div class="am-t-botones">${cambiar.join("")}</div></div>`);
+
+  const chips = e.desglose.map(dd => `<span class="am-chip-mod">${esc(dd.etiqueta)} ${dd.valor > 0 ? "+" : ""}${dd.valor}</span>`).join("");
+  return `<div class="am-tarjeta" data-resultado="${ev.resultado}">
+    <div class="am-t-cab"><img src="${e.actorImg}" alt="">
+      <div><div class="am-t-movida">${esc(mov.nombre)}${e.arma ? ` · ${esc(e.arma.nombre)}` : ""}</div>
+      <div class="am-t-sub"><b>${nombreInep(e.ineptitud)} ${e.ineptitudValor}%</b> contra <b>P${e.pEfectiva}</b> · amenaza ${am.grado.toLowerCase()}${pnj}</div></div></div>
+    ${chips ? `<div style="padding:.35rem .6rem 0">${chips}</div>` : ""}
+    <div class="am-t-dados">
+      <div class="am-t-lectura ${ev.bienIneptitud ? "am-bien" : "am-mal"}"><span>Decenas y unidades</span>
+        <strong><i class="am-d10 am-dec">${ev.decenas}</i><i class="am-d10">${ev.unidades}</i> ${ev.textoPorcentaje}</strong>
+        <small>${ev.aCien ? "¡100!" : ev.ceroIzquierda ? "Cero a la izquierda" : ev.bienIneptitud ? `Supera su ${ev.ineptitudValor}%` : `No pasa de su ${ev.ineptitudValor}%`}</small></div>
+      <div class="am-t-lectura ${ev.bienAmenaza ? "am-bien" : "am-mal"}"><span>Unidades contra la amenaza</span>
+        <strong>${ev.valorUnidades} <small style="font-size:1rem">vs</small> P${e.pEfectiva}</strong>
+        <small>${ev.bienAmenaza ? "La amenaza no le afecta" : "La amenaza le afecta"}</small></div>
+    </div>
+    <div class="am-t-resultado am-${ev.resultado}"><span class="am-t-icono"></span><div><div class="am-t-palabra">${res.palabra}</div><div class="am-t-sentido">${res.sentido}</div></div></div>
+    <p class="am-t-texto">${esc(texto)}</p>
+    ${bloques.join("")}
+    ${e.historial.length ? `<div class="am-t-historial">${e.historial.map(h => `<div>${esc(h)}</div>`).join("")}</div>` : ""}
+  </div>`;
+}
+
+async function guardar(mensaje, estado) {
+  const cambios = { content: tarjeta(estado), [`flags.${ID}.chequeo`]: estado };
+  if (mensaje.isOwner) return mensaje.update(cambios);
+  emitirSocket({ accion: "actualizarMensaje", messageId: mensaje.id, cambios });
+}
+
+/* ───────────── Acciones de la tarjeta ───────────── */
+async function elegirEfecto(titulo, icono, nombres, ayuda) {
+  const opciones = nombres.map(n => `<option>${esc(n)}</option>`).join("");
+  return DialogV2.prompt({
+    window: { title: titulo, icon: icono },
+    content: `<div class="mr-accion-mutante am-dialogo-cuerpo"><p class="am-ayuda-movida">${ayuda}</p>
+      ${nombres.length ? `<label class="am-campos"><span class="am-etiqueta">¿Cuál?</span><select name="nombre" class="am-select">${opciones}</select></label>` : ""}
+      <label class="am-campos"><span class="am-etiqueta">Efecto</span><select name="efecto" class="am-select">${Object.entries(EFECTOS).map(([k, v]) => `<option value="${k}">${v}</option>`).join("")}</select></label></div>`,
+    ok: { label: "Hacerlo", icon: "fa-solid fa-check", callback: (_e, b) => ({ nombre: b.form.nombre?.value ?? "", efecto: b.form.efecto.value }) },
+    rejectClose: false
+  });
+}
+
+/** Aplica tortilla, tercer dado o repetir. `mejorar` = flipada (elige lo mejor) o tara (elige lo peor). */
+async function aplicarEfecto(estado, efecto, mejorar, quien) {
+  const { decenas: d, unidades: u } = estado.ev;
+  let nd = d, nu = u, nota;
+  if (efecto === "tortilla") { ({ decenas: nd, unidades: nu } = vueltaALaTortilla(d, u)); nota = `vuelta a la tortilla: ${estado.ev.textoPorcentaje} → ${vueltaALaTortilla(d, u).textoPorcentaje}`; }
+  else if (efecto === "repetir") { [nd, nu] = await tirarD10(2); nota = `repite la tirada: ${estado.ev.textoPorcentaje} → ${evaluar(estado, nd, nu).textoPorcentaje}`; }
+  else {
+    const [t] = await tirarD10(1, ["tercero"]);
+    const a = evaluar(estado, t, u), b = evaluar(estado, d, t);
+    const r = await DialogV2.wait({
+      window: { title: `Tercer dado: ha salido un ${t}`, icon: "fa-solid fa-dice-d10" },
+      content: `<div class="mr-accion-mutante am-dialogo-cuerpo"><p>${quien} decide qué dado cambia por el ${t}${mejorar ? "" : " (para empeorar la tirada)"}:</p></div>`,
+      buttons: [
+        { action: "dec", label: `Decenas: ${a.textoPorcentaje} (${RES[a.resultado].palabra})`, icon: "fa-solid fa-arrow-left" },
+        { action: "uni", label: `Unidades: ${b.textoPorcentaje} (${RES[b.resultado].palabra})`, icon: "fa-solid fa-arrow-right" }
+      ],
+      rejectClose: false
+    });
+    if (!r) return false;
+    if (r === "dec") nd = t; else nu = t;
+    nota = `tercer dado (${t}) en las ${r === "dec" ? "decenas" : "unidades"}: ${estado.ev.textoPorcentaje} → ${evaluar(estado, nd, nu).textoPorcentaje}`;
+  }
+  estado.dados = { d: nd, u: nu };
+  estado.ev = evaluar(estado, nd, nu);
+  return nota;
+}
+
+const HANDLERS = {
+  async flipada(estado, actor) {
+    if (!actor?.isOwner) return ui.notifications.warn("Solo el jugador del pejota puede activar sus flipadas.");
+    const s = actor.system;
+    const rasgos = ["concepto", "lugarNacimiento", "residencia", "quieresCargarte", "jugariasPellejo"].filter(k => s[k] && !s.trasfondoUsado[k]).map(k => `${s[k]} (rasgo de trasfondo)`);
+    const todas = [...ORDEN_INEPTITUDES.flatMap(k => s.flipadas[k]), ...rasgos].filter(f => f && !estado.flipadasUsadas.includes(f));
+    const r = await elegirEfecto("Usar una flipada", "fa-solid fa-bolt", todas,
+      "Si la ficción la justifica y el dejota está de acuerdo, una flipada cambia una tirada que no ha sido un éxito. Puedes activar varias en el mismo chequeo (cada una, una vez). Los rasgos de trasfondo valen una vez por aventura.");
+    if (!r) return false;
+    if (r.nombre.endsWith("(rasgo de trasfondo)")) {
+      const k = ["concepto", "lugarNacimiento", "residencia", "quieresCargarte", "jugariasPellejo"].find(c => `${s[c]} (rasgo de trasfondo)` === r.nombre);
+      if (k) await actor.update({ [`system.trasfondoUsado.${k}`]: true });
+    }
+    const nota = await aplicarEfecto(estado, r.efecto, true, actor.name);
+    if (!nota) return false;
+    estado.flipadasUsadas.push(r.nombre.replace(" (rasgo de trasfondo)", ""));
+    estado.historial.push(`Flipada «${r.nombre}»: ${nota}.`);
+  },
+
+  async putear(estado, actor) {
+    if (!actor) return false;
+    const taras = actor.todasLasTaras.map(t => t.nombre).filter(t => !estado.tarasMarcadas.includes(t));
+    if (!taras.length) return ui.notifications.warn(`${actor.name} no tiene taras que marcar.`);
+    const esDejota = game.user.isGM;
+    const pagador = esDejota ? null : (game.user.character ?? game.actors.find(a => a.type === "pejota" && a.isOwner && a.id !== actor.id));
+    if (!esDejota && (!pagador || pagador.id === actor.id)) return ui.notifications.warn("Para putear a otro pejota tienes que llevar el tuyo (asígnatelo en la configuración de usuario).");
+    const reserva = esDejota ? obtenerPuteoDejota() : pagador.system.puteo.value;
+    if (reserva < 1) return ui.notifications.warn(esDejota ? "No te quedan puntos de puteo en la reserva del dejota." : `${pagador.name} no tiene puntos de puteo.`);
+    const r = await elegirEfecto(`Putear a ${actor.name}`, "fa-solid fa-biohazard", taras,
+      `Pagas 1 punto de puteo (${esDejota ? "reserva del dejota" : pagador.name}: ${reserva}), que pasa a ${actor.name}. La tara tiene que tener sentido en lo que está haciendo; su efecto dura hasta el final de su próxima acción.`);
+    if (!r) return false;
+    const nota = await aplicarEfecto(estado, r.efecto, false, esDejota ? "El dejota" : pagador.name);
+    if (!nota) return false;
+    if (esDejota) await ajustarPuteoDejota(-1); else await pagador.ajustarPuteo(-1);
+    if (actor.isOwner) await actor.ajustarPuteo(1); else emitirSocket({ accion: "actualizarActor", actorUuid: actor.uuid, cambios: { "system.puteo.value": actor.system.puteo.value + 1 } });
+    estado.tarasMarcadas.push(r.nombre);
+    estado.historial.push(`${esDejota ? "El dejota" : pagador.name} marca «${r.nombre}» (1 de puteo para ${actor.name}): ${nota}.`);
+  },
+
+  async "casi-asumir"(estado) { estado.decisionCasi = "asumir"; estado.historial.push("Asume las consecuencias parciales y lo consigue."); },
+  async "casi-atras"(estado) { estado.decisionCasi = "atras"; estado.historial.push("Se echa atrás: como si no hubiera hecho la movida."); },
+
+  async "acien-dano"(estado) { estado.premio = "dano"; estado.historial.push("Premio de ¡a cien!: +2 al daño."); },
+  async "acien-dados"(estado, actor) { if (actor) await actor.update({ "system.aCienTresDados": true }); estado.premio = "dados"; estado.historial.push("Premio de ¡a cien!: tres dados en su próximo chequeo."); },
+  async "acien-tara"(estado) {
+    const obj = estado.objetivo ? await fromUuid(estado.objetivo.uuid) : game.user.targets.first()?.actor;
+    if (obj?.type === "penejota") await obj.update({ "system.tarasMarcadas": obj.system.tarasMarcadas + 1 });
+    estado.premio = "tara"; estado.historial.push(`Premio de ¡a cien!: marca gratis una tara${obj ? ` de ${obj.name}` : " de un penejota o amenaza"}.`);
+  },
+
+  async oportunidad(estado, actor) { if (actor) await actor.setFlag(ID, "oportunidad", true); estado.oportunidadAnotada = true; estado.historial.push("Oportunidad apuntada: +2 a la P en su próxima acción si cambia de enfoque."); },
+
+  async infligir(estado) {
+    const obj = estado.objetivo ? await fromUuid(estado.objetivo.uuid) : game.user.targets.first()?.actor;
+    if (!obj) return ui.notifications.warn("Fija un objetivo (tecla T sobre su token) para aplicarle el daño.");
+    const dano = estado.ev.danoInfligido + (estado.premio === "dano" ? 2 : 0);
+    let res;
+    if (obj.isOwner) res = await obj.recibirDano(dano); else emitirSocket({ accion: "recibirDanoActor", actorUuid: obj.uuid, dano });
+    estado.infligido = true;
+    estado.historial.push(`${obj.name} recibe ${dano} de daño${res?.proteccionAplicada ? ` (${res.proteccionAplicada} se los come la Protección)` : ""}${obj.system.grupo ? ": caen tantos del grupo como puntos" : ""}.`);
+    if (res?.golpeBrutal) estado.historial.push(`Golpe brutal: si ${obj.name} no está rematado, gana una tara permanente.`);
+  },
+
+  async recibir(estado, actor) {
+    if (!actor?.isOwner && !game.user.isGM) return ui.notifications.warn("Que lo aplique su jugador o el dejota.");
+    const res = await actor.recibirDanoConEleccion(estado.ev.danoRecibido);
+    if (!res) return false;
+    estado.recibido = true;
+    estado.historial.push(res.convertidaAPermanente !== undefined ? res.mensaje : `${actor.name} se tacha ${res.danoNeto} de Salud${res.proteccionAplicada ? ` (la Protección para ${res.proteccionAplicada})` : ""}.`);
+  },
+
+  async "sin-dano"(estado) {
+    if (!game.user.isGM) return ui.notifications.warn("Esto lo decide el dejota.");
+    await ajustarPuteoDejota(1);
+    estado.recibido = true;
+    estado.historial.push("El dejota no aplica daño y se queda 1 punto de puteo de la reserva cósmica.");
+  },
+
+  async "desastre-tara"(estado, actor) {
+    const r = await DialogV2.prompt({
+      window: { title: "Tara temporal por el desastre", icon: "fa-solid fa-bandage" },
+      content: `<div class="mr-accion-mutante am-dialogo-cuerpo"><label class="am-campos"><span class="am-etiqueta">Tara temporal</span>
+        <select name="idea" class="am-select">${TARAS_TEMPORALES.map(t => `<option>${esc(t)}</option>`).join("")}</select>
+        <input type="text" name="propia" class="am-linea" placeholder="…o una a medida (Atontao, Chamuscado…)"></label></div>`,
+      ok: { label: "Ponerla", callback: (_e, b) => b.form.propia.value.trim() || b.form.idea.value }, rejectClose: false
+    });
+    if (!r) return false;
+    await HANDLERS._ponerTara(estado, actor, r);
+  },
+
+  async "tara-fija"(estado, actor) { await HANDLERS._ponerTara(estado, actor, estado.ev.taraFija); },
+
+  async _ponerTara(estado, actor, tara) {
+    if (actor.system.tarasTemporales.length < 3) {
+      if (actor.isOwner) await actor.update({ "system.tarasTemporales": [...actor.system.tarasTemporales, tara] });
+      else emitirSocket({ accion: "actualizarActor", actorUuid: actor.uuid, cambios: { "system.tarasTemporales": [...actor.system.tarasTemporales, tara] } });
+      estado.historial.push(`${actor.name} gana la tara temporal «${tara}».`);
+    } else {
+      estado.historial.push(`${actor.name} ya tiene tres taras temporales: «${tara}» obliga a pasar una a permanente (desde su ficha).`);
+    }
+    estado.desastreResuelto = true;
+  },
+
+  async "desastre-calidad"(estado, actor) {
+    if (estado.movida === "defenderse") {
+      const r = await actor.degradarProteccion();
+      estado.historial.push(r ? `${r.nombre} pierde un punto de Protección (queda en ${r.proteccionRestante}).` : `${actor.name} no lleva protección que estropear.`);
+    } else {
+      const item = estado.arma ? actor.items.get(estado.arma.id) : null;
+      const r = await item?.degradarCalidad();
+      estado.historial.push(r ? `${item.name} pierde un punto de Calidad${r.roto ? ": se rompe" : ""}.` : "El objeto que usaba pierde un punto de Calidad (apúntalo en el inventario).");
+    }
+    estado.desastreResuelto = true;
+  },
+
+  async cobertura(estado, actor) { await actor.update({ "system.cobertura": 3 }); estado.cobertura = true; estado.historial.push(`${actor.name} se cubre: Protección 3 mientras nadie se mueva.`); }
+};
+
 export function escucharChat() {
   alRenderizarMensaje((mensaje, html) => {
-    const estado = mensaje.flags?.[ID];
-    if (!estado?.evaluacion) return;
-
-    html.querySelectorAll("[data-am-accion]").forEach(btn => {
-      btn.addEventListener("click", async ev => {
-        ev.preventDefault();
-        const accion = btn.dataset.amAccion;
+    const estado = mensaje.flags?.[ID]?.chequeo;
+    if (!estado) return;
+    html.querySelectorAll("[data-am]").forEach(b => b.addEventListener("click", async ev => {
+      ev.preventDefault();
+      b.disabled = true;
+      try {
         const copia = foundry.utils.deepClone(estado);
-        const actor = copia.actorUuid ? await fromUuid(copia.actorUuid) : null;
-        const objetivo = copia.objetivoUuid ? await fromUuid(copia.objetivoUuid) : (game.user.targets.first()?.actor ?? null);
-
-        if (accion === "tortilla") {
-          const inv = vueltaALaTortilla(copia.evaluacion.decenas, copia.evaluacion.unidades);
-          copia.historial.push(`Flipada «Vuelta a la tortilla»: ${copia.evaluacion.textoPorcentaje} → ${inv.textoPorcentaje}`);
-          copia.evaluacion = evaluarChequeo({
-            decenas: inv.decenas,
-            unidades: inv.unidades,
-            ineptitudValor: copia.evaluacion.ineptitudValor,
-            precariedadEfectiva: copia.evaluacion.precariedadEfectiva,
-            precariedadBase: copia.evaluacion.precariedadBase,
-            movidaClave: copia.movidaClave,
-            esCuerpoACuerpo: copia.esCuerpoACuerpo,
-            danoArma: copia.danoArma,
-            atacantesExtra: copia.atacantesExtra,
-            danoParcialFijo: copia.danoParcialFijo,
-            danoTotalFijo: copia.danoTotalFijo
-          });
-          await guardarEstadoMensaje(mensaje, copia);
-        } else if (accion === "tercer-dado") {
-          const r3 = await new Roll("1d10").evaluate();
-          const d3 = r3.total % 10;
-          const res3 = aplicarTercerDado({
-            decenas: copia.evaluacion.decenas,
-            unidades: copia.evaluacion.unidades,
-            tercerDado: d3,
-            sustituir: "mejor",
-            ineptitudValor: copia.evaluacion.ineptitudValor,
-            precariedadEfectiva: copia.evaluacion.precariedadEfectiva,
-            precariedadBase: copia.evaluacion.precariedadBase,
-            movidaClave: copia.movidaClave
-          });
-          copia.historial.push(`Flipada «Tercer dado» (salió ${d3}): sustituye ${res3.elegido} → ${res3.evaluacion.textoPorcentaje}`);
-          copia.evaluacion = res3.evaluacion;
-          await guardarEstadoMensaje(mensaje, copia);
-        } else if (accion === "repetir") {
-          const rr = await new Roll("2d10").evaluate();
-          const [nd, nu] = rr.terms[0].results.map(x => x.result % 10);
-          copia.historial.push(`Flipada «Repetir tirada»: ${copia.evaluacion.textoPorcentaje} → ${nd}${nu}`);
-          copia.evaluacion = evaluarChequeo({
-            decenas: nd,
-            unidades: nu,
-            ineptitudValor: copia.evaluacion.ineptitudValor,
-            precariedadEfectiva: copia.evaluacion.precariedadEfectiva,
-            precariedadBase: copia.evaluacion.precariedadBase,
-            movidaClave: copia.movidaClave,
-            esCuerpoACuerpo: copia.esCuerpoACuerpo,
-            danoArma: copia.danoArma,
-            atacantesExtra: copia.atacantesExtra,
-            danoParcialFijo: copia.danoParcialFijo,
-            danoTotalFijo: copia.danoTotalFijo
-          });
-          await guardarEstadoMensaje(mensaje, copia);
-        } else if (accion === "putear-tirada") {
-          const puteoActualDJ = obtenerPuteoDejota();
-          if (puteoActualDJ <= 0) {
-            return ui.notifications.warn("El Dejota no tiene Puntos de Puteo disponibles en su reserva.");
-          }
-          const r3 = await new Roll("1d10").evaluate();
-          const d3 = r3.total % 10;
-          const peor3 = aplicarTercerDado({
-            decenas: copia.evaluacion.decenas,
-            unidades: copia.evaluacion.unidades,
-            tercerDado: d3,
-            sustituir: "peor",
-            ineptitudValor: copia.evaluacion.ineptitudValor,
-            precariedadEfectiva: copia.evaluacion.precariedadEfectiva,
-            precariedadBase: copia.evaluacion.precariedadBase,
-            movidaClave: copia.movidaClave
-          });
-          await ajustarPuteoDejota(-1);
-          if (actor?.type === "pejota") {
-            const pPj = (actor.system.puteo?.value ?? 1) + 1;
-            if (actor.isOwner) await actor.update({ "system.puteo.value": pPj });
-            else emitirSocket({ accion: "actualizarActor", actorUuid: actor.uuid, cambios: { "system.puteo.value": pPj } });
-          }
-          copia.historial.push(`¡PUTEO DEL DEJOTA! (3.er dado ${d3} sustituye ${peor3.elegido} → ${peor3.evaluacion.textoPorcentaje}). ${copia.actorNombre} gana +1 Punto de Puteo.`);
-          copia.evaluacion = peor3.evaluacion;
-          await guardarEstadoMensaje(mensaje, copia);
-        } else if (accion === "acien-dano") {
-          copia.evaluacion.danoInfligido = (copia.evaluacion.danoInfligido || 0) + 2;
-          copia.bonoACienAplicado = true;
-          copia.historial.push("Ventaja ¡A cien! aplicada: +2 puntos de daño en este ataque.");
-          await guardarEstadoMensaje(mensaje, copia);
-        } else if (accion === "acien-3d10") {
-          if (actor) await actor.update({ "system.bonoACien3d10": true });
-          copia.bonoACienAplicado = true;
-          copia.historial.push("Ventaja ¡A cien! aplicada: tirará 3d10 en su próximo chequeo.");
-          await guardarEstadoMensaje(mensaje, copia);
-        } else if (accion === "acien-tara") {
-          if (objetivo?.type === "penejota") {
-            const nuevas = (objetivo.system.tarasMarcadasTurno ?? 0) + 1;
-            await objetivo.update({ "system.tarasMarcadasTurno": nuevas });
-          }
-          copia.bonoACienAplicado = true;
-          copia.historial.push(`Ventaja ¡A cien! aplicada: tara marcada gratis en ${objetivo?.name ?? "el objetivo"}.`);
-          await guardarEstadoMensaje(mensaje, copia);
-        } else if (accion === "casi-asumir") {
-          copia.decisionCasi = "asumir";
-          if (copia.evaluacion.danoRecibido === 0) {
-            await ajustarPuteoDejota(+1);
-            copia.historial.push("Casi éxito asumido (sin daño físico): el Dejota gana +1 Punto de Puteo.");
-          } else {
-            copia.historial.push(`Casi éxito asumido: consigue el objetivo sufriendo ${copia.evaluacion.danoRecibido} daño parcial.`);
-          }
-          await guardarEstadoMensaje(mensaje, copia);
-        } else if (accion === "casi-retirarse") {
-          copia.decisionCasi = "retirarse";
-          copia.evaluacion.danoRecibido = 0;
-          copia.evaluacion.danoInfligido = 0;
-          await guardarEstadoMensaje(mensaje, copia);
-        } else if (accion === "anotar-oportunidad") {
-          if (actor) await actor.update({ "system.oportunidadUps": true });
-          copia.oportunidadAnotada = true;
-          copia.historial.push(`Oportunidad anotada en la ficha de ${copia.actorNombre} (+2 a la P en la siguiente acción).`);
-          await guardarEstadoMensaje(mensaje, copia);
-        } else if (accion === "bajar-reloj") {
-          const actual = Number(game.settings.get(ID, "relojTiempo")) || 6;
-          const nuevo = Math.max(0, actual - 2);
-          if (game.user.isGM) await game.settings.set(ID, "relojTiempo", nuevo);
-          copia.historial.push(`Reloj de «Luchar contra el tiempo» reducido de P${actual} a P${nuevo}.`);
-          await guardarEstadoMensaje(mensaje, copia);
-        } else if (accion === "infligir-dano") {
-          if (!objetivo) return ui.notifications.warn("Selecciona un token objetivo en el mapa para aplicarle el daño.");
-          if (objetivo.isOwner || game.user.isGM) {
-            await objetivo.recibirDano(copia.evaluacion.danoInfligido);
-          } else {
-            emitirSocket({ accion: "recibirDanoActor", actorUuid: objetivo.uuid, dano: copia.evaluacion.danoInfligido });
-          }
-          copia.danoInfligidoAplicado = true;
-          copia.historial.push(`Infligidos ${copia.evaluacion.danoInfligido} puntos de daño a ${objetivo.name}.`);
-          await guardarEstadoMensaje(mensaje, copia);
-        } else if (accion === "sufrir-dano") {
-          if (!actor) return;
-          const res = await actor.recibirDano(copia.evaluacion.danoRecibido);
-          copia.danoRecibidoAplicado = true;
-          copia.historial.push(`${actor.name} recibe ${res.danoNeto} daño neto (${res.proteccionAplicada} absorbido por Protección).`);
-          await guardarEstadoMensaje(mensaje, copia);
-        } else if (accion === "convalidar-tara") {
-          if (!actor) return;
-          const tarasTempSugeridas = CATALOGO_TARAS.filter(t => t.tipo === "temporal").map(t => t.nombre);
-          const opcionesTaras = tarasTempSugeridas.map(n => `<option value="${esc(n)}">${esc(n)}</option>`).join("");
-          const elegida = await DialogV2.prompt({
-            window: { title: "Convalidar daño por Tara temporal", icon: "fa-solid fa-bandage" },
-            content: `<div class="mr-accion-mutante"><p>Elige o escribe la <b>Tara temporal</b> que sufres a cambio de ignorar los <b>${copia.evaluacion.danoRecibido} puntos de daño</b>:</p>
-              <select id="am-sel-tara" style="width:100%;margin-bottom:6px">${opcionesTaras}</select>
-              <input type="text" name="taraPersonalizada" placeholder="O escribe aquí una tara temporal a medida…"></div>`,
-            ok: {
-              label: "Convalidar daño",
-              callback: (_ev, button) => button.form.taraPersonalizada.value.trim() || button.form.querySelector("#am-sel-tara").value
-            },
-            rejectClose: false
-          });
-          if (!elegida) return;
-          const res = await actor.convalidarDano(elegida);
-          if (!res?.ok) return ui.notifications.warn(res?.mensaje || "No se pudo convalidar el daño.");
-          copia.danoRecibidoAplicado = true;
-          copia.historial.push(res.mensaje);
-          await guardarEstadoMensaje(mensaje, copia);
-        } else if (accion === "desastre-tara") {
-          if (!actor) return;
-          const res = await actor.convalidarDano("Secuela de desastre");
-          copia.desastreResuelto = true;
-          copia.historial.push(res?.mensaje || "Tara temporal añadida por Desastre.");
-          await guardarEstadoMensaje(mensaje, copia);
-        } else if (accion === "desastre-calidad") {
-          if (!actor) return;
-          if (copia.movidaClave === "defenderse") {
-            const deg = await actor.degradarProteccion();
-            copia.historial.push(deg ? `${deg.nombre} pierde 1 punto de Protección (queda en ${deg.proteccionRestante}).` : "Sin armadura que degradar.");
-          } else if (copia.armaId) {
-            const item = actor.items.get(copia.armaId);
-            if (item) {
-              const deg = await item.degradarCalidad();
-              copia.historial.push(`${item.name} pierde 1 punto de Calidad (pasa a Calidad ${deg.calidadNueva}).`);
-            }
-          } else {
-            copia.historial.push("El objeto empleado pierde 1 punto de Calidad por el Desastre.");
-          }
-          copia.desastreResuelto = true;
-          await guardarEstadoMensaje(mensaje, copia);
-        }
-      });
-    });
+        const actor = await fromUuid(copia.actorUuid);
+        const r = await HANDLERS[b.dataset.am]?.(copia, actor);
+        if (r !== false && r?.constructor?.name !== "Notification") await guardar(mensaje, copia);
+      } finally { b.disabled = false; }
+    }));
   });
 }

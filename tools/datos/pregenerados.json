@@ -1,0 +1,236 @@
+[
+ {
+  "nombre": "Fidelkastro",
+  "cita": "De verdad que lo siento, hombre. No veníamos aquí a hacer daño. Deja que te cuente…",
+  "paginaPdf": 40,
+  "pagina": 38,
+  "nombreReal": "Gregorio Aldeiturriaga",
+  "concepto": "Guerrillero de la Causa (líder del comando)",
+  "nacimiento": "San Sebastián",
+  "cargarte": "El Imperio Orujo",
+  "pellejo": "Los líderes de Acción Mutante",
+  "ineptitudes": {
+   "torpeza": {
+    "valor": 30,
+    "flipada": "Disparar a las piernas"
+   },
+   "debilidad": {
+    "valor": 55,
+    "flipada": "Aguantar el sueño"
+   },
+   "estupidez": {
+    "valor": 73,
+    "flipada": "Ojo en la nuca"
+   },
+   "asocialidad": {
+    "valor": 42,
+    "flipada": "Discursos imbatibles"
+   }
+  },
+  "taras": [
+   "Intensito (Asocialidad)"
+  ],
+  "salud": 12,
+  "pasta": 300,
+  "puteo": 1,
+  "extras": "Fusil tuneado (daño 4/5, inventario 4, recarga 6, Calidad 2). Chaqueta policial robada (Protección 1). Puedes reparar ambos objetos gratis antes de cada nueva aventura.",
+  "aspecto": "Tu expresión oscila entre la serenidad zen y el ligero mosqueo, y tu manera de hablar es un epítome de la expresividad vasca. Tienes roña perpetua bajo las uñas y ojos en la nuca. Bueno, solo uno, y bastante asqueroso (parece un grano infectado), pero sirve para que no te sorprendan, aunque a veces puede despistarte si lo que pasa por detrás reclama más su atención que lo que tienes por delante. Cuando necesitas usar tu tercer ojo te pones la visera de tu gorra de camionero hacia delante.",
+  "personalidad": "Eres un tipo intensito, con argumentos para todo y capaz de poner en jaque al más pintado en una conversación de bar. Te haces el duro, pero prefieres dialogar a darte de puñetazos a la primera de cambio. Sueles colar anécdotas a discreción e irte por los cerros de Úbeda.",
+  "trasfondo": "Desconoces si tu tercer ojo mutó de manera natural o si fue fruto de una manipulación genética. Por lo poco que has podido averiguar, tus progenitores desaparecieron durante un viaje del Imserso, por lo que supone que fuiste un hijo muy tardío o fruto de algún tipo de terapia de fecundación asistida. Tras eso, fuiste dado en adopción. La frustración sobre tu pasado se convirtió en rebeldía y pronto te hiciste simpatizante de la Causa Mutante. Fuiste uno de los primeros radicales que revolotearon alrededor del comando de Acción Mutante original. Estabas listo para pasar a la acción cuando las noticias hablaron de la muerte de Yarritu. Tras llorar por la desaparición de tus héroes, pero con la esperanza de que la Causa sobreviviera, seguiste con los planes previstos. Bueno, planes reales había pocos, pero tenías una libreta repleta de ideas para propagar la lucha de Acción Mutante. Después de llevar algunas a cabo, comenzaste a ganarte un nombre entre los mutantes… y la atención de la policía, que estuvo a punto de atraparte y que te obligó a abandonar tu tierra para esconderte en los desiertos del sur, concretamente en Almería, donde pasaste unos cuantos años trabajando en invernaderos de reprotomates y reactivando tu militancia a pequeña escala. No ha sido fácil, pero has montado una célula bastante maja con la que pretendes liarla cada vez más gorda."
+ },
+ {
+  "nombre": "Mantécora",
+  "cita": "¿Estás diciendo que este suéter no me cabe? ¡¿Es eso lo que estás diciendo?!",
+  "paginaPdf": 41,
+  "pagina": 39,
+  "nombreReal": "Olga Garaikoechea",
+  "concepto": "Pija renegada (y repartidora de mantecaos)",
+  "nacimiento": "Vitoria-Gasteiz",
+  "cargarte": "A Vanesa Gordobil y a sus laboratorios Elbete",
+  "pellejo": "Las víctimas de experimentos",
+  "ineptitudes": {
+   "torpeza": {
+    "valor": 41,
+    "flipada": "Fuego de cobertura"
+   },
+   "debilidad": {
+    "valor": 20,
+    "flipada": "Brazos titánicos"
+   },
+   "estupidez": {
+    "valor": 64,
+    "flipada": "Título universitario"
+   },
+   "asocialidad": {
+    "valor": 75,
+    "flipada": "Intimidante"
+   }
+  },
+  "taras": [
+   "Paciencia nula"
+  ],
+  "salud": 13,
+  "pasta": 1000,
+  "puteo": 1,
+  "extras": "Fusil láser, al que llamas Cimbrel (daño 4/6, inventario 6, recarga 8, Calidad 2; puedes repararlo gratis antes de cada próxima aventura). +1 a Salud (aplicado).",
+  "aspecto": "Cerca de metro ochenta de mujer, con un desproporcionado pecho palomo musculado y brazos enormes. Tienes problemas para encontrar ropa, así que haces lo que puedes con tops y suéteres elásticos. De cintura para abajo sigues conservando la silueta pijeril que te hubiera correspondido de no ser por lo de las hormonas. Como tienes problemas de equilibrio, usas botas de caña alta o de montaña varias tallas más grandes. Sueles pintarte una franja negra a la altura de los ojos para darle a tu carita de niña guapa una apariencia más intimidante.",
+  "personalidad": "Bravucona en apariencia pero niña en el fondo. Coleccionas revistas o recortes de moda. Sueltas titánicos eructos involuntarios cada vez que bebes algo con gas o te sienta mal la comida.",
+  "trasfondo": "Provienes de una familia pija a la que se le fue la mano con los suplementos hormonales. Viendo que su hermosa hija estaba creciendo a un ritmo ligeramente más lento que los niños de su edad, decidieron utilizar uno de los nuevos y revolucionarios tratamientos de los laboratorios Elbete. Los efectos secundarios tardaron un par de años en manifestarse, pero cuando llegaron fueron imparables. En cuanto tus padres quisieron reclamar, los abogados de Elbete Inc. les cerraron la boca rápidamente. Todavía no estás segura de si les callaron a base de dinero o violencia, pero sabes que acabaste peregrinando entre centros médicos y laboratorios hasta que dijiste basta. Conseguiste contactar con algunos rebeldes a través del ultranet y Fidelkastro acudió a tu llamada. Desde entonces has encontrado en la Causa Mutante un motivo para canalizar tu ira y un apoyo a tus ansias de venganza."
+ },
+ {
+  "nombre": "HDemeí",
+  "cita": "Pero entonces de follar nada, ¿o sí?",
+  "paginaPdf": 42,
+  "pagina": 40,
+  "nombreReal": "Heráclito Menéndez",
+  "concepto": "Experto (electrocomunicaciones)",
+  "nacimiento": "Hardcorecón (Madrí)",
+  "cargarte": "A los modernos",
+  "pellejo": "Tus viejos y el negocio familiar",
+  "ineptitudes": {
+   "torpeza": {
+    "valor": 53,
+    "flipada": "Sabotear tecnología"
+   },
+   "debilidad": {
+    "valor": 70,
+    "flipada": "Resistir descargas"
+   },
+   "estupidez": {
+    "valor": 35,
+    "flipada": "Jaquear sistemas"
+   },
+   "asocialidad": {
+    "valor": 42,
+    "flipada": "Ligoteo a discreción"
+   }
+  },
+  "taras": [
+   "Extremidades inferiores atrofiadas"
+  ],
+  "salud": 12,
+  "pasta": 1000,
+  "puteo": 1,
+  "extras": "Cacharro aerodeslizador (tu Yegua): lo has ido armando desde pequeño y es único en su especie. Es un trasto imprevisible que da tantos sustos como alegrías, pero te permite gravitar alrededor de la zona de operaciones y hacer de soporte a los tuyos desde la distancia. Puedes reparar gratis los puntos de Estructura perdida antes de cada nueva aventura. La Yegua Precariedad 6 Leñazo 3 Estructura 6 Flipadas Turbinas de suspensión Pantalla de camuflaje: Te permite fusionarte con el entorno como un camaleón, pero consume mogollón de energía y apenas puede usarse unos segundos, a menos que esté conectada a una red eléctrica. Ordenador de a bordo con conexiones analógicas. Taras Filtros chungos: Las turbinas pillan polvo cada dos por tres. Batería regulera: Debe conectarse a la corriente al menos durante cinco horas al día.",
+  "aspecto": "Tu referente estético siempre ha sido el rollo makinero de finales de los ochenta. Naciste con una atrofia en las extremidades inferiores, pero tuviste la suerte de que eso no afectara a tu aparato genital, que mantiene un vigor indiscutible.",
+  "personalidad": "Eres un superviviente, un vividor y un holgazán. Sueles escuchar música machacona de finales de los ochenta a todo volumen y reservas los mejores temazos para los momentos de combate. Tienes tendencia a derivar marrones cada vez que puedes. Tus bromitas y tu incapacidad de tomarte en serio casi nada suelen causar problemas en momentos críticos de las misiones. Y tus ganas de echar un polvo en los momentos más inapropiados, también.",
+  "trasfondo": "Tus padres eran técnicos y chapuzas electrónicos, así que te criaste entre, placas de potencia, fusibles y marañas de cables. Pero cuando el ayuntamiento comenzó a tocar las pelotas con temas de riesgos laborales, el negocio comenzó a irse a pique. Tu madre siguió chapuceando de manera clandestina y tu padre se dedicó al socorrido arte del hurto. La cosa no acabó muy bien y tú pasaste gran parte de tu adolescencia solo en el taller, mientras tus padres entraban y salían del trullo. Poco a poco fuiste conociendo a otros personajes cabreados del barrio, con los que montaste tus primeros pollos insurgentes. Cuando Fidelkastro pasó unas semanas en Madrí intentando encontrar apoyo para la Causa Mutante, no tardaste en simpatizar con él y sumarte a su equipo."
+ },
+ {
+  "nombre": "Golum",
+  "cita": "Lo que necesita este plan es más trilita.",
+  "paginaPdf": 43,
+  "pagina": 41,
+  "nombreReal": "Pau Calamarsa",
+  "concepto": "Experto en explosivos",
+  "nacimiento": "Tarragona",
+  "cargarte": "A los que mataron a tu padre",
+  "pellejo": "Los polis decentes",
+  "ineptitudes": {
+   "torpeza": {
+    "valor": 47,
+    "flipada": "Piel legamosa"
+   },
+   "debilidad": {
+    "valor": 52,
+    "flipada": "Subidote (cuando algo arde o explota)"
+   },
+   "estupidez": {
+    "valor": 33,
+    "flipada": "Preparar artefactos explosivos"
+   },
+   "asocialidad": {
+    "valor": 68,
+    "flipada": "Intimidante"
+   }
+  },
+  "taras": [
+   "Aspecto repugnante"
+  ],
+  "salud": 12,
+  "pasta": 1000,
+  "puteo": 1,
+  "extras": "Caja de herramientas premium (+1 a P en movidas para reparar o escoñar objetos, inventario 8). Explosivo medio casero (inventario 3, Estabilidad 5, daño 3/5; puedes reponerlo gratis antes de cada nueva aventura).",
+  "aspecto": "Cuesta acostumbrarse a tu repugnante aspecto de batracio, pero eres más escurridizo que un boquerón engrasado. Tienes cuarenta y pocos años y mides alrededor de metro sesenta, pero al ser tan delgado y andar encorvado pareces más pequeño y más viejo. Cuando te quedas en bañador, tu look ideal, pueden verse sobre tu piel innumerables muescas de metralla y otros daños derivados de explosivos, aunque milagrosamente has conservado todas sus extremidades.",
+  "personalidad": "Eres un tipo tirando a hosco y solitario, aunque te conviertes en el alma de la fiesta cuando cuentan contigo para destrozar algo (eres un tanto pirómano). Te comportas como la versión adulta del niño que usa los petardos para ver cómo revientan las cosas. Y en cuanto alguien te da confianza, te quedas en gayumbos (bueno, usas un bañador slip), porque así es como te sientes cómodo. Estás convencido de que pueden existir polis buenos como tu padre y eso te lleva a frecuentes discusiones con tus colegas del comando. A veces has filtrado algún aviso para prevenir a ciertas personas (que consideras majas) de un inminente ataque terrorista.",
+  "trasfondo": "Tu padre fue un artificiero de la policía que no acabó sus días de servicio demasiado íntegro por culpa de la incompetencia de sus altos mandos. Tu madre te crio en el odio hacia el sistema que se había cargado a su marido y, cuando fuiste mayor, te entregó el diario de notas de tu padre, donde se explican mil y una maneras de tratar con explosivos. Lástima que tu padre no fuera un hombre demasiado elocuente al escribir ni diestro al dibujar; has tenido que descubrir algunas cosas mediante prueba y error, lo cual ha sido traumático y entretenido por igual. Conociste a Fidelkastro y Güiliver en una noche de fiesta valenciana."
+ },
+ {
+  "nombre": "Juliana",
+  "cita": "[Mirada de aterradora indiferencia.]",
+  "paginaPdf": 44,
+  "pagina": 42,
+  "nombreReal": "Julia Saray Castro Solozábal",
+  "concepto": "Enfermera asesina",
+  "nacimiento": "Calatayud",
+  "cargarte": "A los malos. Los malos son los que hacen cosas malas. Tu baremo para decidir eso solo lo conoces tú",
+  "pellejo": "Los buenos. Y tu familia del comando, mientras sean buenos",
+  "ineptitudes": {
+   "torpeza": {
+    "valor": 25,
+    "flipada": "Lanzar cuchillos"
+   },
+   "debilidad": {
+    "valor": 40,
+    "flipada": "Muere, malo, muere"
+   },
+   "estupidez": {
+    "valor": 50,
+    "flipada": "Curas providenciales"
+   },
+   "asocialidad": {
+    "valor": 85,
+    "flipada": "Hablar con la mirada"
+   }
+  },
+  "taras": [
+   "Muda. Puede que también tengas un trastorno autista"
+  ],
+  "salud": 12,
+  "pasta": 300,
+  "puteo": 1,
+  "extras": "Colección original de cuchillos Ginsu: conservas los diez del set original. Sueles lanzar dos a la vez en el mismo turno (daño 2/3, inventario 3, Calidad 2). Siempre los acabas recuperando antes de la siguiente aventura. Kit de enfermería deluxe (+1 a P en movidas para curar).",
+  "aspecto": "Tienes la piel cetrina, un cuerpo esbelto y una larga melena morena. A partir de ahí comienzan los detalles inquietantes: un rostro totalmente inexpresivo, incontables cicatrices y montones de cacharros clínicos punzantes y afilados colgándote de la ropa. Nadie querría estar a tu lado si no fuera porque eres un puto ángel curativo con aquellas personas que consideras tus amigos. Pero es habitual que tengan que mantenerte al margen cada vez que se requiere algo de tacto social.",
+  "personalidad": "Te quita el sueño cuando no puedes ubicar a alguien en uno de los lados de tu espectro moral de buenas a primeras. Por eso no descansas, ni le quitas el ojo de encima a nadie, hasta que lo has catalogado como «bueno» o «malo». Sueles corregir bruscamente cualquier comportamiento perjudicial para la salud (tu capón para recordarle a Golum que debe mantener la espalda recta es mítico).",
+  "trasfondo": "Desconocido. Los demás saben que te llamas Julia porque lo llevas escrito en el bolsillo de tu bata de enfermera. Te sumaste al equipo de Fidelkastro tras atenderles en un hospital clandestino de Calatayud."
+ },
+ {
+  "nombre": "Güiliver",
+  "cita": "¡Sí!, me parezco a la novia de Chucky, ¿verdad? Ja, ja, ja. Me lo dicen mucho antes de morir. [Disparo a bocajarro.]",
+  "paginaPdf": 45,
+  "pagina": 43,
+  "nombreReal": "Desconocido",
+  "concepto": "Señor Lobo (arreglador)",
+  "nacimiento": "Valencia",
+  "cargarte": "A la peña que se ríe de gente como tú",
+  "pellejo": "Tu libertad e independencia",
+  "ineptitudes": {
+   "torpeza": {
+    "valor": 58,
+    "flipada": "Conducción de riesgo"
+   },
+   "debilidad": {
+    "valor": 65,
+    "flipada": "Ataque inesperado"
+   },
+   "estupidez": {
+    "valor": 35,
+    "flipada": "Improvisar planes destructivos"
+   },
+   "asocialidad": {
+    "valor": 42,
+    "flipada": "Mortadelo (improvisar disfraces)"
+   }
+  },
+  "taras": [
+   "Enanismo"
+  ],
+  "salud": 12,
+  "pasta": 1000,
+  "puteo": 1,
+  "extras": "Tu coche, un antiguo Seat Supermirafiori Turbo (página 82) modificado para que puedas conducirlo. Pistola Chaskatuétanos (daño 2/4, inventario 1, recarga 2, Calidad 2).",
+  "aspecto": "Eres una persona enana hermafrodita. Hablas con una voz aflautada y rasposa al mismo tiempo. Cuando no andas con algún disfraz, calzas unas botas negras con tachuelas, unos leggings de esos que simulan la tela tejana y camisetas de tus grupos favoritos.",
+  "personalidad": "Tienes la cabeza bien amueblada, tal vez seas la persona más inteligente del comando. Sabes analizar las posibilidades respecto a los recursos, pero también crees en el poder de la improvisación, el caos y el instinto (y en meterte un buen lingotazo en cuanto surge la ocasión). Sueles ser rebelde y cuestionar las cosas, casi como un deporte, con lo que pretendes promover la imprevisibilidad entre los tuyos. Cambias de atuendo y aspecto cada dos por tres. Tu orientación sexual te trae un poco de cabeza: no es que te guste el pollo y el bacalao a la vez, es que a veces te apetece mucho una cosa y otras veces otra, sin término medio. Y, aunque de cara a la galería pareces haber superado tu complejo de inferioridad física, lo cierto es que no te mola nada tener que estar mirando desde abajo al personal. Tu inteligencia te gana la confianza de los tuyos, en especial cuando se trata de elaborar planes; por eso la gente se pone nerviosa cuando luego, en mitad del fregao, pretendes cambiarlos e improvisar. Eso suele irritar a tus compañeros.",
+  "trasfondo": "Una vecina te crio como pudo cuando tus padres se marcharon del piso clandestino que ocupaban a las afueras de Valencia. Tras soportar una primera infancia de humillaciones, y descubriendo cierta ventaja intelectual respecto a la mayoría de gente de tu entorno, comenzaste a conspirar y a liarla parda, castigando a los que te trataban mal. Tan bien lo hiciste que pronto comenzaste a realizar trabajitos para otros que querían valerse de tu ingenio y tu capacidad de improvisación para causar problemas. Cuando conociste a Fidelkastro y los suyos, tu fama ya había hecho la mitad del trabajo. Te reclutaron."
+ }
+]

@@ -1,1614 +1,2249 @@
 [
-  {
-    "_id": "oSMPJbtHahSvSm6D",
-    "name": "Navaja de muelle / Pincho",
-    "type": "arma",
-    "img": "systems/mr-accion-mutante/assets/iconos/cat-arma-cuerpo.webp",
-    "system": {
-      "calidad": 2,
-      "espacios": 0,
-      "precio": 50,
-      "cantidad": 1,
-      "ubicacion": "encima",
-      "tara": "",
-      "flipada": "",
-      "descripcion": "Objeto minúsculo fácil de esconder. Daño +1 (+1 adicional por ataque cuerpo a cuerpo = 2).",
-      "subtipo": "cuerpo",
-      "ineptitud": "debilidad",
-      "dano": 1,
-      "recarga": 0,
-      "recargaActual": 0
-    },
-    "effects": [],
-    "folder": null,
-    "flags": {
-      "mr-accion-mutante": {
-        "clave": "navaja-muelle"
-      }
-    },
-    "_stats": {
-      "systemId": "mr-accion-mutante",
-      "systemVersion": "1.0.0",
-      "coreVersion": "13",
-      "createdTime": 1762320000000,
-      "modifiedTime": 1762320000000
-    }
+ {
+  "_id": "fqHYqAaLGTtP93Uo",
+  "name": "Útiles y herramientas",
+  "type": "Item",
+  "sorting": "m",
+  "sort": 1,
+  "color": "#6d6a5f",
+  "folder": null,
+  "flags": {},
+  "description": "",
+  "_carpeta": true
+ },
+ {
+  "_id": "cwM0Z3huXos4DQWM",
+  "name": "Arsenal",
+  "type": "Item",
+  "sorting": "m",
+  "sort": 2,
+  "color": "#b3191f",
+  "folder": null,
+  "flags": {},
+  "description": "",
+  "_carpeta": true
+ },
+ {
+  "_id": "U93MtXZR61YWJItj",
+  "name": "Munición",
+  "type": "Item",
+  "sorting": "m",
+  "sort": 3,
+  "color": "#8a6d1c",
+  "folder": null,
+  "flags": {},
+  "description": "",
+  "_carpeta": true
+ },
+ {
+  "_id": "oUxTXAVAwPdBbsfc",
+  "name": "Explosivos",
+  "type": "Item",
+  "sorting": "m",
+  "sort": 4,
+  "color": "#d1491a",
+  "folder": null,
+  "flags": {},
+  "description": "",
+  "_carpeta": true
+ },
+ {
+  "_id": "w9G0oEdGIELnDG0t",
+  "name": "Armadura y protección",
+  "type": "Item",
+  "sorting": "m",
+  "sort": 5,
+  "color": "#33586b",
+  "folder": null,
+  "flags": {},
+  "description": "",
+  "_carpeta": true
+ },
+ {
+  "_id": "mENzIM9qGEAKvBQk",
+  "name": "Drogas y estimulantes",
+  "type": "Item",
+  "sorting": "m",
+  "sort": 6,
+  "color": "#6b3a7a",
+  "folder": null,
+  "flags": {},
+  "description": "",
+  "_carpeta": true
+ },
+ {
+  "_id": "Dl1wkIC7gZnZnD4u",
+  "name": "Alicates y otras herramientas similares",
+  "type": "equipo",
+  "img": "systems/mr-accion-mutante/assets/iconos/alicates-y-otras-herramientas-similares.webp",
+  "system": {
+   "pasta": 10,
+   "inventario": 1,
+   "calidad": {
+    "valor": 2,
+    "max": 2
+   },
+   "ubicacion": "encima",
+   "tara": "",
+   "nota": "",
+   "bonusP": 0,
+   "descripcion": "<p>Útil de la tabla de útiles y herramientas. Algunos chequeos exigen el objeto; en otros, el dejota puede subir 1 punto (o 2-3 si es de gran calidad) la P de la amenaza cuando se usa.</p>"
   },
-  {
-    "_id": "7UWMIg8CJ11lkrid",
-    "name": "Puño americano / Porra",
-    "type": "arma",
-    "img": "systems/mr-accion-mutante/assets/iconos/cat-arma-cuerpo.webp",
-    "system": {
-      "calidad": 2,
-      "espacios": 1,
-      "precio": 80,
-      "cantidad": 1,
-      "ubicacion": "encima",
-      "tara": "",
-      "flipada": "",
-      "descripcion": "Contundente y callejero. Daño +1 (total 2 en cuerpo a cuerpo).",
-      "subtipo": "cuerpo",
-      "ineptitud": "debilidad",
-      "dano": 1,
-      "recarga": 0,
-      "recargaActual": 0
-    },
-    "effects": [],
-    "folder": null,
-    "flags": {
-      "mr-accion-mutante": {
-        "clave": "puno-americano"
-      }
-    },
-    "_stats": {
-      "systemId": "mr-accion-mutante",
-      "systemVersion": "1.0.0",
-      "coreVersion": "13",
-      "createdTime": 1762320000000,
-      "modifiedTime": 1762320000000
-    }
+  "effects": [],
+  "folder": "fqHYqAaLGTtP93Uo",
+  "sort": 0,
+  "ownership": {
+   "default": 0
   },
-  {
-    "_id": "c0RMF5esPujYSC2Z",
-    "name": "Llave inglesa tocha / Tubería",
-    "type": "arma",
-    "img": "systems/mr-accion-mutante/assets/iconos/cat-arma-cuerpo.webp",
-    "system": {
-      "calidad": 2,
-      "espacios": 2,
-      "precio": 100,
-      "cantidad": 1,
-      "ubicacion": "encima",
-      "tara": "",
-      "flipada": "",
-      "descripcion": "Herramienta pesada para abrir cabezas. Daño +2 (total 3 en cuerpo a cuerpo).",
-      "subtipo": "cuerpo",
-      "ineptitud": "debilidad",
-      "dano": 2,
-      "recarga": 0,
-      "recargaActual": 0
-    },
-    "effects": [],
-    "folder": null,
-    "flags": {
-      "mr-accion-mutante": {
-        "clave": "llave-inglesa-tocha"
-      }
-    },
-    "_stats": {
-      "systemId": "mr-accion-mutante",
-      "systemVersion": "1.0.0",
-      "coreVersion": "13",
-      "createdTime": 1762320000000,
-      "modifiedTime": 1762320000000
-    }
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "util-alicates-y-otras-herramientas-similares"
+   }
   },
-  {
-    "_id": "3c7cL0i3zI1NM1oX",
-    "name": "Machete / Hacha de carnicero",
-    "type": "arma",
-    "img": "systems/mr-accion-mutante/assets/iconos/cat-arma-cuerpo.webp",
-    "system": {
-      "calidad": 2,
-      "espacios": 2,
-      "precio": 200,
-      "cantidad": 1,
-      "ubicacion": "encima",
-      "tara": "",
-      "flipada": "",
-      "descripcion": "Hoja pesada para despiezar opresores. Daño +2 (total 3 en cuerpo a cuerpo).",
-      "subtipo": "cuerpo",
-      "ineptitud": "debilidad",
-      "dano": 2,
-      "recarga": 0,
-      "recargaActual": 0
-    },
-    "effects": [],
-    "folder": null,
-    "flags": {
-      "mr-accion-mutante": {
-        "clave": "machete-hacha"
-      }
-    },
-    "_stats": {
-      "systemId": "mr-accion-mutante",
-      "systemVersion": "1.0.0",
-      "coreVersion": "13",
-      "createdTime": 1762320000000,
-      "modifiedTime": 1762320000000
-    }
-  },
-  {
-    "_id": "mOHtz3dc9klVvL8W",
-    "name": "Porra eléctrica antidisturbios",
-    "type": "arma",
-    "img": "systems/mr-accion-mutante/assets/iconos/cat-arma-cuerpo.webp",
-    "system": {
-      "calidad": 2,
-      "espacios": 1,
-      "precio": 450,
-      "cantidad": 1,
-      "ubicacion": "encima",
-      "tara": "",
-      "flipada": "",
-      "descripcion": "Reglamentaria de la madera. Daño +2 (total 3 en cuerpo a cuerpo), Recarga 4.",
-      "subtipo": "cuerpo",
-      "ineptitud": "debilidad",
-      "dano": 2,
-      "recarga": 4,
-      "recargaActual": 4
-    },
-    "effects": [],
-    "folder": null,
-    "flags": {
-      "mr-accion-mutante": {
-        "clave": "porra-electrica"
-      }
-    },
-    "_stats": {
-      "systemId": "mr-accion-mutante",
-      "systemVersion": "1.0.0",
-      "coreVersion": "13",
-      "createdTime": 1762320000000,
-      "modifiedTime": 1762320000000
-    }
-  },
-  {
-    "_id": "oJq9awjvTo0VHuh1",
-    "name": "Motosierra oxidada",
-    "type": "arma",
-    "img": "systems/mr-accion-mutante/assets/iconos/cat-arma-cuerpo.webp",
-    "system": {
-      "calidad": 2,
-      "espacios": 4,
-      "precio": 600,
-      "cantidad": 1,
-      "ubicacion": "encima",
-      "tara": "Ruidosa de cojones",
-      "flipada": "",
-      "descripcion": "Consume combustible (Recarga 3). Daño +3 (total 4 en cuerpo a cuerpo).",
-      "subtipo": "cuerpo",
-      "ineptitud": "debilidad",
-      "dano": 3,
-      "recarga": 3,
-      "recargaActual": 3
-    },
-    "effects": [],
-    "folder": null,
-    "flags": {
-      "mr-accion-mutante": {
-        "clave": "motosierra"
-      }
-    },
-    "_stats": {
-      "systemId": "mr-accion-mutante",
-      "systemVersion": "1.0.0",
-      "coreVersion": "13",
-      "createdTime": 1762320000000,
-      "modifiedTime": 1762320000000
-    }
-  },
-  {
-    "_id": "hDEuZH6zrbCeUDv8",
-    "name": "Pistola precaria / Pipeta casera",
-    "type": "arma",
-    "img": "systems/mr-accion-mutante/assets/iconos/cat-arma-fuego.webp",
-    "system": {
-      "calidad": 1,
-      "espacios": 1,
-      "precio": 150,
-      "cantidad": 1,
-      "ubicacion": "encima",
-      "tara": "Se encasquilla al mirarla",
-      "flipada": "",
-      "descripcion": "Arma de fuego barata de fabricación casera. Daño 1, Recarga 2.",
-      "subtipo": "distancia",
-      "ineptitud": "torpeza",
-      "dano": 1,
-      "recarga": 2,
-      "recargaActual": 2
-    },
-    "effects": [],
-    "folder": null,
-    "flags": {
-      "mr-accion-mutante": {
-        "clave": "pistola-precaria"
-      }
-    },
-    "_stats": {
-      "systemId": "mr-accion-mutante",
-      "systemVersion": "1.0.0",
-      "coreVersion": "13",
-      "createdTime": 1762320000000,
-      "modifiedTime": 1762320000000
-    }
-  },
-  {
-    "_id": "QpWbQfDAC9DgdAqZ",
-    "name": "Pistola semiautomática",
-    "type": "arma",
-    "img": "systems/mr-accion-mutante/assets/iconos/cat-arma-fuego.webp",
-    "system": {
-      "calidad": 2,
-      "espacios": 1,
-      "precio": 400,
-      "cantidad": 1,
-      "ubicacion": "encima",
-      "tara": "",
-      "flipada": "",
-      "descripcion": "Arma corta fiable de 9 mm. Daño 2, Recarga 3.",
-      "subtipo": "distancia",
-      "ineptitud": "torpeza",
-      "dano": 2,
-      "recarga": 3,
-      "recargaActual": 3
-    },
-    "effects": [],
-    "folder": null,
-    "flags": {
-      "mr-accion-mutante": {
-        "clave": "pistola-estandar"
-      }
-    },
-    "_stats": {
-      "systemId": "mr-accion-mutante",
-      "systemVersion": "1.0.0",
-      "coreVersion": "13",
-      "createdTime": 1762320000000,
-      "modifiedTime": 1762320000000
-    }
-  },
-  {
-    "_id": "0pgjW0uFQKgR2efl",
-    "name": "Revólver tocho (.44 Magnum)",
-    "type": "arma",
-    "img": "systems/mr-accion-mutante/assets/iconos/cat-arma-fuego.webp",
-    "system": {
-      "calidad": 2,
-      "espacios": 1,
-      "precio": 750,
-      "cantidad": 1,
-      "ubicacion": "encima",
-      "tara": "",
-      "flipada": "",
-      "descripcion": "Cañón de mano devastador. Daño 3, Recarga 2.",
-      "subtipo": "distancia",
-      "ineptitud": "torpeza",
-      "dano": 3,
-      "recarga": 2,
-      "recargaActual": 2
-    },
-    "effects": [],
-    "folder": null,
-    "flags": {
-      "mr-accion-mutante": {
-        "clave": "revolver-tocho"
-      }
-    },
-    "_stats": {
-      "systemId": "mr-accion-mutante",
-      "systemVersion": "1.0.0",
-      "coreVersion": "13",
-      "createdTime": 1762320000000,
-      "modifiedTime": 1762320000000
-    }
-  },
-  {
-    "_id": "8nARDrQXUGvLIO8h",
-    "name": "Escopeta recortada",
-    "type": "arma",
-    "img": "systems/mr-accion-mutante/assets/iconos/cat-arma-fuego.webp",
-    "system": {
-      "calidad": 2,
-      "espacios": 2,
-      "precio": 500,
-      "cantidad": 1,
-      "ubicacion": "encima",
-      "tara": "",
-      "flipada": "Disparo a bocajarro",
-      "descripcion": "Causa estragos a corta distancia. Daño 3, Recarga 1.",
-      "subtipo": "distancia",
-      "ineptitud": "torpeza",
-      "dano": 3,
-      "recarga": 1,
-      "recargaActual": 1
-    },
-    "effects": [],
-    "folder": null,
-    "flags": {
-      "mr-accion-mutante": {
-        "clave": "escopeta-recortada"
-      }
-    },
-    "_stats": {
-      "systemId": "mr-accion-mutante",
-      "systemVersion": "1.0.0",
-      "coreVersion": "13",
-      "createdTime": 1762320000000,
-      "modifiedTime": 1762320000000
-    }
-  },
-  {
-    "_id": "u77rXVi6gRu6xVfJ",
-    "name": "Escopeta de corredera",
-    "type": "arma",
-    "img": "systems/mr-accion-mutante/assets/iconos/cat-arma-fuego.webp",
-    "system": {
-      "calidad": 2,
-      "espacios": 3,
-      "precio": 700,
-      "cantidad": 1,
-      "ubicacion": "encima",
-      "tara": "",
-      "flipada": "",
-      "descripcion": "Escopeta policial de repetición. Daño 3, Recarga 2.",
-      "subtipo": "distancia",
-      "ineptitud": "torpeza",
-      "dano": 3,
-      "recarga": 2,
-      "recargaActual": 2
-    },
-    "effects": [],
-    "folder": null,
-    "flags": {
-      "mr-accion-mutante": {
-        "clave": "escopeta-corredera"
-      }
-    },
-    "_stats": {
-      "systemId": "mr-accion-mutante",
-      "systemVersion": "1.0.0",
-      "coreVersion": "13",
-      "createdTime": 1762320000000,
-      "modifiedTime": 1762320000000
-    }
-  },
-  {
-    "_id": "mm1Kk7AelOKo3gsq",
-    "name": "Subfusil (Metralleta)",
-    "type": "arma",
-    "img": "systems/mr-accion-mutante/assets/iconos/cat-arma-fuego.webp",
-    "system": {
-      "calidad": 2,
-      "espacios": 2,
-      "precio": 900,
-      "cantidad": 1,
-      "ubicacion": "encima",
-      "tara": "",
-      "flipada": "Ráfaga",
-      "descripcion": "Permite barrer una habitación a tiros. Daño 2, Recarga 3.",
-      "subtipo": "distancia",
-      "ineptitud": "torpeza",
-      "dano": 2,
-      "recarga": 3,
-      "recargaActual": 3
-    },
-    "effects": [],
-    "folder": null,
-    "flags": {
-      "mr-accion-mutante": {
-        "clave": "subfusil"
-      }
-    },
-    "_stats": {
-      "systemId": "mr-accion-mutante",
-      "systemVersion": "1.0.0",
-      "coreVersion": "13",
-      "createdTime": 1762320000000,
-      "modifiedTime": 1762320000000
-    }
-  },
-  {
-    "_id": "eEc35PxiXMypiHCp",
-    "name": "Fusil de asalto",
-    "type": "arma",
-    "img": "systems/mr-accion-mutante/assets/iconos/cat-arma-fuego.webp",
-    "system": {
-      "calidad": 2,
-      "espacios": 3,
-      "precio": 1500,
-      "cantidad": 1,
-      "ubicacion": "encima",
-      "tara": "",
-      "flipada": "Fuego automático",
-      "descripcion": "Armamento de guerra. Daño 3, Recarga 3.",
-      "subtipo": "distancia",
-      "ineptitud": "torpeza",
-      "dano": 3,
-      "recarga": 3,
-      "recargaActual": 3
-    },
-    "effects": [],
-    "folder": null,
-    "flags": {
-      "mr-accion-mutante": {
-        "clave": "fusil-asalto"
-      }
-    },
-    "_stats": {
-      "systemId": "mr-accion-mutante",
-      "systemVersion": "1.0.0",
-      "coreVersion": "13",
-      "createdTime": 1762320000000,
-      "modifiedTime": 1762320000000
-    }
-  },
-  {
-    "_id": "2Dx5nOfvcpXjhFYm",
-    "name": "Rifle de francotirador",
-    "type": "arma",
-    "img": "systems/mr-accion-mutante/assets/iconos/cat-arma-fuego.webp",
-    "system": {
-      "calidad": 2,
-      "espacios": 4,
-      "precio": 2200,
-      "cantidad": 1,
-      "ubicacion": "encima",
-      "tara": "",
-      "flipada": "Mira telescópica (+1 P apuntando)",
-      "descripcion": "Rifle de precisión de largo alcance. Daño 4, Recarga 1.",
-      "subtipo": "distancia",
-      "ineptitud": "torpeza",
-      "dano": 4,
-      "recarga": 1,
-      "recargaActual": 1
-    },
-    "effects": [],
-    "folder": null,
-    "flags": {
-      "mr-accion-mutante": {
-        "clave": "rifle-francotirador"
-      }
-    },
-    "_stats": {
-      "systemId": "mr-accion-mutante",
-      "systemVersion": "1.0.0",
-      "coreVersion": "13",
-      "createdTime": 1762320000000,
-      "modifiedTime": 1762320000000
-    }
-  },
-  {
-    "_id": "tl2VoBLiDGGPODv9",
-    "name": "Pistola láser corporativa",
-    "type": "arma",
-    "img": "systems/mr-accion-mutante/assets/iconos/cat-arma-fuego.webp",
-    "system": {
-      "calidad": 3,
-      "espacios": 1,
-      "precio": 1800,
-      "cantidad": 1,
-      "ubicacion": "encima",
-      "tara": "",
-      "flipada": "Precisión óptica (+1 P)",
-      "descripcion": "Tecnología puntera de seguridad privada. Daño 2, Recarga 4.",
-      "subtipo": "distancia",
-      "ineptitud": "torpeza",
-      "dano": 2,
-      "recarga": 4,
-      "recargaActual": 4
-    },
-    "effects": [],
-    "folder": null,
-    "flags": {
-      "mr-accion-mutante": {
-        "clave": "pistola-laser"
-      }
-    },
-    "_stats": {
-      "systemId": "mr-accion-mutante",
-      "systemVersion": "1.0.0",
-      "coreVersion": "13",
-      "createdTime": 1762320000000,
-      "modifiedTime": 1762320000000
-    }
-  },
-  {
-    "_id": "sbTGPvi2eWicDSZ2",
-    "name": "Cañón láser de Latitatún",
-    "type": "arma",
-    "img": "systems/mr-accion-mutante/assets/iconos/cat-arma-fuego.webp",
-    "system": {
-      "calidad": 2,
-      "espacios": 6,
-      "precio": 6000,
-      "cantidad": 1,
-      "ubicacion": "encima",
-      "tara": "Tiro torcido",
-      "flipada": "",
-      "descripcion": "Cañón industrial soldado a la armadura de Latitatún (pág. 199). Daño 3/5, Recarga 2, 6 espacios.",
-      "subtipo": "distancia",
-      "ineptitud": "torpeza",
-      "dano": 5,
-      "recarga": 2,
-      "recargaActual": 2
-    },
-    "effects": [],
-    "folder": null,
-    "flags": {
-      "mr-accion-mutante": {
-        "clave": "canon-laser-latitatun"
-      }
-    },
-    "_stats": {
-      "systemId": "mr-accion-mutante",
-      "systemVersion": "1.0.0",
-      "coreVersion": "13",
-      "createdTime": 1762320000000,
-      "modifiedTime": 1762320000000
-    }
-  },
-  {
-    "_id": "xt95yDiPeKV7grNp",
-    "name": "Lanzallamas casero",
-    "type": "arma",
-    "img": "systems/mr-accion-mutante/assets/iconos/cat-arma-fuego.webp",
-    "system": {
-      "calidad": 1,
-      "espacios": 4,
-      "precio": 1400,
-      "cantidad": 1,
-      "ubicacion": "encima",
-      "tara": "Depósito volátil",
-      "flipada": "",
-      "descripcion": "Rocía gasolina ardiente sobre grupos. Daño 4, Recarga 2.",
-      "subtipo": "distancia",
-      "ineptitud": "torpeza",
-      "dano": 4,
-      "recarga": 2,
-      "recargaActual": 2
-    },
-    "effects": [],
-    "folder": null,
-    "flags": {
-      "mr-accion-mutante": {
-        "clave": "lanzallamas"
-      }
-    },
-    "_stats": {
-      "systemId": "mr-accion-mutante",
-      "systemVersion": "1.0.0",
-      "coreVersion": "13",
-      "createdTime": 1762320000000,
-      "modifiedTime": 1762320000000
-    }
-  },
-  {
-    "_id": "TfFcU3bnlILADxhp",
-    "name": "Cóctel molotov / Petardo casero (Ligero)",
-    "type": "explosivo",
-    "img": "systems/mr-accion-mutante/assets/iconos/cat-explosivo.webp",
-    "system": {
-      "calidad": 1,
-      "espacios": 1,
-      "precio": 50,
-      "cantidad": 1,
-      "ubicacion": "encima",
-      "tara": "",
-      "flipada": "",
-      "descripcion": "Estabilidad 7 · Daño 1/2.",
-      "potencia": "ligero",
-      "estabilidad": 7,
-      "danoParcial": 1,
-      "danoTotal": 2
-    },
-    "effects": [],
-    "folder": null,
-    "flags": {
-      "mr-accion-mutante": {
-        "clave": "petardo-casero"
-      }
-    },
-    "_stats": {
-      "systemId": "mr-accion-mutante",
-      "systemVersion": "1.0.0",
-      "coreVersion": "13",
-      "createdTime": 1762320000000,
-      "modifiedTime": 1762320000000
-    }
-  },
-  {
-    "_id": "oW7tPFNMz6Bt0xGi",
-    "name": "Granada de mano / Dinamita (Medio)",
-    "type": "explosivo",
-    "img": "systems/mr-accion-mutante/assets/iconos/cat-explosivo.webp",
-    "system": {
-      "calidad": 2,
-      "espacios": 1,
-      "precio": 250,
-      "cantidad": 1,
-      "ubicacion": "encima",
-      "tara": "",
-      "flipada": "",
-      "descripcion": "Estabilidad 6 · Daño 3/5.",
-      "potencia": "medio",
-      "estabilidad": 6,
-      "danoParcial": 3,
-      "danoTotal": 5
-    },
-    "effects": [],
-    "folder": null,
-    "flags": {
-      "mr-accion-mutante": {
-        "clave": "granada-fragmentacion"
-      }
-    },
-    "_stats": {
-      "systemId": "mr-accion-mutante",
-      "systemVersion": "1.0.0",
-      "coreVersion": "13",
-      "createdTime": 1762320000000,
-      "modifiedTime": 1762320000000
-    }
-  },
-  {
-    "_id": "jEDUviz6GyPSrdO9",
-    "name": "Carga de amonal / C4 (Pesado)",
-    "type": "explosivo",
-    "img": "systems/mr-accion-mutante/assets/iconos/cat-explosivo.webp",
-    "system": {
-      "calidad": 2,
-      "espacios": 2,
-      "precio": 600,
-      "cantidad": 1,
-      "ubicacion": "encima",
-      "tara": "",
-      "flipada": "",
-      "descripcion": "Estabilidad 5 · Daño 4/8.",
-      "potencia": "pesado",
-      "estabilidad": 5,
-      "danoParcial": 4,
-      "danoTotal": 8
-    },
-    "effects": [],
-    "folder": null,
-    "flags": {
-      "mr-accion-mutante": {
-        "clave": "carga-amonal"
-      }
-    },
-    "_stats": {
-      "systemId": "mr-accion-mutante",
-      "systemVersion": "1.0.0",
-      "coreVersion": "13",
-      "createdTime": 1762320000000,
-      "modifiedTime": 1762320000000
-    }
-  },
-  {
-    "_id": "a7jZcl5Vyb1neKHJ",
-    "name": "Bomba industrial / Mina (Muy pesado)",
-    "type": "explosivo",
-    "img": "systems/mr-accion-mutante/assets/iconos/cat-explosivo.webp",
-    "system": {
-      "calidad": 2,
-      "espacios": 4,
-      "precio": 1500,
-      "cantidad": 1,
-      "ubicacion": "encima",
-      "tara": "",
-      "flipada": "",
-      "descripcion": "Estabilidad 4 · Daño 6/10.",
-      "potencia": "muy-pesado",
-      "estabilidad": 4,
-      "danoParcial": 6,
-      "danoTotal": 10
-    },
-    "effects": [],
-    "folder": null,
-    "flags": {
-      "mr-accion-mutante": {
-        "clave": "bomba-termobarica"
-      }
-    },
-    "_stats": {
-      "systemId": "mr-accion-mutante",
-      "systemVersion": "1.0.0",
-      "coreVersion": "13",
-      "createdTime": 1762320000000,
-      "modifiedTime": 1762320000000
-    }
-  },
-  {
-    "_id": "oKINteRTfj52TMb1",
-    "name": "Chupa de cuero con tachuelas (Ligera)",
-    "type": "armadura",
-    "img": "systems/mr-accion-mutante/assets/iconos/cat-armadura.webp",
-    "system": {
-      "calidad": 2,
-      "espacios": 1,
-      "precio": 200,
-      "cantidad": 1,
-      "ubicacion": "encima",
-      "tara": "",
-      "flipada": "",
-      "descripcion": "Protección 1.",
-      "proteccion": 1,
-      "proteccionMax": 1,
-      "equipada": true
-    },
-    "effects": [],
-    "folder": null,
-    "flags": {
-      "mr-accion-mutante": {
-        "clave": "chupa-cuero"
-      }
-    },
-    "_stats": {
-      "systemId": "mr-accion-mutante",
-      "systemVersion": "1.0.0",
-      "coreVersion": "13",
-      "createdTime": 1762320000000,
-      "modifiedTime": 1762320000000
-    }
-  },
-  {
-    "_id": "9H2eIthZwsqC7kaz",
-    "name": "Chaleco antibalas / Armadura de gladiador (Media)",
-    "type": "armadura",
-    "img": "systems/mr-accion-mutante/assets/iconos/cat-armadura.webp",
-    "system": {
-      "calidad": 2,
-      "espacios": 2,
-      "precio": 600,
-      "cantidad": 1,
-      "ubicacion": "encima",
-      "tara": "",
-      "flipada": "",
-      "descripcion": "Protección 2.",
-      "proteccion": 2,
-      "proteccionMax": 2,
-      "equipada": true
-    },
-    "effects": [],
-    "folder": null,
-    "flags": {
-      "mr-accion-mutante": {
-        "clave": "chaleco-antibalas"
-      }
-    },
-    "_stats": {
-      "systemId": "mr-accion-mutante",
-      "systemVersion": "1.0.0",
-      "coreVersion": "13",
-      "createdTime": 1762320000000,
-      "modifiedTime": 1762320000000
-    }
-  },
-  {
-    "_id": "V4bsSoNiM3suQSuC",
-    "name": "Armadura pesada antidisturbios (Pesada)",
-    "type": "armadura",
-    "img": "systems/mr-accion-mutante/assets/iconos/cat-armadura.webp",
-    "system": {
-      "calidad": 2,
-      "espacios": 4,
-      "precio": 1400,
-      "cantidad": 1,
-      "ubicacion": "encima",
-      "tara": "Aparatosa (−1 P en Torpeza)",
-      "flipada": "",
-      "descripcion": "Protección 3.",
-      "proteccion": 3,
-      "proteccionMax": 3,
-      "equipada": true
-    },
-    "effects": [],
-    "folder": null,
-    "flags": {
-      "mr-accion-mutante": {
-        "clave": "armadura-antidisturbios"
-      }
-    },
-    "_stats": {
-      "systemId": "mr-accion-mutante",
-      "systemVersion": "1.0.0",
-      "coreVersion": "13",
-      "createdTime": 1762320000000,
-      "modifiedTime": 1762320000000
-    }
-  },
-  {
-    "_id": "jEKDoc0B29nypBk3",
-    "name": "Blindaje militar / Exoesqueleto (Muy pesada)",
-    "type": "armadura",
-    "img": "systems/mr-accion-mutante/assets/iconos/cat-armadura.webp",
-    "system": {
-      "calidad": 2,
-      "espacios": 6,
-      "precio": 3500,
-      "cantidad": 1,
-      "ubicacion": "encima",
-      "tara": "Lenta y cantosa (−2 P en Torpeza)",
-      "flipada": "",
-      "descripcion": "Protección 4.",
-      "proteccion": 4,
-      "proteccionMax": 4,
-      "equipada": true
-    },
-    "effects": [],
-    "folder": null,
-    "flags": {
-      "mr-accion-mutante": {
-        "clave": "exoesqueleto-blindado"
-      }
-    },
-    "_stats": {
-      "systemId": "mr-accion-mutante",
-      "systemVersion": "1.0.0",
-      "coreVersion": "13",
-      "createdTime": 1762320000000,
-      "modifiedTime": 1762320000000
-    }
-  },
-  {
-    "_id": "7haFNNTLvV4JGHAb",
-    "name": "Abrecartas láser",
-    "type": "equipo",
-    "img": "systems/mr-accion-mutante/assets/iconos/cat-equipo.webp",
-    "system": {
-      "calidad": 2,
-      "espacios": 0,
-      "precio": 50,
-      "cantidad": 1,
-      "ubicacion": "encima",
-      "tara": "",
-      "flipada": "",
-      "descripcion": "Objeto minúsculo. Corta papel, precintos o dedos descuidados.",
-      "usos": 0,
-      "usosMax": 0,
-      "bonificadorP": 0
-    },
-    "effects": [],
-    "folder": null,
-    "flags": {
-      "mr-accion-mutante": {
-        "clave": "abrecartas-laser"
-      }
-    },
-    "_stats": {
-      "systemId": "mr-accion-mutante",
-      "systemVersion": "1.0.0",
-      "coreVersion": "13",
-      "createdTime": 1762320000000,
-      "modifiedTime": 1762320000000
-    }
-  },
-  {
-    "_id": "J5ImNjOjYLHvfWvm",
-    "name": "Botiquín básico",
-    "type": "equipo",
-    "img": "systems/mr-accion-mutante/assets/iconos/cat-equipo.webp",
-    "system": {
-      "calidad": 2,
-      "espacios": 1,
-      "precio": 200,
-      "cantidad": 1,
-      "ubicacion": "encima",
-      "tara": "",
-      "flipada": "",
-      "descripcion": "Vendas y mercromina para realizar la movida de Curar.",
-      "usos": 3,
-      "usosMax": 3,
-      "bonificadorP": 0
-    },
-    "effects": [],
-    "folder": null,
-    "flags": {
-      "mr-accion-mutante": {
-        "clave": "botiquin-basico"
-      }
-    },
-    "_stats": {
-      "systemId": "mr-accion-mutante",
-      "systemVersion": "1.0.0",
-      "coreVersion": "13",
-      "createdTime": 1762320000000,
-      "modifiedTime": 1762320000000
-    }
-  },
-  {
-    "_id": "6iRi2vY2HlWpaYFd",
-    "name": "Maletín médico profesional",
-    "type": "equipo",
-    "img": "systems/mr-accion-mutante/assets/iconos/cat-equipo.webp",
-    "system": {
-      "calidad": 2,
-      "espacios": 2,
-      "precio": 800,
-      "cantidad": 1,
-      "ubicacion": "encima",
-      "tara": "",
-      "flipada": "",
-      "descripcion": "Instrumental quirúrgico (+1 a la P en Curar).",
-      "usos": 5,
-      "usosMax": 5,
-      "bonificadorP": 1
-    },
-    "effects": [],
-    "folder": null,
-    "flags": {
-      "mr-accion-mutante": {
-        "clave": "maletin-medico"
-      }
-    },
-    "_stats": {
-      "systemId": "mr-accion-mutante",
-      "systemVersion": "1.0.0",
-      "coreVersion": "13",
-      "createdTime": 1762320000000,
-      "modifiedTime": 1762320000000
-    }
-  },
-  {
-    "_id": "k8L9cR4qAa8zZ4mc",
-    "name": "Caja de herramientas",
-    "type": "equipo",
-    "img": "systems/mr-accion-mutante/assets/iconos/cat-equipo.webp",
-    "system": {
-      "calidad": 2,
-      "espacios": 2,
-      "precio": 300,
-      "cantidad": 1,
-      "ubicacion": "encima",
-      "tara": "",
-      "flipada": "",
-      "descripcion": "Llaves inglesas, alicates y cinta americana para Reparar objetos.",
-      "usos": 0,
-      "usosMax": 0,
-      "bonificadorP": 0
-    },
-    "effects": [],
-    "folder": null,
-    "flags": {
-      "mr-accion-mutante": {
-        "clave": "caja-herramientas"
-      }
-    },
-    "_stats": {
-      "systemId": "mr-accion-mutante",
-      "systemVersion": "1.0.0",
-      "coreVersion": "13",
-      "createdTime": 1762320000000,
-      "modifiedTime": 1762320000000
-    }
-  },
-  {
-    "_id": "QvVKMLk8bi4UrOWF",
-    "name": "Taller mecánico portátil",
-    "type": "equipo",
-    "img": "systems/mr-accion-mutante/assets/iconos/cat-equipo.webp",
-    "system": {
-      "calidad": 2,
-      "espacios": 4,
-      "precio": 1200,
-      "cantidad": 1,
-      "ubicacion": "encima",
-      "tara": "",
-      "flipada": "",
-      "descripcion": "Soldador y recambios (+1 a la P al Reparar vehículos).",
-      "usos": 0,
-      "usosMax": 0,
-      "bonificadorP": 1
-    },
-    "effects": [],
-    "folder": null,
-    "flags": {
-      "mr-accion-mutante": {
-        "clave": "taller-portatil"
-      }
-    },
-    "_stats": {
-      "systemId": "mr-accion-mutante",
-      "systemVersion": "1.0.0",
-      "coreVersion": "13",
-      "createdTime": 1762320000000,
-      "modifiedTime": 1762320000000
-    }
-  },
-  {
-    "_id": "qdN0Ty7yxfPzhnv9",
-    "name": "Juego de ganzúas",
-    "type": "equipo",
-    "img": "systems/mr-accion-mutante/assets/iconos/cat-equipo.webp",
-    "system": {
-      "calidad": 2,
-      "espacios": 0,
-      "precio": 150,
-      "cantidad": 1,
-      "ubicacion": "encima",
-      "tara": "",
-      "flipada": "",
-      "descripcion": "Objeto minúsculo para abrir cerraduras mecánicas.",
-      "usos": 0,
-      "usosMax": 0,
-      "bonificadorP": 0
-    },
-    "effects": [],
-    "folder": null,
-    "flags": {
-      "mr-accion-mutante": {
-        "clave": "ganzuas"
-      }
-    },
-    "_stats": {
-      "systemId": "mr-accion-mutante",
-      "systemVersion": "1.0.0",
-      "coreVersion": "13",
-      "createdTime": 1762320000000,
-      "modifiedTime": 1762320000000
-    }
-  },
-  {
-    "_id": "uUFk3Ej5x39Xanno",
-    "name": "Ordenador portátil",
-    "type": "equipo",
-    "img": "systems/mr-accion-mutante/assets/iconos/cat-equipo.webp",
-    "system": {
-      "calidad": 2,
-      "espacios": 1,
-      "precio": 1000,
-      "cantidad": 1,
-      "ubicacion": "encima",
-      "tara": "",
-      "flipada": "",
-      "descripcion": "Permite conectarse al ultranet y Jaquear sistemas.",
-      "usos": 0,
-      "usosMax": 0,
-      "bonificadorP": 0
-    },
-    "effects": [],
-    "folder": null,
-    "flags": {
-      "mr-accion-mutante": {
-        "clave": "ordenador-portatil"
-      }
-    },
-    "_stats": {
-      "systemId": "mr-accion-mutante",
-      "systemVersion": "1.0.0",
-      "coreVersion": "13",
-      "createdTime": 1762320000000,
-      "modifiedTime": 1762320000000
-    }
-  },
-  {
-    "_id": "dGYIz8yCvLmqePws",
-    "name": "Kit de jaqueo clandestino",
-    "type": "equipo",
-    "img": "systems/mr-accion-mutante/assets/iconos/cat-equipo.webp",
-    "system": {
-      "calidad": 3,
-      "espacios": 1,
-      "precio": 2500,
-      "cantidad": 1,
-      "ubicacion": "encima",
-      "tara": "",
-      "flipada": "",
-      "descripcion": "Pinzas y decodificadores (+1 a la P al Jaquear sistemas o androides).",
-      "usos": 0,
-      "usosMax": 0,
-      "bonificadorP": 1
-    },
-    "effects": [],
-    "folder": null,
-    "flags": {
-      "mr-accion-mutante": {
-        "clave": "kit-jaqueo"
-      }
-    },
-    "_stats": {
-      "systemId": "mr-accion-mutante",
-      "systemVersion": "1.0.0",
-      "coreVersion": "13",
-      "createdTime": 1762320000000,
-      "modifiedTime": 1762320000000
-    }
-  },
-  {
-    "_id": "l0IcWxRxewsrddxl",
-    "name": "Gafas de visión nocturna",
-    "type": "equipo",
-    "img": "systems/mr-accion-mutante/assets/iconos/cat-equipo.webp",
-    "system": {
-      "calidad": 2,
-      "espacios": 1,
-      "precio": 900,
-      "cantidad": 1,
-      "ubicacion": "encima",
-      "tara": "",
-      "flipada": "",
-      "descripcion": "Permite ver en la oscuridad de túneles y cloacas.",
-      "usos": 0,
-      "usosMax": 0,
-      "bonificadorP": 1
-    },
-    "effects": [],
-    "folder": null,
-    "flags": {
-      "mr-accion-mutante": {
-        "clave": "gafas-vision-nocturna"
-      }
-    },
-    "_stats": {
-      "systemId": "mr-accion-mutante",
-      "systemVersion": "1.0.0",
-      "coreVersion": "13",
-      "createdTime": 1762320000000,
-      "modifiedTime": 1762320000000
-    }
-  },
-  {
-    "_id": "42LBP47FjrC2r7vF",
-    "name": "Máscara antigás",
-    "type": "equipo",
-    "img": "systems/mr-accion-mutante/assets/iconos/cat-equipo.webp",
-    "system": {
-      "calidad": 2,
-      "espacios": 1,
-      "precio": 250,
-      "cantidad": 1,
-      "ubicacion": "encima",
-      "tara": "",
-      "flipada": "",
-      "descripcion": "Protege de humos tóxicos y gases lacrimógenos.",
-      "usos": 0,
-      "usosMax": 0,
-      "bonificadorP": 0
-    },
-    "effects": [],
-    "folder": null,
-    "flags": {
-      "mr-accion-mutante": {
-        "clave": "mascara-antigas"
-      }
-    },
-    "_stats": {
-      "systemId": "mr-accion-mutante",
-      "systemVersion": "1.0.0",
-      "coreVersion": "13",
-      "createdTime": 1762320000000,
-      "modifiedTime": 1762320000000
-    }
-  },
-  {
-    "_id": "KEUHNly1TGypvQDA",
-    "name": "Traje espacial estándar",
-    "type": "equipo",
-    "img": "systems/mr-accion-mutante/assets/iconos/cat-equipo.webp",
-    "system": {
-      "calidad": 2,
-      "espacios": 3,
-      "precio": 3600,
-      "cantidad": 1,
-      "ubicacion": "encima",
-      "tara": "",
-      "flipada": "",
-      "descripcion": "Escafandra reglamentaria con oxígeno para el vacío.",
-      "usos": 0,
-      "usosMax": 0,
-      "bonificadorP": 0
-    },
-    "effects": [],
-    "folder": null,
-    "flags": {
-      "mr-accion-mutante": {
-        "clave": "traje-espacial-estandar"
-      }
-    },
-    "_stats": {
-      "systemId": "mr-accion-mutante",
-      "systemVersion": "1.0.0",
-      "coreVersion": "13",
-      "createdTime": 1762320000000,
-      "modifiedTime": 1762320000000
-    }
-  },
-  {
-    "_id": "XkS4qyoLdt7dcRT2",
-    "name": "Pareja de walkie-talkies",
-    "type": "equipo",
-    "img": "systems/mr-accion-mutante/assets/iconos/cat-equipo.webp",
-    "system": {
-      "calidad": 2,
-      "espacios": 1,
-      "precio": 120,
-      "cantidad": 1,
-      "ubicacion": "encima",
-      "tara": "",
-      "flipada": "",
-      "descripcion": "Comunicación por radio de corto alcance.",
-      "usos": 0,
-      "usosMax": 0,
-      "bonificadorP": 0
-    },
-    "effects": [],
-    "folder": null,
-    "flags": {
-      "mr-accion-mutante": {
-        "clave": "walkie-talkie"
-      }
-    },
-    "_stats": {
-      "systemId": "mr-accion-mutante",
-      "systemVersion": "1.0.0",
-      "coreVersion": "13",
-      "createdTime": 1762320000000,
-      "modifiedTime": 1762320000000
-    }
-  },
-  {
-    "_id": "4nTeQrNGQabQIDjn",
-    "name": "Cuerda con garfio (15 m)",
-    "type": "equipo",
-    "img": "systems/mr-accion-mutante/assets/iconos/cat-equipo.webp",
-    "system": {
-      "calidad": 2,
-      "espacios": 2,
-      "precio": 100,
-      "cantidad": 1,
-      "ubicacion": "encima",
-      "tara": "",
-      "flipada": "",
-      "descripcion": "Para escalar o amarrar prisioneros.",
-      "usos": 0,
-      "usosMax": 0,
-      "bonificadorP": 0
-    },
-    "effects": [],
-    "folder": null,
-    "flags": {
-      "mr-accion-mutante": {
-        "clave": "cuerda-garfio"
-      }
-    },
-    "_stats": {
-      "systemId": "mr-accion-mutante",
-      "systemVersion": "1.0.0",
-      "coreVersion": "13",
-      "createdTime": 1762320000000,
-      "modifiedTime": 1762320000000
-    }
-  },
-  {
-    "_id": "nt3s51AijmlqIgNv",
-    "name": "Grilletes de acero",
-    "type": "equipo",
-    "img": "systems/mr-accion-mutante/assets/iconos/cat-equipo.webp",
-    "system": {
-      "calidad": 2,
-      "espacios": 0,
-      "precio": 80,
-      "cantidad": 1,
-      "ubicacion": "encima",
-      "tara": "",
-      "flipada": "",
-      "descripcion": "Objeto minúsculo. Esposas metálicas.",
-      "usos": 0,
-      "usosMax": 0,
-      "bonificadorP": 0
-    },
-    "effects": [],
-    "folder": null,
-    "flags": {
-      "mr-accion-mutante": {
-        "clave": "grilletes-acero"
-      }
-    },
-    "_stats": {
-      "systemId": "mr-accion-mutante",
-      "systemVersion": "1.0.0",
-      "coreVersion": "13",
-      "createdTime": 1762320000000,
-      "modifiedTime": 1762320000000
-    }
-  },
-  {
-    "_id": "hRbTczaFsEd3SxBf",
-    "name": "Cargador de munición ligera (Pistola / Subfusil)",
-    "type": "municion",
-    "img": "systems/mr-accion-mutante/assets/iconos/cat-municion.webp",
-    "system": {
-      "calidad": 2,
-      "espacios": 1,
-      "precio": 40,
-      "cantidad": 1,
-      "ubicacion": "encima",
-      "tara": "",
-      "flipada": "",
-      "descripcion": "3 recargas.",
-      "usos": 3,
-      "usosMax": 3,
-      "calibre": "ligera"
-    },
-    "effects": [],
-    "folder": null,
-    "flags": {
-      "mr-accion-mutante": {
-        "clave": "municion-ligera"
-      }
-    },
-    "_stats": {
-      "systemId": "mr-accion-mutante",
-      "systemVersion": "1.0.0",
-      "coreVersion": "13",
-      "createdTime": 1762320000000,
-      "modifiedTime": 1762320000000
-    }
-  },
-  {
-    "_id": "baemoAb7bI5LpKP2",
-    "name": "Caja de cartuchos de posta (Escopeta)",
-    "type": "municion",
-    "img": "systems/mr-accion-mutante/assets/iconos/cat-municion.webp",
-    "system": {
-      "calidad": 2,
-      "espacios": 1,
-      "precio": 50,
-      "cantidad": 1,
-      "ubicacion": "encima",
-      "tara": "",
-      "flipada": "",
-      "descripcion": "3 recargas.",
-      "usos": 3,
-      "usosMax": 3,
-      "calibre": "escopeta"
-    },
-    "effects": [],
-    "folder": null,
-    "flags": {
-      "mr-accion-mutante": {
-        "clave": "cartuchos-escopeta"
-      }
-    },
-    "_stats": {
-      "systemId": "mr-accion-mutante",
-      "systemVersion": "1.0.0",
-      "coreVersion": "13",
-      "createdTime": 1762320000000,
-      "modifiedTime": 1762320000000
-    }
-  },
-  {
-    "_id": "J5lgu6TmURr8LdOf",
-    "name": "Cargador de munición pesada (Fusil / Magnum)",
-    "type": "municion",
-    "img": "systems/mr-accion-mutante/assets/iconos/cat-municion.webp",
-    "system": {
-      "calidad": 2,
-      "espacios": 1,
-      "precio": 80,
-      "cantidad": 1,
-      "ubicacion": "encima",
-      "tara": "",
-      "flipada": "",
-      "descripcion": "3 recargas.",
-      "usos": 3,
-      "usosMax": 3,
-      "calibre": "pesada"
-    },
-    "effects": [],
-    "folder": null,
-    "flags": {
-      "mr-accion-mutante": {
-        "clave": "municion-pesada"
-      }
-    },
-    "_stats": {
-      "systemId": "mr-accion-mutante",
-      "systemVersion": "1.0.0",
-      "coreVersion": "13",
-      "createdTime": 1762320000000,
-      "modifiedTime": 1762320000000
-    }
-  },
-  {
-    "_id": "RAAVVYq5ziKa12Ne",
-    "name": "Batería de células energéticas (Láser)",
-    "type": "municion",
-    "img": "systems/mr-accion-mutante/assets/iconos/cat-municion.webp",
-    "system": {
-      "calidad": 2,
-      "espacios": 1,
-      "precio": 150,
-      "cantidad": 1,
-      "ubicacion": "encima",
-      "tara": "",
-      "flipada": "",
-      "descripcion": "3 recargas.",
-      "usos": 3,
-      "usosMax": 3,
-      "calibre": "laser"
-    },
-    "effects": [],
-    "folder": null,
-    "flags": {
-      "mr-accion-mutante": {
-        "clave": "bateria-laser"
-      }
-    },
-    "_stats": {
-      "systemId": "mr-accion-mutante",
-      "systemVersion": "1.0.0",
-      "coreVersion": "13",
-      "createdTime": 1762320000000,
-      "modifiedTime": 1762320000000
-    }
-  },
-  {
-    "_id": "FfmvV14eldkWWO6J",
-    "name": "Litro de kalimotxo de garrafón",
-    "type": "droga",
-    "img": "systems/mr-accion-mutante/assets/iconos/cat-droga.webp",
-    "system": {
-      "calidad": 1,
-      "espacios": 1,
-      "precio": 5,
-      "cantidad": 1,
-      "ubicacion": "encima",
-      "tara": "",
-      "flipada": "",
-      "descripcion": "+1 a la P en el primer chequeo de Debilidad.",
-      "efecto": "+1 a la P en el primer chequeo de Debilidad."
-    },
-    "effects": [],
-    "folder": null,
-    "flags": {
-      "mr-accion-mutante": {
-        "clave": "kalimotxo-garrafon"
-      }
-    },
-    "_stats": {
-      "systemId": "mr-accion-mutante",
-      "systemVersion": "1.0.0",
-      "coreVersion": "13",
-      "createdTime": 1762320000000,
-      "modifiedTime": 1762320000000
-    }
-  },
-  {
-    "_id": "ytfva0m0IMB2U8QH",
-    "name": "Botella de Orujo Axturiano 70º",
-    "type": "droga",
-    "img": "systems/mr-accion-mutante/assets/iconos/cat-droga.webp",
-    "system": {
-      "calidad": 2,
-      "espacios": 1,
-      "precio": 20,
-      "cantidad": 1,
-      "ubicacion": "encima",
-      "tara": "",
-      "flipada": "",
-      "descripcion": "Ignora −2 P por daño Crítico durante una escena.",
-      "efecto": "Ignora −2 P por daño Crítico durante una escena."
-    },
-    "effects": [],
-    "folder": null,
-    "flags": {
-      "mr-accion-mutante": {
-        "clave": "orujo-axturiano"
-      }
-    },
-    "_stats": {
-      "systemId": "mr-accion-mutante",
-      "systemVersion": "1.0.0",
-      "coreVersion": "13",
-      "createdTime": 1762320000000,
-      "modifiedTime": 1762320000000
-    }
-  },
-  {
-    "_id": "5LaGeRwz2EBtk5Xk",
-    "name": "Papelina de Espid Mutante",
-    "type": "droga",
-    "img": "systems/mr-accion-mutante/assets/iconos/cat-droga.webp",
-    "system": {
-      "calidad": 2,
-      "espacios": 0,
-      "precio": 100,
-      "cantidad": 1,
-      "ubicacion": "encima",
-      "tara": "",
-      "flipada": "",
-      "descripcion": "+2 a la P en Torpeza durante una escena; luego deja «Bajón químico».",
-      "efecto": "+2 a la P en Torpeza durante una escena; luego deja «Bajón químico»."
-    },
-    "effects": [],
-    "folder": null,
-    "flags": {
-      "mr-accion-mutante": {
-        "clave": "espid-mutante"
-      }
-    },
-    "_stats": {
-      "systemId": "mr-accion-mutante",
-      "systemVersion": "1.0.0",
-      "coreVersion": "13",
-      "createdTime": 1762320000000,
-      "modifiedTime": 1762320000000
-    }
-  },
-  {
-    "_id": "Sg3xamSOw9u46mEs",
-    "name": "Inhalador de «Furia de Taigeto»",
-    "type": "droga",
-    "img": "systems/mr-accion-mutante/assets/iconos/cat-droga.webp",
-    "system": {
-      "calidad": 2,
-      "espacios": 0,
-      "precio": 250,
-      "cantidad": 1,
-      "ubicacion": "encima",
-      "tara": "",
-      "flipada": "",
-      "descripcion": "+2 a la P en Debilidad y +1 daño cuerpo a cuerpo; luego causa 2 daño Leve.",
-      "efecto": "+2 a la P en Debilidad y +1 daño cuerpo a cuerpo; luego causa 2 daño Leve."
-    },
-    "effects": [],
-    "folder": null,
-    "flags": {
-      "mr-accion-mutante": {
-        "clave": "furia-de-taigeto"
-      }
-    },
-    "_stats": {
-      "systemId": "mr-accion-mutante",
-      "systemVersion": "1.0.0",
-      "coreVersion": "13",
-      "createdTime": 1762320000000,
-      "modifiedTime": 1762320000000
-    }
-  },
-  {
-    "_id": "Zrdevt30umN9m9Ze",
-    "name": "Pastillas «Neurona Express»",
-    "type": "droga",
-    "img": "systems/mr-accion-mutante/assets/iconos/cat-droga.webp",
-    "system": {
-      "calidad": 2,
-      "espacios": 0,
-      "precio": 180,
-      "cantidad": 1,
-      "ubicacion": "encima",
-      "tara": "",
-      "flipada": "",
-      "descripcion": "+2 a la P en Estupidez durante una hora; luego deja jaqueca (tara temporal).",
-      "efecto": "+2 a la P en Estupidez durante una hora; luego deja jaqueca (tara temporal)."
-    },
-    "effects": [],
-    "folder": null,
-    "flags": {
-      "mr-accion-mutante": {
-        "clave": "neurona-express"
-      }
-    },
-    "_stats": {
-      "systemId": "mr-accion-mutante",
-      "systemVersion": "1.0.0",
-      "coreVersion": "13",
-      "createdTime": 1762320000000,
-      "modifiedTime": 1762320000000
-    }
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
   }
+ },
+ {
+  "_id": "5jiJ736zSKazjAue",
+  "name": "Billetera, tarjetero",
+  "type": "equipo",
+  "img": "systems/mr-accion-mutante/assets/iconos/billetera-tarjetero.webp",
+  "system": {
+   "pasta": 25,
+   "inventario": 1,
+   "calidad": {
+    "valor": 2,
+    "max": 2
+   },
+   "ubicacion": "encima",
+   "tara": "",
+   "nota": "",
+   "bonusP": 0,
+   "descripcion": "<p>Útil de la tabla de útiles y herramientas. Algunos chequeos exigen el objeto; en otros, el dejota puede subir 1 punto (o 2-3 si es de gran calidad) la P de la amenaza cuando se usa.</p>"
+  },
+  "effects": [],
+  "folder": "fqHYqAaLGTtP93Uo",
+  "sort": 1,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "util-billetera-tarjetero"
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "ROLXqkA30io5zjGR",
+  "name": "Caja herramientas básica",
+  "type": "equipo",
+  "img": "systems/mr-accion-mutante/assets/iconos/caja-herramientas-basica.webp",
+  "system": {
+   "pasta": 100,
+   "inventario": 8,
+   "calidad": {
+    "valor": 2,
+    "max": 2
+   },
+   "ubicacion": "encima",
+   "tara": "",
+   "nota": "",
+   "bonusP": 0,
+   "descripcion": "<p>Útil de la tabla de útiles y herramientas. Algunos chequeos exigen el objeto; en otros, el dejota puede subir 1 punto (o 2-3 si es de gran calidad) la P de la amenaza cuando se usa.</p>"
+  },
+  "effects": [],
+  "folder": "fqHYqAaLGTtP93Uo",
+  "sort": 2,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "util-caja-herramientas-basica"
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "Eg3AikgLQGFUp3sJ",
+  "name": "Calculadora",
+  "type": "equipo",
+  "img": "systems/mr-accion-mutante/assets/iconos/calculadora.webp",
+  "system": {
+   "pasta": 25,
+   "inventario": 1,
+   "calidad": {
+    "valor": 2,
+    "max": 2
+   },
+   "ubicacion": "encima",
+   "tara": "",
+   "nota": "",
+   "bonusP": 0,
+   "descripcion": "<p>Útil de la tabla de útiles y herramientas. Algunos chequeos exigen el objeto; en otros, el dejota puede subir 1 punto (o 2-3 si es de gran calidad) la P de la amenaza cuando se usa.</p>"
+  },
+  "effects": [],
+  "folder": "fqHYqAaLGTtP93Uo",
+  "sort": 3,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "util-calculadora"
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "QWvNsOykYrYnOm07",
+  "name": "Ciberpatinete plegable",
+  "type": "equipo",
+  "img": "systems/mr-accion-mutante/assets/iconos/ciberpatinete-plegable.webp",
+  "system": {
+   "pasta": 300,
+   "inventario": 6,
+   "calidad": {
+    "valor": 2,
+    "max": 2
+   },
+   "ubicacion": "encima",
+   "tara": "",
+   "nota": "",
+   "bonusP": 0,
+   "descripcion": "<p>Útil de la tabla de útiles y herramientas. Algunos chequeos exigen el objeto; en otros, el dejota puede subir 1 punto (o 2-3 si es de gran calidad) la P de la amenaza cuando se usa.</p>"
+  },
+  "effects": [],
+  "folder": "fqHYqAaLGTtP93Uo",
+  "sort": 4,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "util-ciberpatinete-plegable"
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "ns1XhvBjHnhxf5N6",
+  "name": "Gafas de sol",
+  "type": "equipo",
+  "img": "systems/mr-accion-mutante/assets/iconos/gafas-de-sol.webp",
+  "system": {
+   "pasta": 100,
+   "inventario": 1,
+   "calidad": {
+    "valor": 2,
+    "max": 2
+   },
+   "ubicacion": "encima",
+   "tara": "",
+   "nota": "",
+   "bonusP": 0,
+   "descripcion": "<p>Útil de la tabla de útiles y herramientas. Algunos chequeos exigen el objeto; en otros, el dejota puede subir 1 punto (o 2-3 si es de gran calidad) la P de la amenaza cuando se usa.</p>"
+  },
+  "effects": [],
+  "folder": "fqHYqAaLGTtP93Uo",
+  "sort": 5,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "util-gafas-de-sol"
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "DgJfMZlIpWAonIS2",
+  "name": "Juego de cartas",
+  "type": "equipo",
+  "img": "systems/mr-accion-mutante/assets/iconos/juego-de-cartas.webp",
+  "system": {
+   "pasta": 25,
+   "inventario": 1,
+   "calidad": {
+    "valor": 2,
+    "max": 2
+   },
+   "ubicacion": "encima",
+   "tara": "",
+   "nota": "",
+   "bonusP": 0,
+   "descripcion": "<p>Útil de la tabla de útiles y herramientas. Algunos chequeos exigen el objeto; en otros, el dejota puede subir 1 punto (o 2-3 si es de gran calidad) la P de la amenaza cuando se usa.</p>"
+  },
+  "effects": [],
+  "folder": "fqHYqAaLGTtP93Uo",
+  "sort": 6,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "util-juego-de-cartas"
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "x0El94iULUp6awtW",
+  "name": "Kit de maquillaje",
+  "type": "equipo",
+  "img": "systems/mr-accion-mutante/assets/iconos/kit-de-maquillaje.webp",
+  "system": {
+   "pasta": 100,
+   "inventario": 2,
+   "calidad": {
+    "valor": 2,
+    "max": 2
+   },
+   "ubicacion": "encima",
+   "tara": "",
+   "nota": "",
+   "bonusP": 0,
+   "descripcion": "<p>Útil de la tabla de útiles y herramientas. Algunos chequeos exigen el objeto; en otros, el dejota puede subir 1 punto (o 2-3 si es de gran calidad) la P de la amenaza cuando se usa.</p>"
+  },
+  "effects": [],
+  "folder": "fqHYqAaLGTtP93Uo",
+  "sort": 7,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "util-kit-de-maquillaje"
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "pEo7CFFw2JYh11vC",
+  "name": "Libreta de notas, agenda",
+  "type": "equipo",
+  "img": "systems/mr-accion-mutante/assets/iconos/libreta-de-notas-agenda.webp",
+  "system": {
+   "pasta": 10,
+   "inventario": 1,
+   "calidad": {
+    "valor": 2,
+    "max": 2
+   },
+   "ubicacion": "encima",
+   "tara": "",
+   "nota": "",
+   "bonusP": 0,
+   "descripcion": "<p>Útil de la tabla de útiles y herramientas. Algunos chequeos exigen el objeto; en otros, el dejota puede subir 1 punto (o 2-3 si es de gran calidad) la P de la amenaza cuando se usa.</p>"
+  },
+  "effects": [],
+  "folder": "fqHYqAaLGTtP93Uo",
+  "sort": 8,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "util-libreta-de-notas-agenda"
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "O3lgKlY2Tf0GByLE",
+  "name": "Linterna de petaca",
+  "type": "equipo",
+  "img": "systems/mr-accion-mutante/assets/iconos/linterna-de-petaca.webp",
+  "system": {
+   "pasta": 25,
+   "inventario": 1,
+   "calidad": {
+    "valor": 2,
+    "max": 2
+   },
+   "ubicacion": "encima",
+   "tara": "",
+   "nota": "",
+   "bonusP": 0,
+   "descripcion": "<p>Útil de la tabla de útiles y herramientas. Algunos chequeos exigen el objeto; en otros, el dejota puede subir 1 punto (o 2-3 si es de gran calidad) la P de la amenaza cuando se usa.</p>"
+  },
+  "effects": [],
+  "folder": "fqHYqAaLGTtP93Uo",
+  "sort": 9,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "util-linterna-de-petaca"
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "HelBYLStTSyiLL8k",
+  "name": "Muda de repuesto",
+  "type": "equipo",
+  "img": "systems/mr-accion-mutante/assets/iconos/muda-de-repuesto.webp",
+  "system": {
+   "pasta": 50,
+   "inventario": 2,
+   "calidad": {
+    "valor": 2,
+    "max": 2
+   },
+   "ubicacion": "encima",
+   "tara": "",
+   "nota": "",
+   "bonusP": 0,
+   "descripcion": "<p>Útil de la tabla de útiles y herramientas. Algunos chequeos exigen el objeto; en otros, el dejota puede subir 1 punto (o 2-3 si es de gran calidad) la P de la amenaza cuando se usa.</p>"
+  },
+  "effects": [],
+  "folder": "fqHYqAaLGTtP93Uo",
+  "sort": 10,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "util-muda-de-repuesto"
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "cwgHqJR7KCkaoI3J",
+  "name": "Navaja suiza",
+  "type": "equipo",
+  "img": "systems/mr-accion-mutante/assets/iconos/navaja-suiza.webp",
+  "system": {
+   "pasta": 100,
+   "inventario": 1,
+   "calidad": {
+    "valor": 2,
+    "max": 2
+   },
+   "ubicacion": "encima",
+   "tara": "",
+   "nota": "",
+   "bonusP": 0,
+   "descripcion": "<p>Útil de la tabla de útiles y herramientas. Algunos chequeos exigen el objeto; en otros, el dejota puede subir 1 punto (o 2-3 si es de gran calidad) la P de la amenaza cuando se usa.</p>"
+  },
+  "effects": [],
+  "folder": "fqHYqAaLGTtP93Uo",
+  "sort": 11,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "util-navaja-suiza"
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "qs08T0Miq63y3Ppx",
+  "name": "Novelilla barata",
+  "type": "equipo",
+  "img": "systems/mr-accion-mutante/assets/iconos/novelilla-barata.webp",
+  "system": {
+   "pasta": 10,
+   "inventario": 1,
+   "calidad": {
+    "valor": 2,
+    "max": 2
+   },
+   "ubicacion": "encima",
+   "tara": "",
+   "nota": "",
+   "bonusP": 0,
+   "descripcion": "<p>Útil de la tabla de útiles y herramientas. Algunos chequeos exigen el objeto; en otros, el dejota puede subir 1 punto (o 2-3 si es de gran calidad) la P de la amenaza cuando se usa.</p>"
+  },
+  "effects": [],
+  "folder": "fqHYqAaLGTtP93Uo",
+  "sort": 12,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "util-novelilla-barata"
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "S6LFCTZpS56duW25",
+  "name": "Ordenador «portátil»",
+  "type": "equipo",
+  "img": "systems/mr-accion-mutante/assets/iconos/ordenador-portatil.webp",
+  "system": {
+   "pasta": 1500,
+   "inventario": 10,
+   "calidad": {
+    "valor": 2,
+    "max": 2
+   },
+   "ubicacion": "encima",
+   "tara": "",
+   "nota": "",
+   "bonusP": 0,
+   "descripcion": "<p>Útil de la tabla de útiles y herramientas. Algunos chequeos exigen el objeto; en otros, el dejota puede subir 1 punto (o 2-3 si es de gran calidad) la P de la amenaza cuando se usa.</p>"
+  },
+  "effects": [],
+  "folder": "fqHYqAaLGTtP93Uo",
+  "sort": 13,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "util-ordenador-portatil"
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "ycu6NDELkA5p3w9L",
+  "name": "Paquete de clínex, tabaco o chicles",
+  "type": "equipo",
+  "img": "systems/mr-accion-mutante/assets/iconos/paquete-de-clinex-tabaco-o-chicles.webp",
+  "system": {
+   "pasta": 10,
+   "inventario": 1,
+   "calidad": {
+    "valor": 2,
+    "max": 2
+   },
+   "ubicacion": "encima",
+   "tara": "",
+   "nota": "",
+   "bonusP": 0,
+   "descripcion": "<p>Útil de la tabla de útiles y herramientas. Algunos chequeos exigen el objeto; en otros, el dejota puede subir 1 punto (o 2-3 si es de gran calidad) la P de la amenaza cuando se usa.</p>"
+  },
+  "effects": [],
+  "folder": "fqHYqAaLGTtP93Uo",
+  "sort": 14,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "util-paquete-de-clinex-tabaco-o-chicles"
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "y7I0x7hNTc5Trflp",
+  "name": "Pastillero",
+  "type": "equipo",
+  "img": "systems/mr-accion-mutante/assets/iconos/pastillero.webp",
+  "system": {
+   "pasta": 10,
+   "inventario": 1,
+   "calidad": {
+    "valor": 2,
+    "max": 2
+   },
+   "ubicacion": "encima",
+   "tara": "",
+   "nota": "",
+   "bonusP": 0,
+   "descripcion": "<p>Útil de la tabla de útiles y herramientas. Algunos chequeos exigen el objeto; en otros, el dejota puede subir 1 punto (o 2-3 si es de gran calidad) la P de la amenaza cuando se usa.</p>"
+  },
+  "effects": [],
+  "folder": "fqHYqAaLGTtP93Uo",
+  "sort": 15,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "util-pastillero"
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "MdICvhDcfU6rXKwk",
+  "name": "Peluco",
+  "type": "equipo",
+  "img": "systems/mr-accion-mutante/assets/iconos/peluco.webp",
+  "system": {
+   "pasta": 50,
+   "inventario": 1,
+   "calidad": {
+    "valor": 2,
+    "max": 2
+   },
+   "ubicacion": "encima",
+   "tara": "",
+   "nota": "",
+   "bonusP": 0,
+   "descripcion": "<p>Útil de la tabla de útiles y herramientas. Algunos chequeos exigen el objeto; en otros, el dejota puede subir 1 punto (o 2-3 si es de gran calidad) la P de la amenaza cuando se usa.</p>"
+  },
+  "effects": [],
+  "folder": "fqHYqAaLGTtP93Uo",
+  "sort": 16,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "util-peluco"
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "d7iU3YK6ygi4jdVl",
+  "name": "Petaca",
+  "type": "equipo",
+  "img": "systems/mr-accion-mutante/assets/iconos/petaca.webp",
+  "system": {
+   "pasta": 50,
+   "inventario": 1,
+   "calidad": {
+    "valor": 2,
+    "max": 2
+   },
+   "ubicacion": "encima",
+   "tara": "",
+   "nota": "",
+   "bonusP": 0,
+   "descripcion": "<p>Útil de la tabla de útiles y herramientas. Algunos chequeos exigen el objeto; en otros, el dejota puede subir 1 punto (o 2-3 si es de gran calidad) la P de la amenaza cuando se usa.</p>"
+  },
+  "effects": [],
+  "folder": "fqHYqAaLGTtP93Uo",
+  "sort": 17,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "util-petaca"
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "LbMXopBKpi3iw4Tv",
+  "name": "Radio AM/FM portátil",
+  "type": "equipo",
+  "img": "systems/mr-accion-mutante/assets/iconos/radio-am-fm-portatil.webp",
+  "system": {
+   "pasta": 50,
+   "inventario": 2,
+   "calidad": {
+    "valor": 2,
+    "max": 2
+   },
+   "ubicacion": "encima",
+   "tara": "",
+   "nota": "",
+   "bonusP": 0,
+   "descripcion": "<p>Útil de la tabla de útiles y herramientas. Algunos chequeos exigen el objeto; en otros, el dejota puede subir 1 punto (o 2-3 si es de gran calidad) la P de la amenaza cuando se usa.</p>"
+  },
+  "effects": [],
+  "folder": "fqHYqAaLGTtP93Uo",
+  "sort": 18,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "util-radio-am-fm-portatil"
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "KnUK5lpeOgF4h9wR",
+  "name": "Tupper y cubiertos",
+  "type": "equipo",
+  "img": "systems/mr-accion-mutante/assets/iconos/tupper-y-cubiertos.webp",
+  "system": {
+   "pasta": 25,
+   "inventario": 2,
+   "calidad": {
+    "valor": 2,
+    "max": 2
+   },
+   "ubicacion": "encima",
+   "tara": "",
+   "nota": "",
+   "bonusP": 0,
+   "descripcion": "<p>Útil de la tabla de útiles y herramientas. Algunos chequeos exigen el objeto; en otros, el dejota puede subir 1 punto (o 2-3 si es de gran calidad) la P de la amenaza cuando se usa.</p>"
+  },
+  "effects": [],
+  "folder": "fqHYqAaLGTtP93Uo",
+  "sort": 19,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "util-tupper-y-cubiertos"
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "IMG9pV8WFxRumtsw",
+  "name": "Vaso con pajita",
+  "type": "equipo",
+  "img": "systems/mr-accion-mutante/assets/iconos/vaso-con-pajita.webp",
+  "system": {
+   "pasta": 10,
+   "inventario": 1,
+   "calidad": {
+    "valor": 2,
+    "max": 2
+   },
+   "ubicacion": "encima",
+   "tara": "",
+   "nota": "",
+   "bonusP": 0,
+   "descripcion": "<p>Útil de la tabla de útiles y herramientas. Algunos chequeos exigen el objeto; en otros, el dejota puede subir 1 punto (o 2-3 si es de gran calidad) la P de la amenaza cuando se usa.</p>"
+  },
+  "effects": [],
+  "folder": "fqHYqAaLGTtP93Uo",
+  "sort": 20,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "util-vaso-con-pajita"
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "LCIduzcvXdcDugIb",
+  "name": "Vidroncámara con consola de monitorización",
+  "type": "equipo",
+  "img": "systems/mr-accion-mutante/assets/iconos/vidroncamara-con-consola-de-monitorizaci.webp",
+  "system": {
+   "pasta": 1500,
+   "inventario": 15,
+   "calidad": {
+    "valor": 2,
+    "max": 2
+   },
+   "ubicacion": "encima",
+   "tara": "",
+   "nota": "",
+   "bonusP": 0,
+   "descripcion": "<p>Útil de la tabla de útiles y herramientas. Algunos chequeos exigen el objeto; en otros, el dejota puede subir 1 punto (o 2-3 si es de gran calidad) la P de la amenaza cuando se usa.</p>"
+  },
+  "effects": [],
+  "folder": "fqHYqAaLGTtP93Uo",
+  "sort": 21,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "util-vidroncamara-con-consola-de-monitorizaci"
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "wxvmicmeV7SaU8w3",
+  "name": "Zapatos de repuesto",
+  "type": "equipo",
+  "img": "systems/mr-accion-mutante/assets/iconos/zapatos-de-repuesto.webp",
+  "system": {
+   "pasta": 50,
+   "inventario": 2,
+   "calidad": {
+    "valor": 2,
+    "max": 2
+   },
+   "ubicacion": "encima",
+   "tara": "",
+   "nota": "",
+   "bonusP": 0,
+   "descripcion": "<p>Útil de la tabla de útiles y herramientas. Algunos chequeos exigen el objeto; en otros, el dejota puede subir 1 punto (o 2-3 si es de gran calidad) la P de la amenaza cuando se usa.</p>"
+  },
+  "effects": [],
+  "folder": "fqHYqAaLGTtP93Uo",
+  "sort": 22,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "util-zapatos-de-repuesto"
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "l3E5YQz4jdF3SWEt",
+  "name": "Navaja",
+  "type": "arma",
+  "img": "systems/mr-accion-mutante/assets/iconos/navaja.webp",
+  "system": {
+   "pasta": 25,
+   "inventario": 1,
+   "calidad": {
+    "valor": 2,
+    "max": 2
+   },
+   "ubicacion": "encima",
+   "tara": "",
+   "nota": "",
+   "danoParcial": 0,
+   "danoTotal": 1,
+   "cuerpo": true,
+   "recarga": 0,
+   "recargaActual": 0,
+   "descripcion": "<p>Arma cuerpo a cuerpo: los ataques hacen siempre 1 punto de daño de base, al que se suma este bonus.</p>"
+  },
+  "effects": [],
+  "folder": "cwM0Z3huXos4DQWM",
+  "sort": 0,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "arma-navaja"
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "bvKftHbXdmUxDiF1",
+  "name": "Porra, bate, extintor",
+  "type": "arma",
+  "img": "systems/mr-accion-mutante/assets/iconos/porra-bate-extintor.webp",
+  "system": {
+   "pasta": 25,
+   "inventario": 3,
+   "calidad": {
+    "valor": 2,
+    "max": 2
+   },
+   "ubicacion": "encima",
+   "tara": "",
+   "nota": "",
+   "danoParcial": 0,
+   "danoTotal": 1,
+   "cuerpo": true,
+   "recarga": 0,
+   "recargaActual": 0,
+   "descripcion": "<p>Arma cuerpo a cuerpo: los ataques hacen siempre 1 punto de daño de base, al que se suma este bonus.</p>"
+  },
+  "effects": [],
+  "folder": "cwM0Z3huXos4DQWM",
+  "sort": 1,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "arma-porra-bate-extintor"
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "xhc0jSErul6k5rNm",
+  "name": "Machete, cuchillo carnicero",
+  "type": "arma",
+  "img": "systems/mr-accion-mutante/assets/iconos/machete-cuchillo-carnicero.webp",
+  "system": {
+   "pasta": 50,
+   "inventario": 1,
+   "calidad": {
+    "valor": 2,
+    "max": 2
+   },
+   "ubicacion": "encima",
+   "tara": "",
+   "nota": "",
+   "danoParcial": 1,
+   "danoTotal": 2,
+   "cuerpo": true,
+   "recarga": 0,
+   "recargaActual": 0,
+   "descripcion": "<p>Arma cuerpo a cuerpo: los ataques hacen siempre 1 punto de daño de base, al que se suma este bonus.</p>"
+  },
+  "effects": [],
+  "folder": "cwM0Z3huXos4DQWM",
+  "sort": 2,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "arma-machete-cuchillo-carnicero"
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "0Q9XzWs1ZPww0FDM",
+  "name": "Pistola automática",
+  "type": "arma",
+  "img": "systems/mr-accion-mutante/assets/iconos/pistola-automatica.webp",
+  "system": {
+   "pasta": 500,
+   "inventario": 1,
+   "calidad": {
+    "valor": 2,
+    "max": 2
+   },
+   "ubicacion": "encima",
+   "tara": "",
+   "nota": "",
+   "danoParcial": 1,
+   "danoTotal": 3,
+   "cuerpo": false,
+   "recarga": 2,
+   "recargaActual": 2,
+   "descripcion": "<p>Recarga 2: turnos que se puede disparar antes de tener que recargar (recargar es una acción).</p>"
+  },
+  "effects": [],
+  "folder": "cwM0Z3huXos4DQWM",
+  "sort": 3,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "arma-pistola-automatica"
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "aL7ZnpLpioQP6UIc",
+  "name": "Revólver tocho",
+  "type": "arma",
+  "img": "systems/mr-accion-mutante/assets/iconos/revolver-tocho.webp",
+  "system": {
+   "pasta": 750,
+   "inventario": 2,
+   "calidad": {
+    "valor": 2,
+    "max": 2
+   },
+   "ubicacion": "encima",
+   "tara": "",
+   "nota": "",
+   "danoParcial": 2,
+   "danoTotal": 3,
+   "cuerpo": false,
+   "recarga": 3,
+   "recargaActual": 3,
+   "descripcion": "<p>Recarga 3: turnos que se puede disparar antes de tener que recargar (recargar es una acción).</p>"
+  },
+  "effects": [],
+  "folder": "cwM0Z3huXos4DQWM",
+  "sort": 4,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "arma-revolver-tocho"
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "CTAy26il0wrOdEmw",
+  "name": "Super pistola de rayos láser",
+  "type": "arma",
+  "img": "systems/mr-accion-mutante/assets/iconos/super-pistola-de-rayos-laser.webp",
+  "system": {
+   "pasta": 6000,
+   "inventario": 2,
+   "calidad": {
+    "valor": 2,
+    "max": 2
+   },
+   "ubicacion": "encima",
+   "tara": "",
+   "nota": "",
+   "danoParcial": 2,
+   "danoTotal": 3,
+   "cuerpo": false,
+   "recarga": 8,
+   "recargaActual": 8,
+   "descripcion": "<p>Recarga 8: turnos que se puede disparar antes de tener que recargar (recargar es una acción).</p>"
+  },
+  "effects": [],
+  "folder": "cwM0Z3huXos4DQWM",
+  "sort": 5,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "arma-super-pistola-de-rayos-laser"
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "6ZaQgRf9WGqCkCOl",
+  "name": "Subfusil",
+  "type": "arma",
+  "img": "systems/mr-accion-mutante/assets/iconos/subfusil.webp",
+  "system": {
+   "pasta": 1500,
+   "inventario": 3,
+   "calidad": {
+    "valor": 2,
+    "max": 2
+   },
+   "ubicacion": "encima",
+   "tara": "",
+   "nota": "",
+   "danoParcial": 2,
+   "danoTotal": 4,
+   "cuerpo": false,
+   "recarga": 4,
+   "recargaActual": 4,
+   "descripcion": "<p>Recarga 4: turnos que se puede disparar antes de tener que recargar (recargar es una acción).</p>"
+  },
+  "effects": [],
+  "folder": "cwM0Z3huXos4DQWM",
+  "sort": 6,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "arma-subfusil"
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "ssCyPdyfaw09FEQq",
+  "name": "Fusil",
+  "type": "arma",
+  "img": "systems/mr-accion-mutante/assets/iconos/fusil.webp",
+  "system": {
+   "pasta": 2500,
+   "inventario": 4,
+   "calidad": {
+    "valor": 2,
+    "max": 2
+   },
+   "ubicacion": "encima",
+   "tara": "",
+   "nota": "",
+   "danoParcial": 3,
+   "danoTotal": 4,
+   "cuerpo": false,
+   "recarga": 6,
+   "recargaActual": 6,
+   "descripcion": "<p>Recarga 6: turnos que se puede disparar antes de tener que recargar (recargar es una acción).</p>"
+  },
+  "effects": [],
+  "folder": "cwM0Z3huXos4DQWM",
+  "sort": 7,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "arma-fusil"
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "7Pgh0CKuByyOnZcr",
+  "name": "Rifle",
+  "type": "arma",
+  "img": "systems/mr-accion-mutante/assets/iconos/rifle.webp",
+  "system": {
+   "pasta": 1500,
+   "inventario": 4,
+   "calidad": {
+    "valor": 2,
+    "max": 2
+   },
+   "ubicacion": "encima",
+   "tara": "",
+   "nota": "Puede disparar la hostia de lejos.",
+   "danoParcial": 2,
+   "danoTotal": 4,
+   "cuerpo": false,
+   "recarga": 1,
+   "recargaActual": 1,
+   "descripcion": "<p>Recarga 1: turnos que se puede disparar antes de tener que recargar (recargar es una acción).</p><p><em>Puede disparar la hostia de lejos.</em></p>"
+  },
+  "effects": [],
+  "folder": "cwM0Z3huXos4DQWM",
+  "sort": 8,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "arma-rifle"
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "PdTuSfEWgPBX0yMr",
+  "name": "Escopeta",
+  "type": "arma",
+  "img": "systems/mr-accion-mutante/assets/iconos/escopeta.webp",
+  "system": {
+   "pasta": 600,
+   "inventario": 4,
+   "calidad": {
+    "valor": 2,
+    "max": 2
+   },
+   "ubicacion": "encima",
+   "tara": "",
+   "nota": "",
+   "danoParcial": 2,
+   "danoTotal": 5,
+   "cuerpo": false,
+   "recarga": 1,
+   "recargaActual": 1,
+   "descripcion": "<p>Recarga 1: turnos que se puede disparar antes de tener que recargar (recargar es una acción).</p>"
+  },
+  "effects": [],
+  "folder": "cwM0Z3huXos4DQWM",
+  "sort": 9,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "arma-escopeta"
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "4d8H154iOcR042Ow",
+  "name": "Escopeta de doble cañón",
+  "type": "arma",
+  "img": "systems/mr-accion-mutante/assets/iconos/escopeta-de-doble-canon.webp",
+  "system": {
+   "pasta": 900,
+   "inventario": 4,
+   "calidad": {
+    "valor": 2,
+    "max": 2
+   },
+   "ubicacion": "encima",
+   "tara": "",
+   "nota": "",
+   "danoParcial": 3,
+   "danoTotal": 5,
+   "cuerpo": false,
+   "recarga": 1,
+   "recargaActual": 1,
+   "descripcion": "<p>Recarga 1: turnos que se puede disparar antes de tener que recargar (recargar es una acción).</p>"
+  },
+  "effects": [],
+  "folder": "cwM0Z3huXos4DQWM",
+  "sort": 10,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "arma-escopeta-de-doble-canon"
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "P3dmE5aO6Nt1ZP9f",
+  "name": "Ametralladora",
+  "type": "arma",
+  "img": "systems/mr-accion-mutante/assets/iconos/ametralladora.webp",
+  "system": {
+   "pasta": 6000,
+   "inventario": 6,
+   "calidad": {
+    "valor": 2,
+    "max": 2
+   },
+   "ubicacion": "encima",
+   "tara": "",
+   "nota": "",
+   "danoParcial": 3,
+   "danoTotal": 6,
+   "cuerpo": false,
+   "recarga": 4,
+   "recargaActual": 4,
+   "descripcion": "<p>Recarga 4: turnos que se puede disparar antes de tener que recargar (recargar es una acción).</p>"
+  },
+  "effects": [],
+  "folder": "cwM0Z3huXos4DQWM",
+  "sort": 11,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "arma-ametralladora"
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "WEX67LMZycq9T7sg",
+  "name": "Super fusil láser",
+  "type": "arma",
+  "img": "systems/mr-accion-mutante/assets/iconos/super-fusil-laser.webp",
+  "system": {
+   "pasta": 15000,
+   "inventario": 6,
+   "calidad": {
+    "valor": 2,
+    "max": 2
+   },
+   "ubicacion": "encima",
+   "tara": "",
+   "nota": "",
+   "danoParcial": 4,
+   "danoTotal": 6,
+   "cuerpo": false,
+   "recarga": 8,
+   "recargaActual": 8,
+   "descripcion": "<p>Recarga 8: turnos que se puede disparar antes de tener que recargar (recargar es una acción).</p>"
+  },
+  "effects": [],
+  "folder": "cwM0Z3huXos4DQWM",
+  "sort": 12,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "arma-super-fusil-laser"
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "GW4HBjqixfxeCoJ4",
+  "name": "Enorme arma futurista",
+  "type": "arma",
+  "img": "systems/mr-accion-mutante/assets/iconos/enorme-arma-futurista.webp",
+  "system": {
+   "pasta": 25000,
+   "inventario": 10,
+   "calidad": {
+    "valor": 2,
+    "max": 2
+   },
+   "ubicacion": "encima",
+   "tara": "",
+   "nota": "",
+   "danoParcial": 5,
+   "danoTotal": 10,
+   "cuerpo": false,
+   "recarga": 8,
+   "recargaActual": 8,
+   "descripcion": "<p>Recarga 8: turnos que se puede disparar antes de tener que recargar (recargar es una acción).</p>"
+  },
+  "effects": [],
+  "folder": "cwM0Z3huXos4DQWM",
+  "sort": 13,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "arma-enorme-arma-futurista"
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "yyjZA2nF95CH2CRO",
+  "name": "Caja de munición (pistola, rifle o escopeta)",
+  "type": "municion",
+  "img": "systems/mr-accion-mutante/assets/iconos/caja-de-municion-pistola-rifle-o-escopet.webp",
+  "system": {
+   "pasta": 50,
+   "inventario": 1,
+   "calidad": {
+    "valor": 2,
+    "max": 2
+   },
+   "ubicacion": "encima",
+   "tara": "",
+   "nota": "",
+   "usos": 3,
+   "usosMax": 3,
+   "descripcion": "<p>Permite recargar tres veces el arma antes de agotarse.</p>"
+  },
+  "effects": [],
+  "folder": "U93MtXZR61YWJItj",
+  "sort": 0,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "municion-caja-de-municion-pistola-rifle-o-escopet"
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "csp82cLibNQIkoig",
+  "name": "Caja de munición",
+  "type": "municion",
+  "img": "systems/mr-accion-mutante/assets/iconos/caja-de-municion.webp",
+  "system": {
+   "pasta": 50,
+   "inventario": 1,
+   "calidad": {
+    "valor": 2,
+    "max": 2
+   },
+   "ubicacion": "encima",
+   "tara": "",
+   "nota": "",
+   "usos": 1,
+   "usosMax": 1,
+   "descripcion": "<p>Permite cargar por completo el arma una vez.</p>"
+  },
+  "effects": [],
+  "folder": "U93MtXZR61YWJItj",
+  "sort": 1,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "municion-caja-de-municion"
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "ZKZiCeU5Q5MFhaV1",
+  "name": "Cargador especial para armas láser",
+  "type": "municion",
+  "img": "systems/mr-accion-mutante/assets/iconos/cargador-especial-para-armas-laser.webp",
+  "system": {
+   "pasta": 1000,
+   "inventario": 1,
+   "calidad": {
+    "valor": 2,
+    "max": 2
+   },
+   "ubicacion": "encima",
+   "tara": "",
+   "nota": "",
+   "usos": 1,
+   "usosMax": 1,
+   "descripcion": "<p>Recarga un arma láser. Una batería nueva precargada vale unos 250 ecus.</p>"
+  },
+  "effects": [],
+  "folder": "U93MtXZR61YWJItj",
+  "sort": 2,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "municion-cargador-especial-para-armas-laser"
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "OqUQ7vHnRZNzc39j",
+  "name": "Explosivo menor",
+  "type": "explosivo",
+  "img": "systems/mr-accion-mutante/assets/iconos/explosivo-menor.webp",
+  "system": {
+   "pasta": 100,
+   "inventario": 1,
+   "calidad": {
+    "valor": 0,
+    "max": 0
+   },
+   "ubicacion": "encima",
+   "tara": "",
+   "nota": "",
+   "estabilidad": 7,
+   "danoParcial": 2,
+   "danoTotal": 3,
+   "casero": false,
+   "descripcion": "<p>La <strong>Estabilidad</strong> funciona como la P de la amenaza en la movida de manipular explosivos (chequeo de Estupidez). Bien colocado, causa su daño total a todos los que estén en la zona de combate salvo que se cubran. Los explosivos no tienen Calidad: o petan o no petan.</p>"
+  },
+  "effects": [],
+  "folder": "oUxTXAVAwPdBbsfc",
+  "sort": 0,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "explosivo-explosivo-menor"
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "9ecpqRzsU9jPZH1X",
+  "name": "Explosivo menor (casero)",
+  "type": "explosivo",
+  "img": "systems/mr-accion-mutante/assets/iconos/explosivo-menor.webp",
+  "system": {
+   "pasta": 20,
+   "inventario": 2,
+   "calidad": {
+    "valor": 0,
+    "max": 0
+   },
+   "ubicacion": "encima",
+   "tara": "",
+   "nota": "",
+   "estabilidad": 4,
+   "danoParcial": 1,
+   "danoTotal": 2,
+   "casero": true,
+   "descripcion": "<p>La <strong>Estabilidad</strong> funciona como la P de la amenaza en la movida de manipular explosivos (chequeo de Estupidez). Bien colocado, causa su daño total a todos los que estén en la zona de combate salvo que se cubran. Los explosivos no tienen Calidad: o petan o no petan.</p>"
+  },
+  "effects": [],
+  "folder": "oUxTXAVAwPdBbsfc",
+  "sort": 1,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "explosivo-explosivo-menor-casero"
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "Gk5Pl10Zxr4pXHf0",
+  "name": "Explosivo medio",
+  "type": "explosivo",
+  "img": "systems/mr-accion-mutante/assets/iconos/explosivo-medio.webp",
+  "system": {
+   "pasta": 300,
+   "inventario": 2,
+   "calidad": {
+    "valor": 0,
+    "max": 0
+   },
+   "ubicacion": "encima",
+   "tara": "",
+   "nota": "",
+   "estabilidad": 8,
+   "danoParcial": 3,
+   "danoTotal": 5,
+   "casero": false,
+   "descripcion": "<p>La <strong>Estabilidad</strong> funciona como la P de la amenaza en la movida de manipular explosivos (chequeo de Estupidez). Bien colocado, causa su daño total a todos los que estén en la zona de combate salvo que se cubran. Los explosivos no tienen Calidad: o petan o no petan.</p>"
+  },
+  "effects": [],
+  "folder": "oUxTXAVAwPdBbsfc",
+  "sort": 2,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "explosivo-explosivo-medio"
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "nE5RzERZzE7fiM8t",
+  "name": "Explosivo medio (casero)",
+  "type": "explosivo",
+  "img": "systems/mr-accion-mutante/assets/iconos/explosivo-medio.webp",
+  "system": {
+   "pasta": 50,
+   "inventario": 3,
+   "calidad": {
+    "valor": 0,
+    "max": 0
+   },
+   "ubicacion": "encima",
+   "tara": "",
+   "nota": "",
+   "estabilidad": 5,
+   "danoParcial": 2,
+   "danoTotal": 4,
+   "casero": true,
+   "descripcion": "<p>La <strong>Estabilidad</strong> funciona como la P de la amenaza en la movida de manipular explosivos (chequeo de Estupidez). Bien colocado, causa su daño total a todos los que estén en la zona de combate salvo que se cubran. Los explosivos no tienen Calidad: o petan o no petan.</p>"
+  },
+  "effects": [],
+  "folder": "oUxTXAVAwPdBbsfc",
+  "sort": 3,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "explosivo-explosivo-medio-casero"
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "zmYIJBlO4gK2YCtf",
+  "name": "Explosivo mayor",
+  "type": "explosivo",
+  "img": "systems/mr-accion-mutante/assets/iconos/explosivo-mayor.webp",
+  "system": {
+   "pasta": 500,
+   "inventario": 3,
+   "calidad": {
+    "valor": 0,
+    "max": 0
+   },
+   "ubicacion": "encima",
+   "tara": "",
+   "nota": "",
+   "estabilidad": 9,
+   "danoParcial": 4,
+   "danoTotal": 7,
+   "casero": false,
+   "descripcion": "<p>La <strong>Estabilidad</strong> funciona como la P de la amenaza en la movida de manipular explosivos (chequeo de Estupidez). Bien colocado, causa su daño total a todos los que estén en la zona de combate salvo que se cubran. Los explosivos no tienen Calidad: o petan o no petan.</p>"
+  },
+  "effects": [],
+  "folder": "oUxTXAVAwPdBbsfc",
+  "sort": 4,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "explosivo-explosivo-mayor"
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "UdzfmwuwHkoJppS1",
+  "name": "Explosivo mayor (casero)",
+  "type": "explosivo",
+  "img": "systems/mr-accion-mutante/assets/iconos/explosivo-mayor.webp",
+  "system": {
+   "pasta": 125,
+   "inventario": 4,
+   "calidad": {
+    "valor": 0,
+    "max": 0
+   },
+   "ubicacion": "encima",
+   "tara": "",
+   "nota": "",
+   "estabilidad": 6,
+   "danoParcial": 3,
+   "danoTotal": 6,
+   "casero": true,
+   "descripcion": "<p>La <strong>Estabilidad</strong> funciona como la P de la amenaza en la movida de manipular explosivos (chequeo de Estupidez). Bien colocado, causa su daño total a todos los que estén en la zona de combate salvo que se cubran. Los explosivos no tienen Calidad: o petan o no petan.</p>"
+  },
+  "effects": [],
+  "folder": "oUxTXAVAwPdBbsfc",
+  "sort": 5,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "explosivo-explosivo-mayor-casero"
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "kEcPEoPDJvrWNxq8",
+  "name": "Detonador y cables",
+  "type": "explosivo",
+  "img": "systems/mr-accion-mutante/assets/iconos/detonador-y-cables.webp",
+  "system": {
+   "pasta": 50,
+   "inventario": 1,
+   "calidad": {
+    "valor": 0,
+    "max": 0
+   },
+   "ubicacion": "encima",
+   "tara": "",
+   "nota": "",
+   "estabilidad": 0,
+   "danoParcial": 0,
+   "danoTotal": 0,
+   "casero": false,
+   "descripcion": "<p>Necesario para detonar un explosivo a distancia.</p>"
+  },
+  "effects": [],
+  "folder": "oUxTXAVAwPdBbsfc",
+  "sort": 6,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "explosivo-detonador-y-cables"
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "68mhAosoV7NSjFqk",
+  "name": "Detonador y cables (casero)",
+  "type": "explosivo",
+  "img": "systems/mr-accion-mutante/assets/iconos/detonador-y-cables.webp",
+  "system": {
+   "pasta": 15,
+   "inventario": 1,
+   "calidad": {
+    "valor": 0,
+    "max": 0
+   },
+   "ubicacion": "encima",
+   "tara": "",
+   "nota": "",
+   "estabilidad": 0,
+   "danoParcial": 0,
+   "danoTotal": 0,
+   "casero": true,
+   "descripcion": "<p>Necesario para detonar un explosivo a distancia.</p>"
+  },
+  "effects": [],
+  "folder": "oUxTXAVAwPdBbsfc",
+  "sort": 7,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "explosivo-detonador-y-cables-casero"
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "2k67UMACemXO0Djf",
+  "name": "Ropa reforzada",
+  "type": "armadura",
+  "img": "systems/mr-accion-mutante/assets/iconos/ropa-reforzada.webp",
+  "system": {
+   "pasta": 100,
+   "inventario": 0,
+   "calidad": {
+    "valor": 2,
+    "max": 2
+   },
+   "ubicacion": "encima",
+   "tara": "",
+   "nota": "",
+   "proteccion": 1,
+   "proteccionMax": 1,
+   "equipada": true,
+   "descripcion": "<p>Absorbe tanto daño como su Protección. Cada desastre al defenderse (o al no defenderse) le quita un punto de Protección para siempre; a 0 queda hecha jirones hasta que se repare. Las protecciones no ocupan inventario.</p>"
+  },
+  "effects": [],
+  "folder": "w9G0oEdGIELnDG0t",
+  "sort": 0,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "proteccion-ropa-reforzada"
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "5tzGiSpQ1hkstZw0",
+  "name": "Protecciones deportivas varias",
+  "type": "armadura",
+  "img": "systems/mr-accion-mutante/assets/iconos/protecciones-deportivas-varias.webp",
+  "system": {
+   "pasta": 200,
+   "inventario": 0,
+   "calidad": {
+    "valor": 2,
+    "max": 2
+   },
+   "ubicacion": "encima",
+   "tara": "Incómodas",
+   "nota": "",
+   "proteccion": 2,
+   "proteccionMax": 2,
+   "equipada": true,
+   "descripcion": "<p>Absorbe tanto daño como su Protección. Cada desastre al defenderse (o al no defenderse) le quita un punto de Protección para siempre; a 0 queda hecha jirones hasta que se repare. Las protecciones no ocupan inventario.</p>"
+  },
+  "effects": [],
+  "folder": "w9G0oEdGIELnDG0t",
+  "sort": 1,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "proteccion-protecciones-deportivas-varias"
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "R2zg0pbwxmeIjOoq",
+  "name": "Indumentaria antidisturbios",
+  "type": "armadura",
+  "img": "systems/mr-accion-mutante/assets/iconos/indumentaria-antidisturbios.webp",
+  "system": {
+   "pasta": 500,
+   "inventario": 0,
+   "calidad": {
+    "valor": 2,
+    "max": 2
+   },
+   "ubicacion": "encima",
+   "tara": "Pesada",
+   "nota": "",
+   "proteccion": 3,
+   "proteccionMax": 3,
+   "equipada": true,
+   "descripcion": "<p>Absorbe tanto daño como su Protección. Cada desastre al defenderse (o al no defenderse) le quita un punto de Protección para siempre; a 0 queda hecha jirones hasta que se repare. Las protecciones no ocupan inventario.</p>"
+  },
+  "effects": [],
+  "folder": "w9G0oEdGIELnDG0t",
+  "sort": 2,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "proteccion-indumentaria-antidisturbios"
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "5zbIUlstMzTLAf1k",
+  "name": "Exoesqueleto metálico y otras molonidades futuristas",
+  "type": "armadura",
+  "img": "systems/mr-accion-mutante/assets/iconos/exoesqueleto-metalico-y-otras-molonidade.webp",
+  "system": {
+   "pasta": 0,
+   "inventario": 0,
+   "calidad": {
+    "valor": 2,
+    "max": 2
+   },
+   "ubicacion": "encima",
+   "tara": "Complicado",
+   "nota": "",
+   "proteccion": 4,
+   "proteccionMax": 4,
+   "equipada": true,
+   "descripcion": "<p>Absorbe tanto daño como su Protección. Cada desastre al defenderse (o al no defenderse) le quita un punto de Protección para siempre; a 0 queda hecha jirones hasta que se repare. Las protecciones no ocupan inventario.</p>"
+  },
+  "effects": [],
+  "folder": "w9G0oEdGIELnDG0t",
+  "sort": 3,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "proteccion-exoesqueleto-metalico-y-otras-molonidade"
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "hmtDLl39b6N425cB",
+  "name": "Estimulante «A tono»",
+  "type": "droga",
+  "img": "systems/mr-accion-mutante/assets/iconos/estimulante-a-tono.webp",
+  "system": {
+   "pasta": 50,
+   "inventario": 0,
+   "calidad": {
+    "valor": 0,
+    "max": 0
+   },
+   "ubicacion": "encima",
+   "tara": "",
+   "nota": "",
+   "efecto": "+1 a cualquier P durante el resto de la escena (máximo 10).",
+   "secundarios": "Tara temporal «Drogado».",
+   "modP": 1,
+   "cura": 0,
+   "descripcion": "<p><strong>Efecto:</strong> +1 a cualquier P durante el resto de la escena (máximo 10).</p><p><strong>Efectos secundarios:</strong> Tara temporal «Drogado».</p>"
+  },
+  "effects": [],
+  "folder": "mENzIM9qGEAKvBQk",
+  "sort": 0,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "droga-estimulante-a-tono"
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "WZwf71z5x71fLxcb",
+  "name": "Estimulante «Subidote»",
+  "type": "droga",
+  "img": "systems/mr-accion-mutante/assets/iconos/estimulante-subidote.webp",
+  "system": {
+   "pasta": 100,
+   "inventario": 0,
+   "calidad": {
+    "valor": 0,
+    "max": 0
+   },
+   "ubicacion": "encima",
+   "tara": "",
+   "nota": "",
+   "efecto": "+3 a cualquier P durante el resto de la escena (máximo 10).",
+   "secundarios": "Tara temporal «Drogado» y daño +2 al acabar la escena.",
+   "modP": 3,
+   "cura": 0,
+   "descripcion": "<p><strong>Efecto:</strong> +3 a cualquier P durante el resto de la escena (máximo 10).</p><p><strong>Efectos secundarios:</strong> Tara temporal «Drogado» y daño +2 al acabar la escena.</p>"
+  },
+  "effects": [],
+  "folder": "mENzIM9qGEAKvBQk",
+  "sort": 1,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "droga-estimulante-subidote"
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "QUnMaTLSCBTA4fy2",
+  "name": "Calmante «Suavex»",
+  "type": "droga",
+  "img": "systems/mr-accion-mutante/assets/iconos/calmante-suavex.webp",
+  "system": {
+   "pasta": 50,
+   "inventario": 0,
+   "calidad": {
+    "valor": 0,
+    "max": 0
+   },
+   "ubicacion": "encima",
+   "tara": "",
+   "nota": "",
+   "efecto": "Elimina 1 punto de daño.",
+   "secundarios": "Tara temporal «Drogado».",
+   "modP": 0,
+   "cura": 1,
+   "descripcion": "<p><strong>Efecto:</strong> Elimina 1 punto de daño.</p><p><strong>Efectos secundarios:</strong> Tara temporal «Drogado».</p>"
+  },
+  "effects": [],
+  "folder": "mENzIM9qGEAKvBQk",
+  "sort": 2,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "droga-calmante-suavex"
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "XMJzBPZEoluBkT6I",
+  "name": "Calmante «Relax»",
+  "type": "droga",
+  "img": "systems/mr-accion-mutante/assets/iconos/calmante-relax.webp",
+  "system": {
+   "pasta": 100,
+   "inventario": 0,
+   "calidad": {
+    "valor": 0,
+    "max": 0
+   },
+   "ubicacion": "encima",
+   "tara": "",
+   "nota": "",
+   "efecto": "Elimina 3 puntos de daño.",
+   "secundarios": "Tara temporal «Drogado» y –2 a cualquier P durante el resto de la escena (mínimo 1).",
+   "modP": -2,
+   "cura": 3,
+   "descripcion": "<p><strong>Efecto:</strong> Elimina 3 puntos de daño.</p><p><strong>Efectos secundarios:</strong> Tara temporal «Drogado» y –2 a cualquier P durante el resto de la escena (mínimo 1).</p>"
+  },
+  "effects": [],
+  "folder": "mENzIM9qGEAKvBQk",
+  "sort": 3,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "droga-calmante-relax"
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.0.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ }
 ]
