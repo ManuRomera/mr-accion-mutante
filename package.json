@@ -1,6 +1,6 @@
 {
   "name": "mr-accion-mutante",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "private": true,
   "type": "module",
   "description": "MR- Acción Mutante: sistema para Foundry VTT 13–14.",

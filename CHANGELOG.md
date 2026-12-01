@@ -1,5 +1,10 @@
 # Registro de cambios · MR- Acción Mutante
 
+## 2.0.1 (2026-12-01)
+
+- Miniatura propia para la tarjeta del sistema en la pantalla de inicio de Foundry (la portada de Neobilbao en lugar del emblema recortado).
+- Publicación: compila antes de comprobar, incluye las plantillas de las fichas en el zip y lleva `package-lock.json`.
+
 ## 2.0.0 (2026-11-30)
 
 Versión rehecha desde el libro.

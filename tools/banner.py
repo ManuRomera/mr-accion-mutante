@@ -41,3 +41,24 @@ def banner(w, h, destino):
 if __name__ == "__main__":
     banner(1600, 560, R / "docs" / "img" / "banner.webp")
     banner(1280, 640, R / "docs" / "img" / "social.png")
+
+
+def tarjeta(destino):
+    """Miniatura de la tarjeta del sistema en la pantalla de inicio de Foundry (310×200 en pantalla, a 3×)."""
+    w, h = 930, 600
+    fondo = Image.open(R / "assets" / "escenas" / "portada.webp").convert("RGB")
+    esc = h / fondo.height * 1.05
+    fondo = fondo.resize((round(fondo.width * esc), round(fondo.height * esc)), Image.LANCZOS)
+    x0 = int(fondo.width * .62) - w // 2  # la estrella roja de la pared, a la derecha de la portada
+    x0 = max(0, min(fondo.width - w, x0))
+    im = fondo.crop((x0, fondo.height - h, x0 + w, fondo.height)).convert("RGBA")
+    velo = Image.new("RGBA", (w, h)); dv = ImageDraw.Draw(velo)
+    for y in range(h):  # arriba oscuro (allí pone Foundry el título) y un poco abajo (iconos)
+        a = int(200 * max(0, 1 - y / (h * .45)) ** 1.3) + int(120 * max(0, (y - h * .8) / (h * .2)))
+        dv.line([(0, y), (w, y)], fill=(13, 10, 10, min(235, a)))
+    # Foundry ya oscurece la miniatura de la tarjeta: va sin velo propio
+    im.convert("RGB").save(destino, quality=88)
+
+
+if __name__ == "__main__":
+    tarjeta(R / "assets" / "ui" / "tarjeta-sistema.webp")
