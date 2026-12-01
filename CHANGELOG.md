@@ -1,5 +1,14 @@
 # Registro de cambios · MR- Acción Mutante
 
+## 2.1.0 (2026-12-01)
+
+- **Integración completa con MR- Dirección**: las 15 escenas (doce de las aventuras y los tres planos) llevan su lectura enlazada, su música y sus efectos en la barra, solo los que pegan en esa escena (47 en total). En la barra global quedan dos: Disparo y Mamporro. Ocho motivos (tensión, sigilo, mamporros, persecución, misterio, calma, triunfo, derrota) y cinco hitos de las tres aventuras.
+- **Banda sonora nueva** con instrumentos reales: surf rock de guitarras de Blue Wave Theory para la acción y piano, guitarra y cuerdas de Blue Dot Sessions para la tensión. Sin voces ni sintetizadores. Cada tema suena entero y se repite sin hueco.
+- **Ambientes por escena** (zirimiri, bar, túnel con goteras, fiesta, chatarrería, bodega del carguero, viento del desierto, tambores del ritual). Arrancan solos al activar la escena, con o sin Dirección, y se paran al cambiar.
+- **23 efectos grabados** de Freesound (CC0), revisados uno a uno: fuera los saturados y los sintéticos.
+- Nuevo compendio **Banda sonora** con cuatro listas (música, motivos, ambientes, efectos), cada pista con sus créditos. También va en la importación de un clic.
+- Con Dirección activo, la música de una escena activada desde la barra de escenas de Foundry pasa a Dirección, así que los motivos la funden en vez de sonar encima.
+
 ## 2.0.2 (2026-12-01)
 
 - La tarjeta del sistema vuelve a llevar el emblema de la silla de ruedas con el fusil, ahora entero y centrado sobre papel quemado.

@@ -40,7 +40,7 @@ jobs:
       - name: Verificar archivos clave en el ZIP
         run: |
           test -s dist/mr-accion-mutante.zip
-          for f in system.json mr-accion-mutante.mjs module/reglas.mjs lang/es.json styles/mr-accion-mutante.css packs/aventuras/CURRENT packs/pejotas/CURRENT packs/manual/CURRENT packs/penejotas/CURRENT assets/fuentes/Anton-Regular.ttf templates/hojas/pejota.hbs; do
+          for f in system.json mr-accion-mutante.mjs module/reglas.mjs lang/es.json styles/mr-accion-mutante.css packs/aventuras/CURRENT packs/pejotas/CURRENT packs/manual/CURRENT packs/penejotas/CURRENT assets/fuentes/Anton-Regular.ttf templates/hojas/pejota.hbs content/direccion-es.json packs/banda-sonora/CURRENT assets/audio/music/portada.ogg; do
             unzip -l dist/mr-accion-mutante.zip | grep -q "$f" || { echo "Falta $f en el zip"; exit 1; }
           done
 

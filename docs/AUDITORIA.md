@@ -29,9 +29,24 @@
 - En Foundry 13.351: importación de un clic (97 actores, 130 objetos, 12 diarios, 15 escenas, 11 tablas, carpetas), fichas de los cuatro tipos de actor y de objeto, chequeo con flipada, daño con Protección y elección de convalidar, ups con oportunidad, desastre, panel del dejota, creador, diarios con fichas enlazadas, modo oscuro, texto al 150 %, iconos de cabecera con Font Awesome, dados de Dice So Nice.
 - Pantallas emuladas 1280×650, 1366×657, 1536×730, 1920×950 y 2560×1300: todas las ventanas caben enteras y los botones principales (tirar, avanzar del creador) quedan a la vista. Se midió en Foundry real en lugar de con el arnés de `mr-pantallas`, que este sistema no tiene.
 
+## Dirección y banda sonora (2.1.0)
+
+- `tools/banda.py` masteriza desde `Trabajo AM/audio-fuentes`. La música es de Blue Wave Theory (guitarras reales) y Blue Dot Sessions (piano y cuerdas acústicas); ninguno de los dos se ha usado en otros productos.
+  - Se descartó Freak Fandango Orchestra: `whisper` encontró voz cantada en todas las pistas.
+  - Se descartó Kai Engel por los colchones de sintetizador.
+- Los efectos de Freesound se filtraron por ficha técnica (`analiza.py`: recorte, ancho de banda, suelo de ruido).
+  - Fuera: una explosión y un rugido saturados (más del 20 % de muestras recortadas), una alarma de nave sintética y un trueno y una escopeta apagados.
+  - La bodega del carguero salta el aviso por megafonía de la grabación.
+- `tools/compendios.py` genera las listas, enlaza la música de cada escena y escribe `content/direccion-es.json`. `npm run check` comprueba que cada referencia del paquete existe en los compendios.
+- Ambientes: el sonido ambiental nativo de Foundry no se oye sin una ficha en el tablero, así que el sistema arranca el ambiente de la lista «Ambientes» al activar la escena (`flags.mr-accion-mutante.ambiente`).
+- Probado en 13.351 con importación de un clic:
+  - Música y ambiente cambian al activar escenas y se para el anterior.
+  - Los efectos de escena suenan desde la barra.
+  - Un motivo funde la música de la escena y deja el ambiente debajo.
+  - Las 15 escenas abren su lectura.
+
 ## Pendiente
 
-- **MR- Dirección**: paquete de escenas con su lectura, música por escena y efectos (cues), y una **banda sonora con licencia de un compositor que no se haya usado** (MacLeod y Buckley ya están en otros productos). La 1.0 prometía la integración, pero su paquete era del contenido inventado.
 - **Foundry v14**: sin probar.
 - Concepto: sin ilustración propia (usan el icono genérico).
 - Derechos: el texto del manual y las figuras del libro van dentro; el repositorio debe seguir siendo privado salvo permiso de Nosolorol.

@@ -141,6 +141,37 @@ Hooks.once("ready", async () => {
 
 Hooks.on("mrDireccion.ready", registrarDireccion);
 
+/** Ambiente de fondo de cada escena (lista «Ambientes»): al activar una escena, el dejota activo arranca el suyo y para el resto.
+ *  Va por la lista de reproducción, así que se oye igual para todos, haya o no fichas en el tablero. */
+async function ambienteDeEscena(escena) {
+  if (game.users.activeGM?.id !== game.user.id) return;
+  const lista = game.playlists.find(p => p.getFlag(ID, "clave") === "lista-ambient");
+  if (!lista) return;
+  const quiero = escena?.getFlag(ID, "ambiente") ?? null;
+  for (const s of lista.sounds.contents) {
+    const es = s.getFlag(ID, "clave") === quiero;
+    if (s.playing && !es) await lista.stopSound(s);
+    else if (!s.playing && es) await lista.playSound(s);
+  }
+}
+/** Con MR- Dirección activo, la música de escena la lleva Dirección (para que los motivos la fundan): si la escena se activó desde
+ *  la barra de escenas de Foundry y su música arrancó por la vía nativa, se para y se le pasa a Dirección. */
+async function musicaADireccion(escena) {
+  const api = game.modules.get("mr-direccion")?.active ? game.modules.get("mr-direccion").api : null;
+  const lista = escena.playlist;
+  if (!api?.dispatch || !lista || game.users.activeGM?.id !== game.user.id) return;
+  await new Promise(r => setTimeout(r, 800));
+  const nativas = lista.sounds.filter(s => s.playing && !s.getFlag("mr-direccion", "ch"));
+  if (!nativas.length) return;
+  for (const s of nativas) await lista.stopSound(s);
+  await api.dispatch("music", escena.id);
+}
+Hooks.on("updateScene", (escena, cambios) => {
+  if (!cambios.active) return;
+  ambienteDeEscena(escena);
+  musicaADireccion(escena).catch(err => console.warn(`${ID} | música de escena`, err));
+});
+
 /** Pejota nuevo y vacío: se ofrece el creador. */
 Hooks.on("createActor", (actor, _o, userId) => {
   if (userId !== game.user.id || actor.type !== "pejota" || actor.system.concepto) return;

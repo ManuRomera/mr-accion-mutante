@@ -34,6 +34,7 @@
 | **Ideas** | Los 18 conceptos, las taras y flipadas de ejemplo por ineptitud y las taras temporales. Se arrastran a una ficha y se elige el ejemplo. |
 | **Tablas** | Las puertas del zigurat, la reacción al globazo y tablas de ideas de taras y flipadas. |
 | **Escenas** | Doce fondos propios para las aventuras (sin personajes) y los planos del libro: el zigurat, la trampa hidráulica y el Sistema Lácteo. |
+| **Banda sonora** | Un tema por escena y ocho motivos con instrumentos reales (surf rock de Blue Wave Theory; piano y cuerdas de Blue Dot Sessions), ocho ambientes y 23 efectos grabados. |
 
 ## En la mesa
 
@@ -44,6 +45,8 @@
 - **Creador de pejotas** en seis pasos, como en el capítulo 2: concepto, trasfondo, 200 puntos, tara, flipadas y lo que da el concepto.
 - **Dados propios** para Dice So Nice: decenas rojo, unidades negro, tercer dado ámbar, con el 0 en vez del 10.
 - **Accesibilidad** en cada ventana (tamaño del texto, modo oscuro de papel quemado, alto contraste, letra legible, menos movimiento) y ventanas que se escalan para caber en cualquier pantalla.
+
+- **MR- Dirección** (opcional): cada escena trae su lectura, su música, su ambiente y sus efectos en la barra; en la barra global, Disparo y Mamporro, más motivos e hitos de las aventuras. Sin Dirección, la música y el ambiente arrancan igual al activar la escena.
 
 Al entrar como dejota en un mundo vacío, el sistema ofrece importarlo todo ordenado en carpetas.
 
@@ -60,7 +63,7 @@ npm run check   # manifiesto, compendios e imágenes
 npm run build   # packs LevelDB y dist/mr-accion-mutante.zip
 ```
 
-El arte se procesa con `tools/arte.py` (figuras del libro, láminas propias y escenas), la interfaz con `tools/ui_assets.py` y el banner con `tools/banner.py`. La auditoría está en [`docs/AUDITORIA.md`](docs/AUDITORIA.md).
+El arte se procesa con `tools/arte.py` (figuras del libro, láminas propias y escenas), la interfaz con `tools/ui_assets.py` el banner con `tools/banner.py` y el audio con `tools/banda.py`. La auditoría está en [`docs/AUDITORIA.md`](docs/AUDITORIA.md).
 
 ## Créditos
 

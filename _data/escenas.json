@@ -82,8 +82,8 @@
   "templates": [],
   "tiles": [],
   "walls": [],
-  "playlist": null,
-  "playlistSound": null,
+  "playlist": "etunrTPtq24QWzZt",
+  "playlistSound": "v5poaJKfdA75JE3m",
   "journal": null,
   "journalEntryPage": null,
   "weather": "",
@@ -99,7 +99,7 @@
   },
   "_stats": {
    "systemId": "mr-accion-mutante",
-   "systemVersion": "2.0.0",
+   "systemVersion": "2.1.0",
    "coreVersion": "13.351",
    "createdTime": 1764500000000,
    "modifiedTime": 1764500000000
@@ -186,8 +186,8 @@
   "templates": [],
   "tiles": [],
   "walls": [],
-  "playlist": null,
-  "playlistSound": null,
+  "playlist": "etunrTPtq24QWzZt",
+  "playlistSound": "KuN4BcNNSiKp3YNn",
   "journal": "bVvCFV0bj4GLdFrQ",
   "journalEntryPage": null,
   "weather": "",
@@ -198,12 +198,13 @@
   },
   "flags": {
    "mr-accion-mutante": {
-    "clave": "neobilbao"
+    "clave": "neobilbao",
+    "ambiente": "ambient-lluvia"
    }
   },
   "_stats": {
    "systemId": "mr-accion-mutante",
-   "systemVersion": "2.0.0",
+   "systemVersion": "2.1.0",
    "coreVersion": "13.351",
    "createdTime": 1764500000000,
    "modifiedTime": 1764500000000
@@ -290,8 +291,8 @@
   "templates": [],
   "tiles": [],
   "walls": [],
-  "playlist": null,
-  "playlistSound": null,
+  "playlist": "etunrTPtq24QWzZt",
+  "playlistSound": "664z7lCCXHckrNjA",
   "journal": "bVvCFV0bj4GLdFrQ",
   "journalEntryPage": null,
   "weather": "",
@@ -302,12 +303,13 @@
   },
   "flags": {
    "mr-accion-mutante": {
-    "clave": "bar-patxi"
+    "clave": "bar-patxi",
+    "ambiente": "ambient-bar"
    }
   },
   "_stats": {
    "systemId": "mr-accion-mutante",
-   "systemVersion": "2.0.0",
+   "systemVersion": "2.1.0",
    "coreVersion": "13.351",
    "createdTime": 1764500000000,
    "modifiedTime": 1764500000000
@@ -394,8 +396,8 @@
   "templates": [],
   "tiles": [],
   "walls": [],
-  "playlist": null,
-  "playlistSound": null,
+  "playlist": "etunrTPtq24QWzZt",
+  "playlistSound": "1dKsBQQVls8E4P4o",
   "journal": "bVvCFV0bj4GLdFrQ",
   "journalEntryPage": null,
   "weather": "",
@@ -406,12 +408,13 @@
   },
   "flags": {
    "mr-accion-mutante": {
-    "clave": "trapis"
+    "clave": "trapis",
+    "ambiente": "ambient-lluvia"
    }
   },
   "_stats": {
    "systemId": "mr-accion-mutante",
-   "systemVersion": "2.0.0",
+   "systemVersion": "2.1.0",
    "coreVersion": "13.351",
    "createdTime": 1764500000000,
    "modifiedTime": 1764500000000
@@ -498,8 +501,8 @@
   "templates": [],
   "tiles": [],
   "walls": [],
-  "playlist": null,
-  "playlistSound": null,
+  "playlist": "etunrTPtq24QWzZt",
+  "playlistSound": "PMGpH53h3YZXTGid",
   "journal": "Ya9rVeZdZagVyFUl",
   "journalEntryPage": null,
   "weather": "",
@@ -510,12 +513,13 @@
   },
   "flags": {
    "mr-accion-mutante": {
-    "clave": "tuneles-metro"
+    "clave": "tuneles-metro",
+    "ambiente": "ambient-tunel"
    }
   },
   "_stats": {
    "systemId": "mr-accion-mutante",
-   "systemVersion": "2.0.0",
+   "systemVersion": "2.1.0",
    "coreVersion": "13.351",
    "createdTime": 1764500000000,
    "modifiedTime": 1764500000000
@@ -602,8 +606,8 @@
   "templates": [],
   "tiles": [],
   "walls": [],
-  "playlist": null,
-  "playlistSound": null,
+  "playlist": "etunrTPtq24QWzZt",
+  "playlistSound": "Od7QnXskqRosS8kl",
   "journal": "Ya9rVeZdZagVyFUl",
   "journalEntryPage": null,
   "weather": "",
@@ -614,12 +618,13 @@
   },
   "flags": {
    "mr-accion-mutante": {
-    "clave": "mansion-orujo"
+    "clave": "mansion-orujo",
+    "ambiente": "ambient-fiesta"
    }
   },
   "_stats": {
    "systemId": "mr-accion-mutante",
-   "systemVersion": "2.0.0",
+   "systemVersion": "2.1.0",
    "coreVersion": "13.351",
    "createdTime": 1764500000000,
    "modifiedTime": 1764500000000
@@ -706,8 +711,8 @@
   "templates": [],
   "tiles": [],
   "walls": [],
-  "playlist": null,
-  "playlistSound": null,
+  "playlist": "etunrTPtq24QWzZt",
+  "playlistSound": "nGZBAWM7vCs5CBqK",
   "journal": "Ya9rVeZdZagVyFUl",
   "journalEntryPage": null,
   "weather": "",
@@ -723,7 +728,7 @@
   },
   "_stats": {
    "systemId": "mr-accion-mutante",
-   "systemVersion": "2.0.0",
+   "systemVersion": "2.1.0",
    "coreVersion": "13.351",
    "createdTime": 1764500000000,
    "modifiedTime": 1764500000000
@@ -810,8 +815,8 @@
   "templates": [],
   "tiles": [],
   "walls": [],
-  "playlist": null,
-  "playlistSound": null,
+  "playlist": "etunrTPtq24QWzZt",
+  "playlistSound": "43667h63s7IoRFRt",
   "journal": "JAcwozYKHliWwOzq",
   "journalEntryPage": null,
   "weather": "",
@@ -822,12 +827,13 @@
   },
   "flags": {
    "mr-accion-mutante": {
-    "clave": "chatarreria-sestao"
+    "clave": "chatarreria-sestao",
+    "ambiente": "ambient-industria"
    }
   },
   "_stats": {
    "systemId": "mr-accion-mutante",
-   "systemVersion": "2.0.0",
+   "systemVersion": "2.1.0",
    "coreVersion": "13.351",
    "createdTime": 1764500000000,
    "modifiedTime": 1764500000000
@@ -914,8 +920,8 @@
   "templates": [],
   "tiles": [],
   "walls": [],
-  "playlist": null,
-  "playlistSound": null,
+  "playlist": "etunrTPtq24QWzZt",
+  "playlistSound": "8AMmQB3AITvzQDh8",
   "journal": "JAcwozYKHliWwOzq",
   "journalEntryPage": null,
   "weather": "",
@@ -926,12 +932,13 @@
   },
   "flags": {
    "mr-accion-mutante": {
-    "clave": "carguero"
+    "clave": "carguero",
+    "ambiente": "ambient-nave"
    }
   },
   "_stats": {
    "systemId": "mr-accion-mutante",
-   "systemVersion": "2.0.0",
+   "systemVersion": "2.1.0",
    "coreVersion": "13.351",
    "createdTime": 1764500000000,
    "modifiedTime": 1764500000000
@@ -1018,8 +1025,8 @@
   "templates": [],
   "tiles": [],
   "walls": [],
-  "playlist": null,
-  "playlistSound": null,
+  "playlist": "etunrTPtq24QWzZt",
+  "playlistSound": "V8cWHrkxjSaVerZs",
   "journal": "JAcwozYKHliWwOzq",
   "journalEntryPage": null,
   "weather": "",
@@ -1030,12 +1037,13 @@
   },
   "flags": {
    "mr-accion-mutante": {
-    "clave": "axturias"
+    "clave": "axturias",
+    "ambiente": "ambient-desierto"
    }
   },
   "_stats": {
    "systemId": "mr-accion-mutante",
-   "systemVersion": "2.0.0",
+   "systemVersion": "2.1.0",
    "coreVersion": "13.351",
    "createdTime": 1764500000000,
    "modifiedTime": 1764500000000
@@ -1122,8 +1130,8 @@
   "templates": [],
   "tiles": [],
   "walls": [],
-  "playlist": null,
-  "playlistSound": null,
+  "playlist": "etunrTPtq24QWzZt",
+  "playlistSound": "SYXbIQ4cnOcztYMl",
   "journal": "JAcwozYKHliWwOzq",
   "journalEntryPage": null,
   "weather": "",
@@ -1134,12 +1142,13 @@
   },
   "flags": {
    "mr-accion-mutante": {
-    "clave": "zigurat"
+    "clave": "zigurat",
+    "ambiente": "ambient-desierto"
    }
   },
   "_stats": {
    "systemId": "mr-accion-mutante",
-   "systemVersion": "2.0.0",
+   "systemVersion": "2.1.0",
    "coreVersion": "13.351",
    "createdTime": 1764500000000,
    "modifiedTime": 1764500000000
@@ -1226,8 +1235,8 @@
   "templates": [],
   "tiles": [],
   "walls": [],
-  "playlist": null,
-  "playlistSound": null,
+  "playlist": "etunrTPtq24QWzZt",
+  "playlistSound": "8UcnnWxZJ8trOROT",
   "journal": "JAcwozYKHliWwOzq",
   "journalEntryPage": null,
   "weather": "",
@@ -1238,12 +1247,13 @@
   },
   "flags": {
    "mr-accion-mutante": {
-    "clave": "templo-gran-gato"
+    "clave": "templo-gran-gato",
+    "ambiente": "ambient-tambores"
    }
   },
   "_stats": {
    "systemId": "mr-accion-mutante",
-   "systemVersion": "2.0.0",
+   "systemVersion": "2.1.0",
    "coreVersion": "13.351",
    "createdTime": 1764500000000,
    "modifiedTime": 1764500000000
@@ -1330,8 +1340,8 @@
   "templates": [],
   "tiles": [],
   "walls": [],
-  "playlist": null,
-  "playlistSound": null,
+  "playlist": "etunrTPtq24QWzZt",
+  "playlistSound": "SYXbIQ4cnOcztYMl",
   "journal": "JAcwozYKHliWwOzq",
   "journalEntryPage": null,
   "weather": "",
@@ -1342,12 +1352,13 @@
   },
   "flags": {
    "mr-accion-mutante": {
-    "clave": "mapa-zigurat"
+    "clave": "mapa-zigurat",
+    "ambiente": "ambient-desierto"
    }
   },
   "_stats": {
    "systemId": "mr-accion-mutante",
-   "systemVersion": "2.0.0",
+   "systemVersion": "2.1.0",
    "coreVersion": "13.351",
    "createdTime": 1764500000000,
    "modifiedTime": 1764500000000
@@ -1434,8 +1445,8 @@
   "templates": [],
   "tiles": [],
   "walls": [],
-  "playlist": null,
-  "playlistSound": null,
+  "playlist": "etunrTPtq24QWzZt",
+  "playlistSound": "SYXbIQ4cnOcztYMl",
   "journal": "JAcwozYKHliWwOzq",
   "journalEntryPage": null,
   "weather": "",
@@ -1446,12 +1457,13 @@
   },
   "flags": {
    "mr-accion-mutante": {
-    "clave": "mapa-trampa-hidraulica"
+    "clave": "mapa-trampa-hidraulica",
+    "ambiente": "ambient-desierto"
    }
   },
   "_stats": {
    "systemId": "mr-accion-mutante",
-   "systemVersion": "2.0.0",
+   "systemVersion": "2.1.0",
    "coreVersion": "13.351",
    "createdTime": 1764500000000,
    "modifiedTime": 1764500000000
@@ -1538,8 +1550,8 @@
   "templates": [],
   "tiles": [],
   "walls": [],
-  "playlist": null,
-  "playlistSound": null,
+  "playlist": "etunrTPtq24QWzZt",
+  "playlistSound": "8AMmQB3AITvzQDh8",
   "journal": "3TZzVXSISRSy2cFD",
   "journalEntryPage": null,
   "weather": "",
@@ -1550,12 +1562,13 @@
   },
   "flags": {
    "mr-accion-mutante": {
-    "clave": "mapa-sistema-lacteo"
+    "clave": "mapa-sistema-lacteo",
+    "ambiente": "ambient-nave"
    }
   },
   "_stats": {
    "systemId": "mr-accion-mutante",
-   "systemVersion": "2.0.0",
+   "systemVersion": "2.1.0",
    "coreVersion": "13.351",
    "createdTime": 1764500000000,
    "modifiedTime": 1764500000000

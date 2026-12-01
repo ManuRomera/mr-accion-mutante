@@ -674,6 +674,99 @@ def construir_macros():
              "command": c, "folder": None, "sort": i, "ownership": {"default": 2}, "flags": flags(k), "_stats": stats()} for i, (k, n, c, img) in enumerate(MACROS)]
 
 
+# ───────────── BANDA SONORA Y MR- DIRECCIÓN ─────────────
+# Lo que suena en cada escena. La música y los ambientes salen de tools/banda.py (créditos en tools/datos/banda.json).
+MUSICA_ESCENA = {"mapa-zigurat": "zigurat", "mapa-trampa-hidraulica": "zigurat", "mapa-sistema-lacteo": "carguero"}
+AMBIENTE_ESCENA = {"neobilbao": "lluvia", "bar-patxi": "bar", "trapis": "lluvia", "tuneles-metro": "tunel", "mansion-orujo": "fiesta",
+                   "chatarreria-sestao": "industria", "carguero": "nave", "axturias": "desierto", "zigurat": "desierto",
+                   "templo-gran-gato": "tambores", "mapa-zigurat": "desierto", "mapa-trampa-hidraulica": "desierto", "mapa-sistema-lacteo": "nave"}
+# Dirección: en la barra global solo lo que puede pasar en cualquier escena; el resto, en la escena donde ocurre.
+GLOBALES = ["disparo", "punetazo"]
+EFECTOS_ESCENA = {
+    "neobilbao": ["sirena", "moto", "perros", "trueno"], "bar-patxi": ["botella", "brindis", "tragaperras", "sirena"],
+    "trapis": ["moto", "coche", "botella", "sirena"], "tuneles-metro": ["metro", "ratas", "derrumbe"],
+    "mansion-orujo": ["brindis", "perros", "alarma"], "camara-acorazada": ["soldadura", "acorazada", "alarma", "explosion"],
+    "chatarreria-sestao": ["chatarra", "soldadura", "motosierra", "perros"], "carguero": ["despegue", "bocina", "explosion"],
+    "axturias": ["coche", "trueno", "explosion"], "zigurat": ["derrumbe", "bufido", "rugido"],
+    "templo-gran-gato": ["rugido", "bufido", "derrumbe", "explosion"], "mapa-zigurat": ["derrumbe", "bufido", "rugido"],
+    "mapa-trampa-hidraulica": ["derrumbe", "bufido"], "mapa-sistema-lacteo": ["despegue", "bocina", "explosion"],
+}
+ICONO_SFX = {"disparo": "gun", "punetazo": "hand-fist", "sirena": "tower-broadcast", "trueno": "cloud-bolt", "tragaperras": "coins",
+             "botella": "wine-bottle", "brindis": "champagne-glasses", "motosierra": "screwdriver-wrench", "moto": "motorcycle",
+             "coche": "car-side", "metro": "train-subway", "ratas": "bugs", "alarma": "bell", "perros": "dog", "acorazada": "vault",
+             "soldadura": "fire", "chatarra": "dumpster", "despegue": "rocket", "bocina": "bullhorn", "explosion": "bomb",
+             "derrumbe": "house-crack", "rugido": "paw", "bufido": "cat"}
+MOTIVOS = [("tension", "hourglass-half"), ("sigilo", "user-ninja"), ("mamporros", "hand-fist"), ("persecucion", "car-burst"),
+           ("misterio", "user-secret"), ("calma", "mug-hot"), ("triunfo", "trophy"), ("derrota", "skull")]
+HITOS = [("planos", "Zirimiri · Los planos de la mansión"), ("mansion", "Poni · Dentro de la mansión Orujo"),
+         ("camara", "Poni · La cámara acorazada, abierta"), ("despegue", "Mariana · Rumbo a Axturias"),
+         ("ritual", "Mariana · El ritual del Gran Gato")]
+LISTAS = [("music", "Música de escena", "music", True, 0.5), ("moods", "Motivos", "music", True, 0.5),
+          ("ambient", "Ambientes", "environment", True, 0.4), ("sfx", "Efectos", "interface", False, 0.8)]
+
+
+def credito_html(c):
+    if "obra" in c:
+        return f'{c["obra"]}, de {c["autor"]} · <a href="{c["licenciaUrl"]}">{c["licencia"]}</a> · <a href="{c["fuente"]}">fuente</a>'
+    fuentes = ", ".join(f'<a href="{f["url"]}">«{esc(f["obra"])}»</a> de {esc(f["autor"])}' for f in c["fuentes"])
+    return f'Grabación de Freesound ({fuentes}), <a href="{c["licenciaUrl"]}">CC0</a>; mezcla de MR- Acción Mutante'
+
+
+def construir_banda():
+    banda = cargar_banda()
+    listas = []
+    for i, (carp, nombre, canal, repetir, vol) in enumerate(LISTAS):
+        claves = [k for k in banda if k.startswith(carp + "/")]
+        sonidos = [{"_id": fid(f"sonido:{k}"), "name": banda[k]["nombre"], "description": credito_html(banda[k]), "path": f"systems/{ID}/assets/audio/{k}.ogg",
+                    "channel": canal, "playing": False, "pausedTime": None, "repeat": repetir, "volume": vol, "fade": 2000 if repetir else None,
+                    "sort": j, "flags": flags(k.replace("/", "-")), "_stats": stats()} for j, k in enumerate(claves)]
+        listas.append({"_id": fid(f"lista:{carp}"), "name": f"Acción Mutante · {nombre}", "description": "Créditos en cada pista y en NOTICE.md.",
+                       "mode": 0, "channel": canal, "sounds": sonidos, "playing": False, "fade": None, "folder": None, "sorting": "m", "sort": i,
+                       "seed": None, "ownership": {"default": 0}, "flags": flags(f"lista-{carp}"), "_stats": stats()})
+    return listas
+
+
+def cargar_banda():
+    return json.loads((DATOS / "banda.json").read_text())
+
+
+def con_musica(escenas):
+    for e in escenas:
+        k = e["flags"][ID]["clave"]
+        m = MUSICA_ESCENA.get(k, k)
+        if (ASSETS / "audio" / "music" / f"{m}.ogg").exists():
+            e["playlist"], e["playlistSound"] = fid("lista:music"), fid(f"sonido:music/{m}")
+        if k in AMBIENTE_ESCENA:  # lo arranca mr-accion-mutante.mjs al activar la escena (lista «Ambientes»)
+            e["flags"][ID]["ambiente"] = f"ambient-{AMBIENTE_ESCENA[k]}"
+    return escenas
+
+
+def paquete_direccion(escenas):
+    """content/direccion-es.json para MR- Dirección. Las referencias van por la marca flags[ID].clave de cada documento."""
+    ref = lambda k: {"flag": [ID, "clave", k]}
+    banda = cargar_banda()
+    assert all(f"sfx/{e}" in banda for v in EFECTOS_ESCENA.values() for e in v + GLOBALES), "efecto de escena desconocido"
+    cue = lambda e: {"label": banda[f"sfx/{e}"]["nombre"], "icon": ICONO_SFX[e], "sound": ref(f"sfx-{e}")}
+    dir_esc = []
+    for i, e in enumerate(escenas):
+        k = e["flags"][ID]["clave"]
+        nota = e["notes"][0] if e["notes"] else None
+        dir_esc.append({"ref": ref(k), "order": i, "name": e["name"],
+                        "reading": {"uuid": f"JournalEntry.{nota['entryId']}.JournalEntryPage.{nota['pageId']}"} if nota and nota["pageId"] else None,
+                        "music": ref(f"music-{MUSICA_ESCENA.get(k, k)}") if e["playlistSound"] else None, "motifs": None,
+                        "cues": [cue(x) for x in EFECTOS_ESCENA.get(k, [])], "ambient": None,
+                        "figures": [], "handouts": [], "notes": "", "thumb": e["thumb"] or e["background"]["src"],
+                        "stage": {"eye": 0.5, "anchors": [[0.2, 0.9], [0.35, 0.92], [0.5, 0.93], [0.65, 0.92], [0.8, 0.9]]}})
+    pack = {"schema": 1, "id": ID, "title": "MR- Acción Mutante", "version": VERSION, "author": "Manu Romera", "license": "CC BY-NC-SA 4.0",
+            "settings": {"fade": 3, "motifs": [{"id": m, "label": banda[f"moods/{m}"]["nombre"], "icon": ic, "music": ref(f"moods-{m}")} for m, ic in MOTIVOS],
+                         "effects": [{"id": e, "label": banda[f"sfx/{e}"]["nombre"], "icon": ICONO_SFX[e], "sound": ref(f"sfx-{e}")} for e in GLOBALES],
+                         "markers": {"milestones": [{"id": h, "label": l} for h, l in HITOS], "clocks": []}},
+            "scenes": dir_esc}
+    (RAIZ / "content").mkdir(exist_ok=True)
+    (RAIZ / "content" / "direccion-es.json").write_text(json.dumps(pack, ensure_ascii=False, indent=1))
+    print(f"  content/direccion-es.json: {len(dir_esc)} escenas, {sum(len(s['cues']) for s in dir_esc)} efectos de escena")
+
+
 # ───────────── CONSTANTES PARA EL CÓDIGO ─────────────
 MOVIDAS_P = {  # P por defecto o regla de P que da el libro para cada movida
     "Oposición o competición": "P7 por defecto (o la P del penejota rival)", "Saber o recordar": "P7 conocido · P5 difícil · P3 casi secreto",
@@ -735,11 +828,14 @@ def main():
     for v, d in zip(veh, ve): v["_clave"] = d["flags"][ID]["clave"]
     Cjr, jr = construir_diarios(pen, veh)
     Ces, es = construir_escenas(jr)
+    es = con_musica(es)
+    pl = construir_banda()
     ta = construir_tablas()
     ma = construir_macros()
     guardar("equipo-y-arsenal", con_carpetas(Ceq, eq)); guardar("taras-y-flipadas", con_carpetas(Cra, ra))
     guardar("pejotas", con_carpetas(Cpj, pj)); guardar("penejotas", con_carpetas(Cpn, pn)); guardar("vehiculos-y-naves", con_carpetas(Cve, ve))
     guardar("manual", con_carpetas(Cjr, jr)); guardar("escenas", con_carpetas(Ces, es)); guardar("tablas", ta); guardar("macros", ma)
+    guardar("banda-sonora", pl)
     # Documento Adventure con todo, para la importación de un clic
     cA = [None, carpeta("adv-pnj", "Penejotas", "Actor", "#4a4a4a", 2),
           carpeta("adv-veh", "Vehículos y naves", "Actor", "#8a6d1c", 3), carpeta("adv-eq", "Equipo", "Item", "#6d6a5f", 1),
@@ -751,10 +847,11 @@ def main():
         return [{**d, "folder": d.get("folder") or fid(f"folder:{padre}")} for d in docs]
     folders = cA[1:] + reparent(Cpn, "adv-pnj") + reparent(Cve, "adv-veh") + reparent(Ceq, "adv-eq") + reparent(Cra, "adv-ra") + Cjr + Ces + Cpj
     adv = {"_id": fid("adventure:todo"), "name": "MR- Acción Mutante · Todo el contenido", "img": ruta("escenas/portada.webp", "iconos/emblema-am.webp"),
-           "caption": "Manual, pregenerados, penejotas, equipo, escenas y las tres aventuras", "description": "<p>Importa todo el contenido del sistema al mundo, ordenado en carpetas.</p>",
+           "caption": "Manual, pregenerados, penejotas, equipo, escenas, banda sonora y las tres aventuras", "description": "<p>Importa todo el contenido del sistema al mundo, ordenado en carpetas.</p>",
            "actors": pj + pn + ve, "items": eq + ra, "journal": jr, "scenes": es, "tables": en(ta, "adv-ta"), "macros": en(ma, "adv-ma"),
-           "playlists": [], "cards": [], "combats": [], "folders": folders, "sort": 0, "flags": flags("todo"), "_stats": stats()}
+           "playlists": pl, "cards": [], "combats": [], "folders": folders, "sort": 0, "flags": flags("todo"), "_stats": stats()}
     guardar("aventuras", [adv])
+    paquete_direccion(es)
     libro_mjs()
 
 

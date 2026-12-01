@@ -1,0 +1,539 @@
+{
+ "music/portada": {
+  "nombre": "Acción Mutante",
+  "obra": "«Get Your Kicks on Future 86» (Superstorm)",
+  "autor": "Blue Wave Theory",
+  "licencia": "CC BY-NC-SA 3.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+  "fuente": "https://archive.org/details/jamendo-146380"
+ },
+ "music/neobilbao": {
+  "nombre": "Neobilbao bajo el zirimiri",
+  "obra": "«Road Hazard» (Blue Wave Theory)",
+  "autor": "Blue Wave Theory",
+  "licencia": "CC BY-NC-SA 3.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+  "fuente": "https://archive.org/details/jamendo-145367"
+ },
+ "music/bar-patxi": {
+  "nombre": "El bar de Patxi",
+  "obra": "«Jazz Hole» (Blue Wave Theory)",
+  "autor": "Blue Wave Theory",
+  "licencia": "CC BY-NC-SA 3.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+  "fuente": "https://archive.org/details/jamendo-145367"
+ },
+ "music/trapis": {
+  "nombre": "Los Trapis de Vista Alegre",
+  "obra": "«22 Hornet» (Superstorm)",
+  "autor": "Blue Wave Theory",
+  "licencia": "CC BY-NC-SA 3.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+  "fuente": "https://archive.org/details/jamendo-146380"
+ },
+ "music/tuneles-metro": {
+  "nombre": "Los túneles del metro",
+  "obra": "«Illway» (Castro)",
+  "autor": "Blue Dot Sessions",
+  "licencia": "CC BY 3.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "fuente": "https://archive.org/details/jamendo-160770"
+ },
+ "music/mansion-orujo": {
+  "nombre": "La mansión Orujo",
+  "obra": "«Villa» (Castro)",
+  "autor": "Blue Dot Sessions",
+  "licencia": "CC BY 3.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "fuente": "https://archive.org/details/jamendo-160770"
+ },
+ "music/camara-acorazada": {
+  "nombre": "La cámara acorazada",
+  "obra": "«Nervous Whisp» (Cloud Cover)",
+  "autor": "Blue Dot Sessions",
+  "licencia": "CC BY 3.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "fuente": "https://archive.org/details/jamendo-160773"
+ },
+ "music/chatarreria-sestao": {
+  "nombre": "La chatarrería de Sestao",
+  "obra": "«Hayburner» (Superstorm)",
+  "autor": "Blue Wave Theory",
+  "licencia": "CC BY-NC-SA 3.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+  "fuente": "https://archive.org/details/jamendo-146380"
+ },
+ "music/carguero": {
+  "nombre": "Viajar por el Espacio",
+  "obra": "«Every Sunset is Different» (Superstorm)",
+  "autor": "Blue Wave Theory",
+  "licencia": "CC BY-NC-SA 3.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+  "fuente": "https://archive.org/details/jamendo-146380"
+ },
+ "music/axturias": {
+  "nombre": "Axturias",
+  "obra": "«Lava Spout» (Superstorm)",
+  "autor": "Blue Wave Theory",
+  "licencia": "CC BY-NC-SA 3.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+  "fuente": "https://archive.org/details/jamendo-146380"
+ },
+ "music/zigurat": {
+  "nombre": "El zigurat",
+  "obra": "«Labyrinth» (Blue Wave Theory)",
+  "autor": "Blue Wave Theory",
+  "licencia": "CC BY-NC-SA 3.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+  "fuente": "https://archive.org/details/jamendo-145367"
+ },
+ "music/templo-gran-gato": {
+  "nombre": "El templo del Gran Gato",
+  "obra": "«Xandre» (Castro)",
+  "autor": "Blue Dot Sessions",
+  "licencia": "CC BY 3.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "fuente": "https://archive.org/details/jamendo-160770"
+ },
+ "moods/tension": {
+  "nombre": "Tensión",
+  "obra": "«Denzel Sprak» (Cloud Cover)",
+  "autor": "Blue Dot Sessions",
+  "licencia": "CC BY 3.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "fuente": "https://archive.org/details/jamendo-160773"
+ },
+ "moods/sigilo": {
+  "nombre": "Sigilo",
+  "obra": "«An Opus in Bb» (Blue Nocturnal)",
+  "autor": "Blue Dot Sessions",
+  "licencia": "CC BY 3.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "fuente": "https://archive.org/details/jamendo-160717"
+ },
+ "moods/mamporros": {
+  "nombre": "Mamporros",
+  "obra": "«900 Turbo» (Superstorm)",
+  "autor": "Blue Wave Theory",
+  "licencia": "CC BY-NC-SA 3.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+  "fuente": "https://archive.org/details/jamendo-146380"
+ },
+ "moods/persecucion": {
+  "nombre": "Persecución",
+  "obra": "«Skyhawk Beach» (Blue Wave Theory)",
+  "autor": "Blue Wave Theory",
+  "licencia": "CC BY-NC-SA 3.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+  "fuente": "https://archive.org/details/jamendo-145367"
+ },
+ "moods/triunfo": {
+  "nombre": "Triunfo",
+  "obra": "«Frisbeat» (Superstorm)",
+  "autor": "Blue Wave Theory",
+  "licencia": "CC BY-NC-SA 3.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+  "fuente": "https://archive.org/details/jamendo-146380"
+ },
+ "moods/derrota": {
+  "nombre": "Derrota",
+  "obra": "«A Minor Etude» (Blue Nocturnal)",
+  "autor": "Blue Dot Sessions",
+  "licencia": "CC BY 3.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "fuente": "https://archive.org/details/jamendo-160717"
+ },
+ "moods/calma": {
+  "nombre": "Calma",
+  "obra": "«Smooth Stone» (Caruthersville)",
+  "autor": "Blue Dot Sessions",
+  "licencia": "CC BY 3.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "fuente": "https://archive.org/details/jamendo-160718"
+ },
+ "moods/misterio": {
+  "nombre": "Misterio",
+  "obra": "«Chain Link» (Caruthersville)",
+  "autor": "Blue Dot Sessions",
+  "licencia": "CC BY 3.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "fuente": "https://archive.org/details/jamendo-160718"
+ },
+ "ambient/lluvia": {
+  "nombre": "Zirimiri en la calle",
+  "licencia": "CC0",
+  "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "fuentes": [
+   {
+    "obra": "Rain City Street Cars Masted 200605_0000_01.wav",
+    "autor": "szegvari",
+    "url": "https://freesound.org/s/521245/"
+   }
+  ]
+ },
+ "ambient/bar": {
+  "nombre": "Bar de barrio",
+  "licencia": "CC0",
+  "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "fuentes": [
+   {
+    "obra": "Ambience_Bar_No_Music.wav",
+    "autor": "Dokuta_Gerovv",
+    "url": "https://freesound.org/s/661686/"
+   }
+  ]
+ },
+ "ambient/tunel": {
+  "nombre": "Túnel con goteras",
+  "licencia": "CC0",
+  "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "fuentes": [
+   {
+    "obra": "dripping_water_in_tunnel_train_passing",
+    "autor": "nammedit",
+    "url": "https://freesound.org/s/731162/"
+   }
+  ]
+ },
+ "ambient/fiesta": {
+  "nombre": "Fiesta de ricos",
+  "licencia": "CC0",
+  "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "fuentes": [
+   {
+    "obra": "Party background chatter real 1.wav",
+    "autor": "dbspin",
+    "url": "https://freesound.org/s/396684/"
+   }
+  ]
+ },
+ "ambient/industria": {
+  "nombre": "Chatarrería industrial",
+  "licencia": "CC0",
+  "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "fuentes": [
+   {
+    "obra": "noisy industrial factory ambience2 with releases.flac",
+    "autor": "kyles",
+    "url": "https://freesound.org/s/455816/"
+   }
+  ]
+ },
+ "ambient/nave": {
+  "nombre": "Bodega del carguero",
+  "licencia": "CC0",
+  "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "fuentes": [
+   {
+    "obra": "factory ambience industrial pump room hum with PA announcement heavy echo and pump turn on start.flac",
+    "autor": "kyles",
+    "url": "https://freesound.org/s/637521/"
+   }
+  ]
+ },
+ "ambient/desierto": {
+  "nombre": "Viento del desierto",
+  "licencia": "CC0",
+  "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "fuentes": [
+   {
+    "obra": "Desert wind stereo",
+    "autor": "KasDonatov",
+    "url": "https://freesound.org/s/402710/"
+   }
+  ]
+ },
+ "ambient/tambores": {
+  "nombre": "Tambores del ritual",
+  "licencia": "CC0",
+  "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "fuentes": [
+   {
+    "obra": "African tribal drums, beat 1",
+    "autor": "peridactyloptrix",
+    "url": "https://freesound.org/s/198491/"
+   }
+  ]
+ },
+ "sfx/disparo": {
+  "nombre": "Disparo",
+  "licencia": "CC0",
+  "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "fuentes": [
+   {
+    "obra": "Pocket Pistol gunshot 2 (Outside of room)",
+    "autor": "mahecic",
+    "url": "https://freesound.org/s/803497/"
+   }
+  ]
+ },
+ "sfx/punetazo": {
+  "nombre": "Mamporro",
+  "licencia": "CC0",
+  "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "fuentes": [
+   {
+    "obra": "Face/Body Being Punched",
+    "autor": "elynch0901",
+    "url": "https://freesound.org/s/464492/"
+   }
+  ]
+ },
+ "sfx/sirena": {
+  "nombre": "Sirena de la poli",
+  "licencia": "CC0",
+  "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "fuentes": [
+   {
+    "obra": "Police Siren",
+    "autor": "TitanKaempfer",
+    "url": "https://freesound.org/s/746302/"
+   }
+  ]
+ },
+ "sfx/trueno": {
+  "nombre": "Trueno",
+  "licencia": "CC0",
+  "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "fuentes": [
+   {
+    "obra": "230724 Thunder, close crack light rain, mixpreroof, Toronto 5pm",
+    "autor": "TRP",
+    "url": "https://freesound.org/s/717909/"
+   }
+  ]
+ },
+ "sfx/tragaperras": {
+  "nombre": "Tragaperras",
+  "licencia": "CC0",
+  "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "fuentes": [
+   {
+    "obra": "Slot machine in a small casino (Chile)",
+    "autor": "felix.blume",
+    "url": "https://freesound.org/s/499767/"
+   }
+  ]
+ },
+ "sfx/botella": {
+  "nombre": "Botellazo",
+  "licencia": "CC0",
+  "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "fuentes": [
+   {
+    "obra": "Breaking a glass bottle",
+    "autor": "dasebr",
+    "url": "https://freesound.org/s/212698/"
+   }
+  ]
+ },
+ "sfx/brindis": {
+  "nombre": "Brindis",
+  "licencia": "CC0",
+  "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "fuentes": [
+   {
+    "obra": "Glass Ding / Toast with champagne glasses",
+    "autor": "Breviceps",
+    "url": "https://freesound.org/s/458408/"
+   }
+  ]
+ },
+ "sfx/motosierra": {
+  "nombre": "Motosierra",
+  "licencia": "CC0",
+  "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "fuentes": [
+   {
+    "obra": "chainsaw start and saw nearby.flac",
+    "autor": "kyles",
+    "url": "https://freesound.org/s/453260/"
+   }
+  ]
+ },
+ "sfx/moto": {
+  "nombre": "Moto que pasa",
+  "licencia": "CC0",
+  "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "fuentes": [
+   {
+    "obra": "motorcycle real pass by slow Saravena, Colombia 2016.flac",
+    "autor": "kyles",
+    "url": "https://freesound.org/s/405020/"
+   }
+  ]
+ },
+ "sfx/coche": {
+  "nombre": "Buga a toda leche",
+  "licencia": "CC0",
+  "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "fuentes": [
+   {
+    "obra": "motorcycle drag racer muscle car dune buggy pass by medium speed bumpy ground nice.flac",
+    "autor": "kyles",
+    "url": "https://freesound.org/s/637719/"
+   }
+  ]
+ },
+ "sfx/metro": {
+  "nombre": "Pasa el metro",
+  "licencia": "CC0",
+  "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "fuentes": [
+   {
+    "obra": "subway train passing (seamless)",
+    "autor": "msx2plus",
+    "url": "https://freesound.org/s/678348/"
+   }
+  ]
+ },
+ "sfx/ratas": {
+  "nombre": "Ratas",
+  "licencia": "CC0",
+  "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "fuentes": [
+   {
+    "obra": "Mice Sqeak.wav",
+    "autor": "adamamazing",
+    "url": "https://freesound.org/s/557703/"
+   }
+  ]
+ },
+ "sfx/alarma": {
+  "nombre": "Alarma antirrobo",
+  "licencia": "CC0",
+  "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "fuentes": [
+   {
+    "obra": "burglar alarm siren long alert warning sound 3",
+    "autor": "vyclops",
+    "url": "https://freesound.org/s/717414/"
+   }
+  ]
+ },
+ "sfx/perros": {
+  "nombre": "Perros guardianes",
+  "licencia": "CC0",
+  "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "fuentes": [
+   {
+    "obra": "Backyard dogs barking",
+    "autor": "SoundsLikeYukon",
+    "url": "https://freesound.org/s/820321/"
+   }
+  ]
+ },
+ "sfx/acorazada": {
+  "nombre": "Puerta acorazada",
+  "licencia": "CC0",
+  "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "fuentes": [
+   {
+    "obra": "vault",
+    "autor": "lezaarth",
+    "url": "https://freesound.org/s/445100/"
+   }
+  ]
+ },
+ "sfx/soldadura": {
+  "nombre": "Soplete",
+  "licencia": "CC0",
+  "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "fuentes": [
+   {
+    "obra": "Welding_3_continious.wav",
+    "autor": "ivolipa",
+    "url": "https://freesound.org/s/385995/"
+   }
+  ]
+ },
+ "sfx/chatarra": {
+  "nombre": "Montón de chatarra",
+  "licencia": "CC0",
+  "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "fuentes": [
+   {
+    "obra": "Scrap metal dropping / crashing",
+    "autor": "SamsterBirdies",
+    "url": "https://freesound.org/s/587443/"
+   }
+  ]
+ },
+ "sfx/despegue": {
+  "nombre": "Despegue",
+  "licencia": "CC0",
+  "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "fuentes": [
+   {
+    "obra": "NASA Artemis II Moon Rocket Launch",
+    "autor": "qubodup",
+    "url": "https://freesound.org/s/849949/"
+   }
+  ]
+ },
+ "sfx/bocina": {
+  "nombre": "Bocina del carguero",
+  "licencia": "CC0",
+  "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "fuentes": [
+   {
+    "obra": "Cruise ship fog horn",
+    "autor": "Lord_Tarkus",
+    "url": "https://freesound.org/s/777497/"
+   }
+  ]
+ },
+ "sfx/explosion": {
+  "nombre": "Explosión",
+  "licencia": "CC0",
+  "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "fuentes": [
+   {
+    "obra": "Grenade Open Field High Quality 2",
+    "autor": "modusmogulus",
+    "url": "https://freesound.org/s/752629/"
+   }
+  ]
+ },
+ "sfx/derrumbe": {
+  "nombre": "Derrumbe",
+  "licencia": "CC0",
+  "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "fuentes": [
+   {
+    "obra": "building collapse / demolition",
+    "autor": "greyfeather",
+    "url": "https://freesound.org/s/712918/"
+   },
+   {
+    "obra": "Scrap metal dropping / crashing",
+    "autor": "SamsterBirdies",
+    "url": "https://freesound.org/s/587443/"
+   }
+  ]
+ },
+ "sfx/rugido": {
+  "nombre": "Rugido del Gran Gato",
+  "licencia": "CC0",
+  "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "fuentes": [
+   {
+    "obra": "Big Lion Roar",
+    "autor": "_justMonke_",
+    "url": "https://freesound.org/s/611721/"
+   }
+  ]
+ },
+ "sfx/bufido": {
+  "nombre": "Bufido",
+  "licencia": "CC0",
+  "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "fuentes": [
+   {
+    "obra": "Cat Growl into Hiss.aif",
+    "autor": "Wrenasmir",
+    "url": "https://freesound.org/s/455495/"
+   }
+  ]
+ }
+}

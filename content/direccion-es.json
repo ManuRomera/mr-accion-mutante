@@ -1,0 +1,1486 @@
+{
+ "schema": 1,
+ "id": "mr-accion-mutante",
+ "title": "MR- Acción Mutante",
+ "version": "2.1.0",
+ "author": "Manu Romera",
+ "license": "CC BY-NC-SA 4.0",
+ "settings": {
+  "fade": 3,
+  "motifs": [
+   {
+    "id": "tension",
+    "label": "Tensión",
+    "icon": "hourglass-half",
+    "music": {
+     "flag": [
+      "mr-accion-mutante",
+      "clave",
+      "moods-tension"
+     ]
+    }
+   },
+   {
+    "id": "sigilo",
+    "label": "Sigilo",
+    "icon": "user-ninja",
+    "music": {
+     "flag": [
+      "mr-accion-mutante",
+      "clave",
+      "moods-sigilo"
+     ]
+    }
+   },
+   {
+    "id": "mamporros",
+    "label": "Mamporros",
+    "icon": "hand-fist",
+    "music": {
+     "flag": [
+      "mr-accion-mutante",
+      "clave",
+      "moods-mamporros"
+     ]
+    }
+   },
+   {
+    "id": "persecucion",
+    "label": "Persecución",
+    "icon": "car-burst",
+    "music": {
+     "flag": [
+      "mr-accion-mutante",
+      "clave",
+      "moods-persecucion"
+     ]
+    }
+   },
+   {
+    "id": "misterio",
+    "label": "Misterio",
+    "icon": "user-secret",
+    "music": {
+     "flag": [
+      "mr-accion-mutante",
+      "clave",
+      "moods-misterio"
+     ]
+    }
+   },
+   {
+    "id": "calma",
+    "label": "Calma",
+    "icon": "mug-hot",
+    "music": {
+     "flag": [
+      "mr-accion-mutante",
+      "clave",
+      "moods-calma"
+     ]
+    }
+   },
+   {
+    "id": "triunfo",
+    "label": "Triunfo",
+    "icon": "trophy",
+    "music": {
+     "flag": [
+      "mr-accion-mutante",
+      "clave",
+      "moods-triunfo"
+     ]
+    }
+   },
+   {
+    "id": "derrota",
+    "label": "Derrota",
+    "icon": "skull",
+    "music": {
+     "flag": [
+      "mr-accion-mutante",
+      "clave",
+      "moods-derrota"
+     ]
+    }
+   }
+  ],
+  "effects": [
+   {
+    "id": "disparo",
+    "label": "Disparo",
+    "icon": "gun",
+    "sound": {
+     "flag": [
+      "mr-accion-mutante",
+      "clave",
+      "sfx-disparo"
+     ]
+    }
+   },
+   {
+    "id": "punetazo",
+    "label": "Mamporro",
+    "icon": "hand-fist",
+    "sound": {
+     "flag": [
+      "mr-accion-mutante",
+      "clave",
+      "sfx-punetazo"
+     ]
+    }
+   }
+  ],
+  "markers": {
+   "milestones": [
+    {
+     "id": "planos",
+     "label": "Zirimiri · Los planos de la mansión"
+    },
+    {
+     "id": "mansion",
+     "label": "Poni · Dentro de la mansión Orujo"
+    },
+    {
+     "id": "camara",
+     "label": "Poni · La cámara acorazada, abierta"
+    },
+    {
+     "id": "despegue",
+     "label": "Mariana · Rumbo a Axturias"
+    },
+    {
+     "id": "ritual",
+     "label": "Mariana · El ritual del Gran Gato"
+    }
+   ],
+   "clocks": []
+  }
+ },
+ "scenes": [
+  {
+   "ref": {
+    "flag": [
+     "mr-accion-mutante",
+     "clave",
+     "portada"
+    ]
+   },
+   "order": 0,
+   "name": "Acción Mutante",
+   "reading": null,
+   "music": {
+    "flag": [
+     "mr-accion-mutante",
+     "clave",
+     "music-portada"
+    ]
+   },
+   "motifs": null,
+   "cues": [],
+   "ambient": null,
+   "figures": [],
+   "handouts": [],
+   "notes": "",
+   "thumb": "systems/mr-accion-mutante/assets/escenas/thumbs/portada.webp",
+   "stage": {
+    "eye": 0.5,
+    "anchors": [
+     [
+      0.2,
+      0.9
+     ],
+     [
+      0.35,
+      0.92
+     ],
+     [
+      0.5,
+      0.93
+     ],
+     [
+      0.65,
+      0.92
+     ],
+     [
+      0.8,
+      0.9
+     ]
+    ]
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-accion-mutante",
+     "clave",
+     "neobilbao"
+    ]
+   },
+   "order": 1,
+   "name": "Neobilbao bajo el zirimiri",
+   "reading": {
+    "uuid": "JournalEntry.bVvCFV0bj4GLdFrQ.JournalEntryPage.6QJ8YTXwU3FYmIAE"
+   },
+   "music": {
+    "flag": [
+     "mr-accion-mutante",
+     "clave",
+     "music-neobilbao"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Sirena de la poli",
+     "icon": "tower-broadcast",
+     "sound": {
+      "flag": [
+       "mr-accion-mutante",
+       "clave",
+       "sfx-sirena"
+      ]
+     }
+    },
+    {
+     "label": "Moto que pasa",
+     "icon": "motorcycle",
+     "sound": {
+      "flag": [
+       "mr-accion-mutante",
+       "clave",
+       "sfx-moto"
+      ]
+     }
+    },
+    {
+     "label": "Perros guardianes",
+     "icon": "dog",
+     "sound": {
+      "flag": [
+       "mr-accion-mutante",
+       "clave",
+       "sfx-perros"
+      ]
+     }
+    },
+    {
+     "label": "Trueno",
+     "icon": "cloud-bolt",
+     "sound": {
+      "flag": [
+       "mr-accion-mutante",
+       "clave",
+       "sfx-trueno"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [],
+   "handouts": [],
+   "notes": "",
+   "thumb": "systems/mr-accion-mutante/assets/escenas/thumbs/neobilbao.webp",
+   "stage": {
+    "eye": 0.5,
+    "anchors": [
+     [
+      0.2,
+      0.9
+     ],
+     [
+      0.35,
+      0.92
+     ],
+     [
+      0.5,
+      0.93
+     ],
+     [
+      0.65,
+      0.92
+     ],
+     [
+      0.8,
+      0.9
+     ]
+    ]
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-accion-mutante",
+     "clave",
+     "bar-patxi"
+    ]
+   },
+   "order": 2,
+   "name": "El bar de Patxi",
+   "reading": {
+    "uuid": "JournalEntry.bVvCFV0bj4GLdFrQ.JournalEntryPage.VT66uPsNlqsSIICU"
+   },
+   "music": {
+    "flag": [
+     "mr-accion-mutante",
+     "clave",
+     "music-bar-patxi"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Botellazo",
+     "icon": "wine-bottle",
+     "sound": {
+      "flag": [
+       "mr-accion-mutante",
+       "clave",
+       "sfx-botella"
+      ]
+     }
+    },
+    {
+     "label": "Brindis",
+     "icon": "champagne-glasses",
+     "sound": {
+      "flag": [
+       "mr-accion-mutante",
+       "clave",
+       "sfx-brindis"
+      ]
+     }
+    },
+    {
+     "label": "Tragaperras",
+     "icon": "coins",
+     "sound": {
+      "flag": [
+       "mr-accion-mutante",
+       "clave",
+       "sfx-tragaperras"
+      ]
+     }
+    },
+    {
+     "label": "Sirena de la poli",
+     "icon": "tower-broadcast",
+     "sound": {
+      "flag": [
+       "mr-accion-mutante",
+       "clave",
+       "sfx-sirena"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [],
+   "handouts": [],
+   "notes": "",
+   "thumb": "systems/mr-accion-mutante/assets/escenas/thumbs/bar-patxi.webp",
+   "stage": {
+    "eye": 0.5,
+    "anchors": [
+     [
+      0.2,
+      0.9
+     ],
+     [
+      0.35,
+      0.92
+     ],
+     [
+      0.5,
+      0.93
+     ],
+     [
+      0.65,
+      0.92
+     ],
+     [
+      0.8,
+      0.9
+     ]
+    ]
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-accion-mutante",
+     "clave",
+     "trapis"
+    ]
+   },
+   "order": 3,
+   "name": "Los Trapis de Vista Alegre",
+   "reading": {
+    "uuid": "JournalEntry.bVvCFV0bj4GLdFrQ.JournalEntryPage.ZgonV3V9DwugDVev"
+   },
+   "music": {
+    "flag": [
+     "mr-accion-mutante",
+     "clave",
+     "music-trapis"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Moto que pasa",
+     "icon": "motorcycle",
+     "sound": {
+      "flag": [
+       "mr-accion-mutante",
+       "clave",
+       "sfx-moto"
+      ]
+     }
+    },
+    {
+     "label": "Buga a toda leche",
+     "icon": "car-side",
+     "sound": {
+      "flag": [
+       "mr-accion-mutante",
+       "clave",
+       "sfx-coche"
+      ]
+     }
+    },
+    {
+     "label": "Botellazo",
+     "icon": "wine-bottle",
+     "sound": {
+      "flag": [
+       "mr-accion-mutante",
+       "clave",
+       "sfx-botella"
+      ]
+     }
+    },
+    {
+     "label": "Sirena de la poli",
+     "icon": "tower-broadcast",
+     "sound": {
+      "flag": [
+       "mr-accion-mutante",
+       "clave",
+       "sfx-sirena"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [],
+   "handouts": [],
+   "notes": "",
+   "thumb": "systems/mr-accion-mutante/assets/escenas/thumbs/trapis.webp",
+   "stage": {
+    "eye": 0.5,
+    "anchors": [
+     [
+      0.2,
+      0.9
+     ],
+     [
+      0.35,
+      0.92
+     ],
+     [
+      0.5,
+      0.93
+     ],
+     [
+      0.65,
+      0.92
+     ],
+     [
+      0.8,
+      0.9
+     ]
+    ]
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-accion-mutante",
+     "clave",
+     "tuneles-metro"
+    ]
+   },
+   "order": 4,
+   "name": "Los túneles del metro",
+   "reading": {
+    "uuid": "JournalEntry.Ya9rVeZdZagVyFUl.JournalEntryPage.s03Oym0XzI2UBdLy"
+   },
+   "music": {
+    "flag": [
+     "mr-accion-mutante",
+     "clave",
+     "music-tuneles-metro"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Pasa el metro",
+     "icon": "train-subway",
+     "sound": {
+      "flag": [
+       "mr-accion-mutante",
+       "clave",
+       "sfx-metro"
+      ]
+     }
+    },
+    {
+     "label": "Ratas",
+     "icon": "bugs",
+     "sound": {
+      "flag": [
+       "mr-accion-mutante",
+       "clave",
+       "sfx-ratas"
+      ]
+     }
+    },
+    {
+     "label": "Derrumbe",
+     "icon": "house-crack",
+     "sound": {
+      "flag": [
+       "mr-accion-mutante",
+       "clave",
+       "sfx-derrumbe"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [],
+   "handouts": [],
+   "notes": "",
+   "thumb": "systems/mr-accion-mutante/assets/escenas/thumbs/tuneles-metro.webp",
+   "stage": {
+    "eye": 0.5,
+    "anchors": [
+     [
+      0.2,
+      0.9
+     ],
+     [
+      0.35,
+      0.92
+     ],
+     [
+      0.5,
+      0.93
+     ],
+     [
+      0.65,
+      0.92
+     ],
+     [
+      0.8,
+      0.9
+     ]
+    ]
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-accion-mutante",
+     "clave",
+     "mansion-orujo"
+    ]
+   },
+   "order": 5,
+   "name": "La mansión Orujo",
+   "reading": {
+    "uuid": "JournalEntry.Ya9rVeZdZagVyFUl.JournalEntryPage.81AdWMQGdr9KhV9Q"
+   },
+   "music": {
+    "flag": [
+     "mr-accion-mutante",
+     "clave",
+     "music-mansion-orujo"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Brindis",
+     "icon": "champagne-glasses",
+     "sound": {
+      "flag": [
+       "mr-accion-mutante",
+       "clave",
+       "sfx-brindis"
+      ]
+     }
+    },
+    {
+     "label": "Perros guardianes",
+     "icon": "dog",
+     "sound": {
+      "flag": [
+       "mr-accion-mutante",
+       "clave",
+       "sfx-perros"
+      ]
+     }
+    },
+    {
+     "label": "Alarma antirrobo",
+     "icon": "bell",
+     "sound": {
+      "flag": [
+       "mr-accion-mutante",
+       "clave",
+       "sfx-alarma"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [],
+   "handouts": [],
+   "notes": "",
+   "thumb": "systems/mr-accion-mutante/assets/escenas/thumbs/mansion-orujo.webp",
+   "stage": {
+    "eye": 0.5,
+    "anchors": [
+     [
+      0.2,
+      0.9
+     ],
+     [
+      0.35,
+      0.92
+     ],
+     [
+      0.5,
+      0.93
+     ],
+     [
+      0.65,
+      0.92
+     ],
+     [
+      0.8,
+      0.9
+     ]
+    ]
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-accion-mutante",
+     "clave",
+     "camara-acorazada"
+    ]
+   },
+   "order": 6,
+   "name": "La cámara acorazada",
+   "reading": {
+    "uuid": "JournalEntry.Ya9rVeZdZagVyFUl.JournalEntryPage.Ex9Dih6aItSdxKyk"
+   },
+   "music": {
+    "flag": [
+     "mr-accion-mutante",
+     "clave",
+     "music-camara-acorazada"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Soplete",
+     "icon": "fire",
+     "sound": {
+      "flag": [
+       "mr-accion-mutante",
+       "clave",
+       "sfx-soldadura"
+      ]
+     }
+    },
+    {
+     "label": "Puerta acorazada",
+     "icon": "vault",
+     "sound": {
+      "flag": [
+       "mr-accion-mutante",
+       "clave",
+       "sfx-acorazada"
+      ]
+     }
+    },
+    {
+     "label": "Alarma antirrobo",
+     "icon": "bell",
+     "sound": {
+      "flag": [
+       "mr-accion-mutante",
+       "clave",
+       "sfx-alarma"
+      ]
+     }
+    },
+    {
+     "label": "Explosión",
+     "icon": "bomb",
+     "sound": {
+      "flag": [
+       "mr-accion-mutante",
+       "clave",
+       "sfx-explosion"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [],
+   "handouts": [],
+   "notes": "",
+   "thumb": "systems/mr-accion-mutante/assets/escenas/thumbs/camara-acorazada.webp",
+   "stage": {
+    "eye": 0.5,
+    "anchors": [
+     [
+      0.2,
+      0.9
+     ],
+     [
+      0.35,
+      0.92
+     ],
+     [
+      0.5,
+      0.93
+     ],
+     [
+      0.65,
+      0.92
+     ],
+     [
+      0.8,
+      0.9
+     ]
+    ]
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-accion-mutante",
+     "clave",
+     "chatarreria-sestao"
+    ]
+   },
+   "order": 7,
+   "name": "La chatarrería de Sestao",
+   "reading": {
+    "uuid": "JournalEntry.JAcwozYKHliWwOzq.JournalEntryPage.ix5oRsMrRMmok93i"
+   },
+   "music": {
+    "flag": [
+     "mr-accion-mutante",
+     "clave",
+     "music-chatarreria-sestao"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Montón de chatarra",
+     "icon": "dumpster",
+     "sound": {
+      "flag": [
+       "mr-accion-mutante",
+       "clave",
+       "sfx-chatarra"
+      ]
+     }
+    },
+    {
+     "label": "Soplete",
+     "icon": "fire",
+     "sound": {
+      "flag": [
+       "mr-accion-mutante",
+       "clave",
+       "sfx-soldadura"
+      ]
+     }
+    },
+    {
+     "label": "Motosierra",
+     "icon": "screwdriver-wrench",
+     "sound": {
+      "flag": [
+       "mr-accion-mutante",
+       "clave",
+       "sfx-motosierra"
+      ]
+     }
+    },
+    {
+     "label": "Perros guardianes",
+     "icon": "dog",
+     "sound": {
+      "flag": [
+       "mr-accion-mutante",
+       "clave",
+       "sfx-perros"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [],
+   "handouts": [],
+   "notes": "",
+   "thumb": "systems/mr-accion-mutante/assets/escenas/thumbs/chatarreria-sestao.webp",
+   "stage": {
+    "eye": 0.5,
+    "anchors": [
+     [
+      0.2,
+      0.9
+     ],
+     [
+      0.35,
+      0.92
+     ],
+     [
+      0.5,
+      0.93
+     ],
+     [
+      0.65,
+      0.92
+     ],
+     [
+      0.8,
+      0.9
+     ]
+    ]
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-accion-mutante",
+     "clave",
+     "carguero"
+    ]
+   },
+   "order": 8,
+   "name": "Viajar por el Espacio",
+   "reading": {
+    "uuid": "JournalEntry.JAcwozYKHliWwOzq.JournalEntryPage.oQVSYasAhUFwpQ8x"
+   },
+   "music": {
+    "flag": [
+     "mr-accion-mutante",
+     "clave",
+     "music-carguero"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Despegue",
+     "icon": "rocket",
+     "sound": {
+      "flag": [
+       "mr-accion-mutante",
+       "clave",
+       "sfx-despegue"
+      ]
+     }
+    },
+    {
+     "label": "Bocina del carguero",
+     "icon": "bullhorn",
+     "sound": {
+      "flag": [
+       "mr-accion-mutante",
+       "clave",
+       "sfx-bocina"
+      ]
+     }
+    },
+    {
+     "label": "Explosión",
+     "icon": "bomb",
+     "sound": {
+      "flag": [
+       "mr-accion-mutante",
+       "clave",
+       "sfx-explosion"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [],
+   "handouts": [],
+   "notes": "",
+   "thumb": "systems/mr-accion-mutante/assets/escenas/thumbs/carguero.webp",
+   "stage": {
+    "eye": 0.5,
+    "anchors": [
+     [
+      0.2,
+      0.9
+     ],
+     [
+      0.35,
+      0.92
+     ],
+     [
+      0.5,
+      0.93
+     ],
+     [
+      0.65,
+      0.92
+     ],
+     [
+      0.8,
+      0.9
+     ]
+    ]
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-accion-mutante",
+     "clave",
+     "axturias"
+    ]
+   },
+   "order": 9,
+   "name": "Axturias",
+   "reading": {
+    "uuid": "JournalEntry.JAcwozYKHliWwOzq.JournalEntryPage.Iniit6YAjpWiYv6e"
+   },
+   "music": {
+    "flag": [
+     "mr-accion-mutante",
+     "clave",
+     "music-axturias"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Buga a toda leche",
+     "icon": "car-side",
+     "sound": {
+      "flag": [
+       "mr-accion-mutante",
+       "clave",
+       "sfx-coche"
+      ]
+     }
+    },
+    {
+     "label": "Trueno",
+     "icon": "cloud-bolt",
+     "sound": {
+      "flag": [
+       "mr-accion-mutante",
+       "clave",
+       "sfx-trueno"
+      ]
+     }
+    },
+    {
+     "label": "Explosión",
+     "icon": "bomb",
+     "sound": {
+      "flag": [
+       "mr-accion-mutante",
+       "clave",
+       "sfx-explosion"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [],
+   "handouts": [],
+   "notes": "",
+   "thumb": "systems/mr-accion-mutante/assets/escenas/thumbs/axturias.webp",
+   "stage": {
+    "eye": 0.5,
+    "anchors": [
+     [
+      0.2,
+      0.9
+     ],
+     [
+      0.35,
+      0.92
+     ],
+     [
+      0.5,
+      0.93
+     ],
+     [
+      0.65,
+      0.92
+     ],
+     [
+      0.8,
+      0.9
+     ]
+    ]
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-accion-mutante",
+     "clave",
+     "zigurat"
+    ]
+   },
+   "order": 10,
+   "name": "El zigurat",
+   "reading": {
+    "uuid": "JournalEntry.JAcwozYKHliWwOzq.JournalEntryPage.gSeUowkgVndjfQz5"
+   },
+   "music": {
+    "flag": [
+     "mr-accion-mutante",
+     "clave",
+     "music-zigurat"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Derrumbe",
+     "icon": "house-crack",
+     "sound": {
+      "flag": [
+       "mr-accion-mutante",
+       "clave",
+       "sfx-derrumbe"
+      ]
+     }
+    },
+    {
+     "label": "Bufido",
+     "icon": "cat",
+     "sound": {
+      "flag": [
+       "mr-accion-mutante",
+       "clave",
+       "sfx-bufido"
+      ]
+     }
+    },
+    {
+     "label": "Rugido del Gran Gato",
+     "icon": "paw",
+     "sound": {
+      "flag": [
+       "mr-accion-mutante",
+       "clave",
+       "sfx-rugido"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [],
+   "handouts": [],
+   "notes": "",
+   "thumb": "systems/mr-accion-mutante/assets/escenas/thumbs/zigurat.webp",
+   "stage": {
+    "eye": 0.5,
+    "anchors": [
+     [
+      0.2,
+      0.9
+     ],
+     [
+      0.35,
+      0.92
+     ],
+     [
+      0.5,
+      0.93
+     ],
+     [
+      0.65,
+      0.92
+     ],
+     [
+      0.8,
+      0.9
+     ]
+    ]
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-accion-mutante",
+     "clave",
+     "templo-gran-gato"
+    ]
+   },
+   "order": 11,
+   "name": "El templo del Gran Gato",
+   "reading": {
+    "uuid": "JournalEntry.JAcwozYKHliWwOzq.JournalEntryPage.sJD1IH8sZSMoAJrs"
+   },
+   "music": {
+    "flag": [
+     "mr-accion-mutante",
+     "clave",
+     "music-templo-gran-gato"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Rugido del Gran Gato",
+     "icon": "paw",
+     "sound": {
+      "flag": [
+       "mr-accion-mutante",
+       "clave",
+       "sfx-rugido"
+      ]
+     }
+    },
+    {
+     "label": "Bufido",
+     "icon": "cat",
+     "sound": {
+      "flag": [
+       "mr-accion-mutante",
+       "clave",
+       "sfx-bufido"
+      ]
+     }
+    },
+    {
+     "label": "Derrumbe",
+     "icon": "house-crack",
+     "sound": {
+      "flag": [
+       "mr-accion-mutante",
+       "clave",
+       "sfx-derrumbe"
+      ]
+     }
+    },
+    {
+     "label": "Explosión",
+     "icon": "bomb",
+     "sound": {
+      "flag": [
+       "mr-accion-mutante",
+       "clave",
+       "sfx-explosion"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [],
+   "handouts": [],
+   "notes": "",
+   "thumb": "systems/mr-accion-mutante/assets/escenas/thumbs/templo-gran-gato.webp",
+   "stage": {
+    "eye": 0.5,
+    "anchors": [
+     [
+      0.2,
+      0.9
+     ],
+     [
+      0.35,
+      0.92
+     ],
+     [
+      0.5,
+      0.93
+     ],
+     [
+      0.65,
+      0.92
+     ],
+     [
+      0.8,
+      0.9
+     ]
+    ]
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-accion-mutante",
+     "clave",
+     "mapa-zigurat"
+    ]
+   },
+   "order": 12,
+   "name": "Plano del zigurat",
+   "reading": {
+    "uuid": "JournalEntry.JAcwozYKHliWwOzq.JournalEntryPage.gSeUowkgVndjfQz5"
+   },
+   "music": {
+    "flag": [
+     "mr-accion-mutante",
+     "clave",
+     "music-zigurat"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Derrumbe",
+     "icon": "house-crack",
+     "sound": {
+      "flag": [
+       "mr-accion-mutante",
+       "clave",
+       "sfx-derrumbe"
+      ]
+     }
+    },
+    {
+     "label": "Bufido",
+     "icon": "cat",
+     "sound": {
+      "flag": [
+       "mr-accion-mutante",
+       "clave",
+       "sfx-bufido"
+      ]
+     }
+    },
+    {
+     "label": "Rugido del Gran Gato",
+     "icon": "paw",
+     "sound": {
+      "flag": [
+       "mr-accion-mutante",
+       "clave",
+       "sfx-rugido"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [],
+   "handouts": [],
+   "notes": "",
+   "thumb": "systems/mr-accion-mutante/assets/mapas/thumbs/mapa-zigurat.webp",
+   "stage": {
+    "eye": 0.5,
+    "anchors": [
+     [
+      0.2,
+      0.9
+     ],
+     [
+      0.35,
+      0.92
+     ],
+     [
+      0.5,
+      0.93
+     ],
+     [
+      0.65,
+      0.92
+     ],
+     [
+      0.8,
+      0.9
+     ]
+    ]
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-accion-mutante",
+     "clave",
+     "mapa-trampa-hidraulica"
+    ]
+   },
+   "order": 13,
+   "name": "La trampa hidráulica",
+   "reading": {
+    "uuid": "JournalEntry.JAcwozYKHliWwOzq.JournalEntryPage.gSeUowkgVndjfQz5"
+   },
+   "music": {
+    "flag": [
+     "mr-accion-mutante",
+     "clave",
+     "music-zigurat"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Derrumbe",
+     "icon": "house-crack",
+     "sound": {
+      "flag": [
+       "mr-accion-mutante",
+       "clave",
+       "sfx-derrumbe"
+      ]
+     }
+    },
+    {
+     "label": "Bufido",
+     "icon": "cat",
+     "sound": {
+      "flag": [
+       "mr-accion-mutante",
+       "clave",
+       "sfx-bufido"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [],
+   "handouts": [],
+   "notes": "",
+   "thumb": "systems/mr-accion-mutante/assets/mapas/thumbs/mapa-trampa-hidraulica.webp",
+   "stage": {
+    "eye": 0.5,
+    "anchors": [
+     [
+      0.2,
+      0.9
+     ],
+     [
+      0.35,
+      0.92
+     ],
+     [
+      0.5,
+      0.93
+     ],
+     [
+      0.65,
+      0.92
+     ],
+     [
+      0.8,
+      0.9
+     ]
+    ]
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-accion-mutante",
+     "clave",
+     "mapa-sistema-lacteo"
+    ]
+   },
+   "order": 14,
+   "name": "El Sistema Lácteo",
+   "reading": {
+    "uuid": "JournalEntry.3TZzVXSISRSy2cFD.JournalEntryPage.858VpBvCjwHigVEs"
+   },
+   "music": {
+    "flag": [
+     "mr-accion-mutante",
+     "clave",
+     "music-carguero"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Despegue",
+     "icon": "rocket",
+     "sound": {
+      "flag": [
+       "mr-accion-mutante",
+       "clave",
+       "sfx-despegue"
+      ]
+     }
+    },
+    {
+     "label": "Bocina del carguero",
+     "icon": "bullhorn",
+     "sound": {
+      "flag": [
+       "mr-accion-mutante",
+       "clave",
+       "sfx-bocina"
+      ]
+     }
+    },
+    {
+     "label": "Explosión",
+     "icon": "bomb",
+     "sound": {
+      "flag": [
+       "mr-accion-mutante",
+       "clave",
+       "sfx-explosion"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [],
+   "handouts": [],
+   "notes": "",
+   "thumb": "systems/mr-accion-mutante/assets/mapas/thumbs/mapa-sistema-lacteo.webp",
+   "stage": {
+    "eye": 0.5,
+    "anchors": [
+     [
+      0.2,
+      0.9
+     ],
+     [
+      0.35,
+      0.92
+     ],
+     [
+      0.5,
+      0.93
+     ],
+     [
+      0.65,
+      0.92
+     ],
+     [
+      0.8,
+      0.9
+     ]
+    ]
+   }
+  }
+ ]
+}

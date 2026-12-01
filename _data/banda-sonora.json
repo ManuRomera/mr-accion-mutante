@@ -1,0 +1,1397 @@
+[
+ {
+  "_id": "etunrTPtq24QWzZt",
+  "name": "Acción Mutante · Música de escena",
+  "description": "Créditos en cada pista y en NOTICE.md.",
+  "mode": 0,
+  "channel": "music",
+  "sounds": [
+   {
+    "_id": "v5poaJKfdA75JE3m",
+    "name": "Acción Mutante",
+    "description": "«Get Your Kicks on Future 86» (Superstorm), de Blue Wave Theory · <a href=\"https://creativecommons.org/licenses/by-nc-sa/3.0/\">CC BY-NC-SA 3.0</a> · <a href=\"https://archive.org/details/jamendo-146380\">fuente</a>",
+    "path": "systems/mr-accion-mutante/assets/audio/music/portada.ogg",
+    "channel": "music",
+    "playing": false,
+    "pausedTime": null,
+    "repeat": true,
+    "volume": 0.5,
+    "fade": 2000,
+    "sort": 0,
+    "flags": {
+     "mr-accion-mutante": {
+      "clave": "music-portada"
+     }
+    },
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.1.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "KuN4BcNNSiKp3YNn",
+    "name": "Neobilbao bajo el zirimiri",
+    "description": "«Road Hazard» (Blue Wave Theory), de Blue Wave Theory · <a href=\"https://creativecommons.org/licenses/by-nc-sa/3.0/\">CC BY-NC-SA 3.0</a> · <a href=\"https://archive.org/details/jamendo-145367\">fuente</a>",
+    "path": "systems/mr-accion-mutante/assets/audio/music/neobilbao.ogg",
+    "channel": "music",
+    "playing": false,
+    "pausedTime": null,
+    "repeat": true,
+    "volume": 0.5,
+    "fade": 2000,
+    "sort": 1,
+    "flags": {
+     "mr-accion-mutante": {
+      "clave": "music-neobilbao"
+     }
+    },
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.1.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "664z7lCCXHckrNjA",
+    "name": "El bar de Patxi",
+    "description": "«Jazz Hole» (Blue Wave Theory), de Blue Wave Theory · <a href=\"https://creativecommons.org/licenses/by-nc-sa/3.0/\">CC BY-NC-SA 3.0</a> · <a href=\"https://archive.org/details/jamendo-145367\">fuente</a>",
+    "path": "systems/mr-accion-mutante/assets/audio/music/bar-patxi.ogg",
+    "channel": "music",
+    "playing": false,
+    "pausedTime": null,
+    "repeat": true,
+    "volume": 0.5,
+    "fade": 2000,
+    "sort": 2,
+    "flags": {
+     "mr-accion-mutante": {
+      "clave": "music-bar-patxi"
+     }
+    },
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.1.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "1dKsBQQVls8E4P4o",
+    "name": "Los Trapis de Vista Alegre",
+    "description": "«22 Hornet» (Superstorm), de Blue Wave Theory · <a href=\"https://creativecommons.org/licenses/by-nc-sa/3.0/\">CC BY-NC-SA 3.0</a> · <a href=\"https://archive.org/details/jamendo-146380\">fuente</a>",
+    "path": "systems/mr-accion-mutante/assets/audio/music/trapis.ogg",
+    "channel": "music",
+    "playing": false,
+    "pausedTime": null,
+    "repeat": true,
+    "volume": 0.5,
+    "fade": 2000,
+    "sort": 3,
+    "flags": {
+     "mr-accion-mutante": {
+      "clave": "music-trapis"
+     }
+    },
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.1.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "PMGpH53h3YZXTGid",
+    "name": "Los túneles del metro",
+    "description": "«Illway» (Castro), de Blue Dot Sessions · <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a> · <a href=\"https://archive.org/details/jamendo-160770\">fuente</a>",
+    "path": "systems/mr-accion-mutante/assets/audio/music/tuneles-metro.ogg",
+    "channel": "music",
+    "playing": false,
+    "pausedTime": null,
+    "repeat": true,
+    "volume": 0.5,
+    "fade": 2000,
+    "sort": 4,
+    "flags": {
+     "mr-accion-mutante": {
+      "clave": "music-tuneles-metro"
+     }
+    },
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.1.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "Od7QnXskqRosS8kl",
+    "name": "La mansión Orujo",
+    "description": "«Villa» (Castro), de Blue Dot Sessions · <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a> · <a href=\"https://archive.org/details/jamendo-160770\">fuente</a>",
+    "path": "systems/mr-accion-mutante/assets/audio/music/mansion-orujo.ogg",
+    "channel": "music",
+    "playing": false,
+    "pausedTime": null,
+    "repeat": true,
+    "volume": 0.5,
+    "fade": 2000,
+    "sort": 5,
+    "flags": {
+     "mr-accion-mutante": {
+      "clave": "music-mansion-orujo"
+     }
+    },
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.1.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "nGZBAWM7vCs5CBqK",
+    "name": "La cámara acorazada",
+    "description": "«Nervous Whisp» (Cloud Cover), de Blue Dot Sessions · <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a> · <a href=\"https://archive.org/details/jamendo-160773\">fuente</a>",
+    "path": "systems/mr-accion-mutante/assets/audio/music/camara-acorazada.ogg",
+    "channel": "music",
+    "playing": false,
+    "pausedTime": null,
+    "repeat": true,
+    "volume": 0.5,
+    "fade": 2000,
+    "sort": 6,
+    "flags": {
+     "mr-accion-mutante": {
+      "clave": "music-camara-acorazada"
+     }
+    },
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.1.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "43667h63s7IoRFRt",
+    "name": "La chatarrería de Sestao",
+    "description": "«Hayburner» (Superstorm), de Blue Wave Theory · <a href=\"https://creativecommons.org/licenses/by-nc-sa/3.0/\">CC BY-NC-SA 3.0</a> · <a href=\"https://archive.org/details/jamendo-146380\">fuente</a>",
+    "path": "systems/mr-accion-mutante/assets/audio/music/chatarreria-sestao.ogg",
+    "channel": "music",
+    "playing": false,
+    "pausedTime": null,
+    "repeat": true,
+    "volume": 0.5,
+    "fade": 2000,
+    "sort": 7,
+    "flags": {
+     "mr-accion-mutante": {
+      "clave": "music-chatarreria-sestao"
+     }
+    },
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.1.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "8AMmQB3AITvzQDh8",
+    "name": "Viajar por el Espacio",
+    "description": "«Every Sunset is Different» (Superstorm), de Blue Wave Theory · <a href=\"https://creativecommons.org/licenses/by-nc-sa/3.0/\">CC BY-NC-SA 3.0</a> · <a href=\"https://archive.org/details/jamendo-146380\">fuente</a>",
+    "path": "systems/mr-accion-mutante/assets/audio/music/carguero.ogg",
+    "channel": "music",
+    "playing": false,
+    "pausedTime": null,
+    "repeat": true,
+    "volume": 0.5,
+    "fade": 2000,
+    "sort": 8,
+    "flags": {
+     "mr-accion-mutante": {
+      "clave": "music-carguero"
+     }
+    },
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.1.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "V8cWHrkxjSaVerZs",
+    "name": "Axturias",
+    "description": "«Lava Spout» (Superstorm), de Blue Wave Theory · <a href=\"https://creativecommons.org/licenses/by-nc-sa/3.0/\">CC BY-NC-SA 3.0</a> · <a href=\"https://archive.org/details/jamendo-146380\">fuente</a>",
+    "path": "systems/mr-accion-mutante/assets/audio/music/axturias.ogg",
+    "channel": "music",
+    "playing": false,
+    "pausedTime": null,
+    "repeat": true,
+    "volume": 0.5,
+    "fade": 2000,
+    "sort": 9,
+    "flags": {
+     "mr-accion-mutante": {
+      "clave": "music-axturias"
+     }
+    },
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.1.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "SYXbIQ4cnOcztYMl",
+    "name": "El zigurat",
+    "description": "«Labyrinth» (Blue Wave Theory), de Blue Wave Theory · <a href=\"https://creativecommons.org/licenses/by-nc-sa/3.0/\">CC BY-NC-SA 3.0</a> · <a href=\"https://archive.org/details/jamendo-145367\">fuente</a>",
+    "path": "systems/mr-accion-mutante/assets/audio/music/zigurat.ogg",
+    "channel": "music",
+    "playing": false,
+    "pausedTime": null,
+    "repeat": true,
+    "volume": 0.5,
+    "fade": 2000,
+    "sort": 10,
+    "flags": {
+     "mr-accion-mutante": {
+      "clave": "music-zigurat"
+     }
+    },
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.1.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "8UcnnWxZJ8trOROT",
+    "name": "El templo del Gran Gato",
+    "description": "«Xandre» (Castro), de Blue Dot Sessions · <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a> · <a href=\"https://archive.org/details/jamendo-160770\">fuente</a>",
+    "path": "systems/mr-accion-mutante/assets/audio/music/templo-gran-gato.ogg",
+    "channel": "music",
+    "playing": false,
+    "pausedTime": null,
+    "repeat": true,
+    "volume": 0.5,
+    "fade": 2000,
+    "sort": 11,
+    "flags": {
+     "mr-accion-mutante": {
+      "clave": "music-templo-gran-gato"
+     }
+    },
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.1.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   }
+  ],
+  "playing": false,
+  "fade": null,
+  "folder": null,
+  "sorting": "m",
+  "sort": 0,
+  "seed": null,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "lista-music"
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.1.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "hatzyL03Hj3pI8N9",
+  "name": "Acción Mutante · Motivos",
+  "description": "Créditos en cada pista y en NOTICE.md.",
+  "mode": 0,
+  "channel": "music",
+  "sounds": [
+   {
+    "_id": "YzgCdkwPu8Yyd7Th",
+    "name": "Tensión",
+    "description": "«Denzel Sprak» (Cloud Cover), de Blue Dot Sessions · <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a> · <a href=\"https://archive.org/details/jamendo-160773\">fuente</a>",
+    "path": "systems/mr-accion-mutante/assets/audio/moods/tension.ogg",
+    "channel": "music",
+    "playing": false,
+    "pausedTime": null,
+    "repeat": true,
+    "volume": 0.5,
+    "fade": 2000,
+    "sort": 0,
+    "flags": {
+     "mr-accion-mutante": {
+      "clave": "moods-tension"
+     }
+    },
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.1.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "mX9PnYWFgsqUpV0y",
+    "name": "Sigilo",
+    "description": "«An Opus in Bb» (Blue Nocturnal), de Blue Dot Sessions · <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a> · <a href=\"https://archive.org/details/jamendo-160717\">fuente</a>",
+    "path": "systems/mr-accion-mutante/assets/audio/moods/sigilo.ogg",
+    "channel": "music",
+    "playing": false,
+    "pausedTime": null,
+    "repeat": true,
+    "volume": 0.5,
+    "fade": 2000,
+    "sort": 1,
+    "flags": {
+     "mr-accion-mutante": {
+      "clave": "moods-sigilo"
+     }
+    },
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.1.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "Rzepqootg7RVhQ1C",
+    "name": "Mamporros",
+    "description": "«900 Turbo» (Superstorm), de Blue Wave Theory · <a href=\"https://creativecommons.org/licenses/by-nc-sa/3.0/\">CC BY-NC-SA 3.0</a> · <a href=\"https://archive.org/details/jamendo-146380\">fuente</a>",
+    "path": "systems/mr-accion-mutante/assets/audio/moods/mamporros.ogg",
+    "channel": "music",
+    "playing": false,
+    "pausedTime": null,
+    "repeat": true,
+    "volume": 0.5,
+    "fade": 2000,
+    "sort": 2,
+    "flags": {
+     "mr-accion-mutante": {
+      "clave": "moods-mamporros"
+     }
+    },
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.1.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "4rxnUxbix9bGXBqs",
+    "name": "Persecución",
+    "description": "«Skyhawk Beach» (Blue Wave Theory), de Blue Wave Theory · <a href=\"https://creativecommons.org/licenses/by-nc-sa/3.0/\">CC BY-NC-SA 3.0</a> · <a href=\"https://archive.org/details/jamendo-145367\">fuente</a>",
+    "path": "systems/mr-accion-mutante/assets/audio/moods/persecucion.ogg",
+    "channel": "music",
+    "playing": false,
+    "pausedTime": null,
+    "repeat": true,
+    "volume": 0.5,
+    "fade": 2000,
+    "sort": 3,
+    "flags": {
+     "mr-accion-mutante": {
+      "clave": "moods-persecucion"
+     }
+    },
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.1.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "JmWoUlfGvxtHfhdK",
+    "name": "Triunfo",
+    "description": "«Frisbeat» (Superstorm), de Blue Wave Theory · <a href=\"https://creativecommons.org/licenses/by-nc-sa/3.0/\">CC BY-NC-SA 3.0</a> · <a href=\"https://archive.org/details/jamendo-146380\">fuente</a>",
+    "path": "systems/mr-accion-mutante/assets/audio/moods/triunfo.ogg",
+    "channel": "music",
+    "playing": false,
+    "pausedTime": null,
+    "repeat": true,
+    "volume": 0.5,
+    "fade": 2000,
+    "sort": 4,
+    "flags": {
+     "mr-accion-mutante": {
+      "clave": "moods-triunfo"
+     }
+    },
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.1.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "r8xFxl3mGU2UehBh",
+    "name": "Derrota",
+    "description": "«A Minor Etude» (Blue Nocturnal), de Blue Dot Sessions · <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a> · <a href=\"https://archive.org/details/jamendo-160717\">fuente</a>",
+    "path": "systems/mr-accion-mutante/assets/audio/moods/derrota.ogg",
+    "channel": "music",
+    "playing": false,
+    "pausedTime": null,
+    "repeat": true,
+    "volume": 0.5,
+    "fade": 2000,
+    "sort": 5,
+    "flags": {
+     "mr-accion-mutante": {
+      "clave": "moods-derrota"
+     }
+    },
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.1.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "Kh8q9lZU8VNIDYu4",
+    "name": "Calma",
+    "description": "«Smooth Stone» (Caruthersville), de Blue Dot Sessions · <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a> · <a href=\"https://archive.org/details/jamendo-160718\">fuente</a>",
+    "path": "systems/mr-accion-mutante/assets/audio/moods/calma.ogg",
+    "channel": "music",
+    "playing": false,
+    "pausedTime": null,
+    "repeat": true,
+    "volume": 0.5,
+    "fade": 2000,
+    "sort": 6,
+    "flags": {
+     "mr-accion-mutante": {
+      "clave": "moods-calma"
+     }
+    },
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.1.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "oekdEgtZhzmFc0sj",
+    "name": "Misterio",
+    "description": "«Chain Link» (Caruthersville), de Blue Dot Sessions · <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a> · <a href=\"https://archive.org/details/jamendo-160718\">fuente</a>",
+    "path": "systems/mr-accion-mutante/assets/audio/moods/misterio.ogg",
+    "channel": "music",
+    "playing": false,
+    "pausedTime": null,
+    "repeat": true,
+    "volume": 0.5,
+    "fade": 2000,
+    "sort": 7,
+    "flags": {
+     "mr-accion-mutante": {
+      "clave": "moods-misterio"
+     }
+    },
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.1.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   }
+  ],
+  "playing": false,
+  "fade": null,
+  "folder": null,
+  "sorting": "m",
+  "sort": 1,
+  "seed": null,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "lista-moods"
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.1.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "o6dDP5lKZnsQt3Sc",
+  "name": "Acción Mutante · Ambientes",
+  "description": "Créditos en cada pista y en NOTICE.md.",
+  "mode": 0,
+  "channel": "environment",
+  "sounds": [
+   {
+    "_id": "FG2fCeQmvfItObNd",
+    "name": "Zirimiri en la calle",
+    "description": "Grabación de Freesound (<a href=\"https://freesound.org/s/521245/\">«Rain City Street Cars Masted 200605_0000_01.wav»</a> de szegvari), <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0</a>; mezcla de MR- Acción Mutante",
+    "path": "systems/mr-accion-mutante/assets/audio/ambient/lluvia.ogg",
+    "channel": "environment",
+    "playing": false,
+    "pausedTime": null,
+    "repeat": true,
+    "volume": 0.4,
+    "fade": 2000,
+    "sort": 0,
+    "flags": {
+     "mr-accion-mutante": {
+      "clave": "ambient-lluvia"
+     }
+    },
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.1.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "o5eBcKOB16HsuTvv",
+    "name": "Bar de barrio",
+    "description": "Grabación de Freesound (<a href=\"https://freesound.org/s/661686/\">«Ambience_Bar_No_Music.wav»</a> de Dokuta_Gerovv), <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0</a>; mezcla de MR- Acción Mutante",
+    "path": "systems/mr-accion-mutante/assets/audio/ambient/bar.ogg",
+    "channel": "environment",
+    "playing": false,
+    "pausedTime": null,
+    "repeat": true,
+    "volume": 0.4,
+    "fade": 2000,
+    "sort": 1,
+    "flags": {
+     "mr-accion-mutante": {
+      "clave": "ambient-bar"
+     }
+    },
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.1.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "oxdpyE7KPOMYErwQ",
+    "name": "Túnel con goteras",
+    "description": "Grabación de Freesound (<a href=\"https://freesound.org/s/731162/\">«dripping_water_in_tunnel_train_passing»</a> de nammedit), <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0</a>; mezcla de MR- Acción Mutante",
+    "path": "systems/mr-accion-mutante/assets/audio/ambient/tunel.ogg",
+    "channel": "environment",
+    "playing": false,
+    "pausedTime": null,
+    "repeat": true,
+    "volume": 0.4,
+    "fade": 2000,
+    "sort": 2,
+    "flags": {
+     "mr-accion-mutante": {
+      "clave": "ambient-tunel"
+     }
+    },
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.1.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "JwIAR9KZa2RbSsI3",
+    "name": "Fiesta de ricos",
+    "description": "Grabación de Freesound (<a href=\"https://freesound.org/s/396684/\">«Party background chatter real 1.wav»</a> de dbspin), <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0</a>; mezcla de MR- Acción Mutante",
+    "path": "systems/mr-accion-mutante/assets/audio/ambient/fiesta.ogg",
+    "channel": "environment",
+    "playing": false,
+    "pausedTime": null,
+    "repeat": true,
+    "volume": 0.4,
+    "fade": 2000,
+    "sort": 3,
+    "flags": {
+     "mr-accion-mutante": {
+      "clave": "ambient-fiesta"
+     }
+    },
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.1.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "uYZYCvzzWJibyCzx",
+    "name": "Chatarrería industrial",
+    "description": "Grabación de Freesound (<a href=\"https://freesound.org/s/455816/\">«noisy industrial factory ambience2 with releases.flac»</a> de kyles), <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0</a>; mezcla de MR- Acción Mutante",
+    "path": "systems/mr-accion-mutante/assets/audio/ambient/industria.ogg",
+    "channel": "environment",
+    "playing": false,
+    "pausedTime": null,
+    "repeat": true,
+    "volume": 0.4,
+    "fade": 2000,
+    "sort": 4,
+    "flags": {
+     "mr-accion-mutante": {
+      "clave": "ambient-industria"
+     }
+    },
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.1.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "BcvXxMx0VJm5uvlG",
+    "name": "Bodega del carguero",
+    "description": "Grabación de Freesound (<a href=\"https://freesound.org/s/637521/\">«factory ambience industrial pump room hum with PA announcement heavy echo and pump turn on start.flac»</a> de kyles), <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0</a>; mezcla de MR- Acción Mutante",
+    "path": "systems/mr-accion-mutante/assets/audio/ambient/nave.ogg",
+    "channel": "environment",
+    "playing": false,
+    "pausedTime": null,
+    "repeat": true,
+    "volume": 0.4,
+    "fade": 2000,
+    "sort": 5,
+    "flags": {
+     "mr-accion-mutante": {
+      "clave": "ambient-nave"
+     }
+    },
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.1.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "7QSOzcHxy18zd4Jz",
+    "name": "Viento del desierto",
+    "description": "Grabación de Freesound (<a href=\"https://freesound.org/s/402710/\">«Desert wind stereo»</a> de KasDonatov), <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0</a>; mezcla de MR- Acción Mutante",
+    "path": "systems/mr-accion-mutante/assets/audio/ambient/desierto.ogg",
+    "channel": "environment",
+    "playing": false,
+    "pausedTime": null,
+    "repeat": true,
+    "volume": 0.4,
+    "fade": 2000,
+    "sort": 6,
+    "flags": {
+     "mr-accion-mutante": {
+      "clave": "ambient-desierto"
+     }
+    },
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.1.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "zC89mkh17r6NqfZq",
+    "name": "Tambores del ritual",
+    "description": "Grabación de Freesound (<a href=\"https://freesound.org/s/198491/\">«African tribal drums, beat 1»</a> de peridactyloptrix), <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0</a>; mezcla de MR- Acción Mutante",
+    "path": "systems/mr-accion-mutante/assets/audio/ambient/tambores.ogg",
+    "channel": "environment",
+    "playing": false,
+    "pausedTime": null,
+    "repeat": true,
+    "volume": 0.4,
+    "fade": 2000,
+    "sort": 7,
+    "flags": {
+     "mr-accion-mutante": {
+      "clave": "ambient-tambores"
+     }
+    },
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.1.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   }
+  ],
+  "playing": false,
+  "fade": null,
+  "folder": null,
+  "sorting": "m",
+  "sort": 2,
+  "seed": null,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "lista-ambient"
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.1.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ },
+ {
+  "_id": "CYt1ELqObH2OEnOE",
+  "name": "Acción Mutante · Efectos",
+  "description": "Créditos en cada pista y en NOTICE.md.",
+  "mode": 0,
+  "channel": "interface",
+  "sounds": [
+   {
+    "_id": "wZ9XYAKk1hwwqNNG",
+    "name": "Disparo",
+    "description": "Grabación de Freesound (<a href=\"https://freesound.org/s/803497/\">«Pocket Pistol gunshot 2 (Outside of room)»</a> de mahecic), <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0</a>; mezcla de MR- Acción Mutante",
+    "path": "systems/mr-accion-mutante/assets/audio/sfx/disparo.ogg",
+    "channel": "interface",
+    "playing": false,
+    "pausedTime": null,
+    "repeat": false,
+    "volume": 0.8,
+    "fade": null,
+    "sort": 0,
+    "flags": {
+     "mr-accion-mutante": {
+      "clave": "sfx-disparo"
+     }
+    },
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.1.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "vgS4kGSRUqeWT8qI",
+    "name": "Mamporro",
+    "description": "Grabación de Freesound (<a href=\"https://freesound.org/s/464492/\">«Face/Body Being Punched»</a> de elynch0901), <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0</a>; mezcla de MR- Acción Mutante",
+    "path": "systems/mr-accion-mutante/assets/audio/sfx/punetazo.ogg",
+    "channel": "interface",
+    "playing": false,
+    "pausedTime": null,
+    "repeat": false,
+    "volume": 0.8,
+    "fade": null,
+    "sort": 1,
+    "flags": {
+     "mr-accion-mutante": {
+      "clave": "sfx-punetazo"
+     }
+    },
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.1.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "uezrCQ4zk12hvKUE",
+    "name": "Sirena de la poli",
+    "description": "Grabación de Freesound (<a href=\"https://freesound.org/s/746302/\">«Police Siren»</a> de TitanKaempfer), <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0</a>; mezcla de MR- Acción Mutante",
+    "path": "systems/mr-accion-mutante/assets/audio/sfx/sirena.ogg",
+    "channel": "interface",
+    "playing": false,
+    "pausedTime": null,
+    "repeat": false,
+    "volume": 0.8,
+    "fade": null,
+    "sort": 2,
+    "flags": {
+     "mr-accion-mutante": {
+      "clave": "sfx-sirena"
+     }
+    },
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.1.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "XTkCJ1AruwChowMy",
+    "name": "Trueno",
+    "description": "Grabación de Freesound (<a href=\"https://freesound.org/s/717909/\">«230724 Thunder, close crack light rain, mixpreroof, Toronto 5pm»</a> de TRP), <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0</a>; mezcla de MR- Acción Mutante",
+    "path": "systems/mr-accion-mutante/assets/audio/sfx/trueno.ogg",
+    "channel": "interface",
+    "playing": false,
+    "pausedTime": null,
+    "repeat": false,
+    "volume": 0.8,
+    "fade": null,
+    "sort": 3,
+    "flags": {
+     "mr-accion-mutante": {
+      "clave": "sfx-trueno"
+     }
+    },
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.1.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "UVRtT9qWAhcLYxMm",
+    "name": "Tragaperras",
+    "description": "Grabación de Freesound (<a href=\"https://freesound.org/s/499767/\">«Slot machine in a small casino (Chile)»</a> de felix.blume), <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0</a>; mezcla de MR- Acción Mutante",
+    "path": "systems/mr-accion-mutante/assets/audio/sfx/tragaperras.ogg",
+    "channel": "interface",
+    "playing": false,
+    "pausedTime": null,
+    "repeat": false,
+    "volume": 0.8,
+    "fade": null,
+    "sort": 4,
+    "flags": {
+     "mr-accion-mutante": {
+      "clave": "sfx-tragaperras"
+     }
+    },
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.1.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "fPkxAQ39AiQ3FkpS",
+    "name": "Botellazo",
+    "description": "Grabación de Freesound (<a href=\"https://freesound.org/s/212698/\">«Breaking a glass bottle»</a> de dasebr), <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0</a>; mezcla de MR- Acción Mutante",
+    "path": "systems/mr-accion-mutante/assets/audio/sfx/botella.ogg",
+    "channel": "interface",
+    "playing": false,
+    "pausedTime": null,
+    "repeat": false,
+    "volume": 0.8,
+    "fade": null,
+    "sort": 5,
+    "flags": {
+     "mr-accion-mutante": {
+      "clave": "sfx-botella"
+     }
+    },
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.1.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "zNWe8tQBswKsIFh4",
+    "name": "Brindis",
+    "description": "Grabación de Freesound (<a href=\"https://freesound.org/s/458408/\">«Glass Ding / Toast with champagne glasses»</a> de Breviceps), <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0</a>; mezcla de MR- Acción Mutante",
+    "path": "systems/mr-accion-mutante/assets/audio/sfx/brindis.ogg",
+    "channel": "interface",
+    "playing": false,
+    "pausedTime": null,
+    "repeat": false,
+    "volume": 0.8,
+    "fade": null,
+    "sort": 6,
+    "flags": {
+     "mr-accion-mutante": {
+      "clave": "sfx-brindis"
+     }
+    },
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.1.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "Zencfd6dPOBTLwpp",
+    "name": "Motosierra",
+    "description": "Grabación de Freesound (<a href=\"https://freesound.org/s/453260/\">«chainsaw start and saw nearby.flac»</a> de kyles), <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0</a>; mezcla de MR- Acción Mutante",
+    "path": "systems/mr-accion-mutante/assets/audio/sfx/motosierra.ogg",
+    "channel": "interface",
+    "playing": false,
+    "pausedTime": null,
+    "repeat": false,
+    "volume": 0.8,
+    "fade": null,
+    "sort": 7,
+    "flags": {
+     "mr-accion-mutante": {
+      "clave": "sfx-motosierra"
+     }
+    },
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.1.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "K3w4slzxiQTmeJ56",
+    "name": "Moto que pasa",
+    "description": "Grabación de Freesound (<a href=\"https://freesound.org/s/405020/\">«motorcycle real pass by slow Saravena, Colombia 2016.flac»</a> de kyles), <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0</a>; mezcla de MR- Acción Mutante",
+    "path": "systems/mr-accion-mutante/assets/audio/sfx/moto.ogg",
+    "channel": "interface",
+    "playing": false,
+    "pausedTime": null,
+    "repeat": false,
+    "volume": 0.8,
+    "fade": null,
+    "sort": 8,
+    "flags": {
+     "mr-accion-mutante": {
+      "clave": "sfx-moto"
+     }
+    },
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.1.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "NqGROdBXLDb2xqE9",
+    "name": "Buga a toda leche",
+    "description": "Grabación de Freesound (<a href=\"https://freesound.org/s/637719/\">«motorcycle drag racer muscle car dune buggy pass by medium speed bumpy ground nice.flac»</a> de kyles), <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0</a>; mezcla de MR- Acción Mutante",
+    "path": "systems/mr-accion-mutante/assets/audio/sfx/coche.ogg",
+    "channel": "interface",
+    "playing": false,
+    "pausedTime": null,
+    "repeat": false,
+    "volume": 0.8,
+    "fade": null,
+    "sort": 9,
+    "flags": {
+     "mr-accion-mutante": {
+      "clave": "sfx-coche"
+     }
+    },
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.1.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "HSNGxsCRstMhVvwx",
+    "name": "Pasa el metro",
+    "description": "Grabación de Freesound (<a href=\"https://freesound.org/s/678348/\">«subway train passing (seamless)»</a> de msx2plus), <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0</a>; mezcla de MR- Acción Mutante",
+    "path": "systems/mr-accion-mutante/assets/audio/sfx/metro.ogg",
+    "channel": "interface",
+    "playing": false,
+    "pausedTime": null,
+    "repeat": false,
+    "volume": 0.8,
+    "fade": null,
+    "sort": 10,
+    "flags": {
+     "mr-accion-mutante": {
+      "clave": "sfx-metro"
+     }
+    },
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.1.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "YBFmGus7Me9mL5u1",
+    "name": "Ratas",
+    "description": "Grabación de Freesound (<a href=\"https://freesound.org/s/557703/\">«Mice Sqeak.wav»</a> de adamamazing), <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0</a>; mezcla de MR- Acción Mutante",
+    "path": "systems/mr-accion-mutante/assets/audio/sfx/ratas.ogg",
+    "channel": "interface",
+    "playing": false,
+    "pausedTime": null,
+    "repeat": false,
+    "volume": 0.8,
+    "fade": null,
+    "sort": 11,
+    "flags": {
+     "mr-accion-mutante": {
+      "clave": "sfx-ratas"
+     }
+    },
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.1.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "xwXrNo19CwqSFn2q",
+    "name": "Alarma antirrobo",
+    "description": "Grabación de Freesound (<a href=\"https://freesound.org/s/717414/\">«burglar alarm siren long alert warning sound 3»</a> de vyclops), <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0</a>; mezcla de MR- Acción Mutante",
+    "path": "systems/mr-accion-mutante/assets/audio/sfx/alarma.ogg",
+    "channel": "interface",
+    "playing": false,
+    "pausedTime": null,
+    "repeat": false,
+    "volume": 0.8,
+    "fade": null,
+    "sort": 12,
+    "flags": {
+     "mr-accion-mutante": {
+      "clave": "sfx-alarma"
+     }
+    },
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.1.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "W4Pw8tVJr3gx1Qsl",
+    "name": "Perros guardianes",
+    "description": "Grabación de Freesound (<a href=\"https://freesound.org/s/820321/\">«Backyard dogs barking»</a> de SoundsLikeYukon), <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0</a>; mezcla de MR- Acción Mutante",
+    "path": "systems/mr-accion-mutante/assets/audio/sfx/perros.ogg",
+    "channel": "interface",
+    "playing": false,
+    "pausedTime": null,
+    "repeat": false,
+    "volume": 0.8,
+    "fade": null,
+    "sort": 13,
+    "flags": {
+     "mr-accion-mutante": {
+      "clave": "sfx-perros"
+     }
+    },
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.1.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "xe6wPqq5iK2dB241",
+    "name": "Puerta acorazada",
+    "description": "Grabación de Freesound (<a href=\"https://freesound.org/s/445100/\">«vault»</a> de lezaarth), <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0</a>; mezcla de MR- Acción Mutante",
+    "path": "systems/mr-accion-mutante/assets/audio/sfx/acorazada.ogg",
+    "channel": "interface",
+    "playing": false,
+    "pausedTime": null,
+    "repeat": false,
+    "volume": 0.8,
+    "fade": null,
+    "sort": 14,
+    "flags": {
+     "mr-accion-mutante": {
+      "clave": "sfx-acorazada"
+     }
+    },
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.1.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "l9JfKDzc0K95wuhO",
+    "name": "Soplete",
+    "description": "Grabación de Freesound (<a href=\"https://freesound.org/s/385995/\">«Welding_3_continious.wav»</a> de ivolipa), <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0</a>; mezcla de MR- Acción Mutante",
+    "path": "systems/mr-accion-mutante/assets/audio/sfx/soldadura.ogg",
+    "channel": "interface",
+    "playing": false,
+    "pausedTime": null,
+    "repeat": false,
+    "volume": 0.8,
+    "fade": null,
+    "sort": 15,
+    "flags": {
+     "mr-accion-mutante": {
+      "clave": "sfx-soldadura"
+     }
+    },
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.1.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "57UnJvJ7iMGFKKWZ",
+    "name": "Montón de chatarra",
+    "description": "Grabación de Freesound (<a href=\"https://freesound.org/s/587443/\">«Scrap metal dropping / crashing»</a> de SamsterBirdies), <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0</a>; mezcla de MR- Acción Mutante",
+    "path": "systems/mr-accion-mutante/assets/audio/sfx/chatarra.ogg",
+    "channel": "interface",
+    "playing": false,
+    "pausedTime": null,
+    "repeat": false,
+    "volume": 0.8,
+    "fade": null,
+    "sort": 16,
+    "flags": {
+     "mr-accion-mutante": {
+      "clave": "sfx-chatarra"
+     }
+    },
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.1.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "fSjVGBGsfqZQac5y",
+    "name": "Despegue",
+    "description": "Grabación de Freesound (<a href=\"https://freesound.org/s/849949/\">«NASA Artemis II Moon Rocket Launch»</a> de qubodup), <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0</a>; mezcla de MR- Acción Mutante",
+    "path": "systems/mr-accion-mutante/assets/audio/sfx/despegue.ogg",
+    "channel": "interface",
+    "playing": false,
+    "pausedTime": null,
+    "repeat": false,
+    "volume": 0.8,
+    "fade": null,
+    "sort": 17,
+    "flags": {
+     "mr-accion-mutante": {
+      "clave": "sfx-despegue"
+     }
+    },
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.1.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "cRcAVzBgW5aJ7vOF",
+    "name": "Bocina del carguero",
+    "description": "Grabación de Freesound (<a href=\"https://freesound.org/s/777497/\">«Cruise ship fog horn»</a> de Lord_Tarkus), <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0</a>; mezcla de MR- Acción Mutante",
+    "path": "systems/mr-accion-mutante/assets/audio/sfx/bocina.ogg",
+    "channel": "interface",
+    "playing": false,
+    "pausedTime": null,
+    "repeat": false,
+    "volume": 0.8,
+    "fade": null,
+    "sort": 18,
+    "flags": {
+     "mr-accion-mutante": {
+      "clave": "sfx-bocina"
+     }
+    },
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.1.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "nPrdB7fhq9rjtmzg",
+    "name": "Explosión",
+    "description": "Grabación de Freesound (<a href=\"https://freesound.org/s/752629/\">«Grenade Open Field High Quality 2»</a> de modusmogulus), <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0</a>; mezcla de MR- Acción Mutante",
+    "path": "systems/mr-accion-mutante/assets/audio/sfx/explosion.ogg",
+    "channel": "interface",
+    "playing": false,
+    "pausedTime": null,
+    "repeat": false,
+    "volume": 0.8,
+    "fade": null,
+    "sort": 19,
+    "flags": {
+     "mr-accion-mutante": {
+      "clave": "sfx-explosion"
+     }
+    },
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.1.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "ZvkCHuxEBsVat6NU",
+    "name": "Derrumbe",
+    "description": "Grabación de Freesound (<a href=\"https://freesound.org/s/712918/\">«building collapse / demolition»</a> de greyfeather, <a href=\"https://freesound.org/s/587443/\">«Scrap metal dropping / crashing»</a> de SamsterBirdies), <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0</a>; mezcla de MR- Acción Mutante",
+    "path": "systems/mr-accion-mutante/assets/audio/sfx/derrumbe.ogg",
+    "channel": "interface",
+    "playing": false,
+    "pausedTime": null,
+    "repeat": false,
+    "volume": 0.8,
+    "fade": null,
+    "sort": 20,
+    "flags": {
+     "mr-accion-mutante": {
+      "clave": "sfx-derrumbe"
+     }
+    },
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.1.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "69IQti5tyEDYKpsW",
+    "name": "Rugido del Gran Gato",
+    "description": "Grabación de Freesound (<a href=\"https://freesound.org/s/611721/\">«Big Lion Roar»</a> de _justMonke_), <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0</a>; mezcla de MR- Acción Mutante",
+    "path": "systems/mr-accion-mutante/assets/audio/sfx/rugido.ogg",
+    "channel": "interface",
+    "playing": false,
+    "pausedTime": null,
+    "repeat": false,
+    "volume": 0.8,
+    "fade": null,
+    "sort": 21,
+    "flags": {
+     "mr-accion-mutante": {
+      "clave": "sfx-rugido"
+     }
+    },
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.1.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   },
+   {
+    "_id": "xkELffmhGGIw9Bq4",
+    "name": "Bufido",
+    "description": "Grabación de Freesound (<a href=\"https://freesound.org/s/455495/\">«Cat Growl into Hiss.aif»</a> de Wrenasmir), <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0</a>; mezcla de MR- Acción Mutante",
+    "path": "systems/mr-accion-mutante/assets/audio/sfx/bufido.ogg",
+    "channel": "interface",
+    "playing": false,
+    "pausedTime": null,
+    "repeat": false,
+    "volume": 0.8,
+    "fade": null,
+    "sort": 22,
+    "flags": {
+     "mr-accion-mutante": {
+      "clave": "sfx-bufido"
+     }
+    },
+    "_stats": {
+     "systemId": "mr-accion-mutante",
+     "systemVersion": "2.1.0",
+     "coreVersion": "13.351",
+     "createdTime": 1764500000000,
+     "modifiedTime": 1764500000000
+    }
+   }
+  ],
+  "playing": false,
+  "fade": null,
+  "folder": null,
+  "sorting": "m",
+  "sort": 3,
+  "seed": null,
+  "ownership": {
+   "default": 0
+  },
+  "flags": {
+   "mr-accion-mutante": {
+    "clave": "lista-sfx"
+   }
+  },
+  "_stats": {
+   "systemId": "mr-accion-mutante",
+   "systemVersion": "2.1.0",
+   "coreVersion": "13.351",
+   "createdTime": 1764500000000,
+   "modifiedTime": 1764500000000
+  }
+ }
+]

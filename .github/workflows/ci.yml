@@ -20,6 +20,6 @@ jobs:
       - run: npm run check
       - name: Verificar archivos clave en el ZIP
         run: |
-          for f in system.json mr-accion-mutante.mjs module/reglas.mjs lang/es.json styles/mr-accion-mutante.css packs/aventuras/CURRENT packs/pejotas/CURRENT; do
+          for f in system.json mr-accion-mutante.mjs module/reglas.mjs lang/es.json styles/mr-accion-mutante.css packs/aventuras/CURRENT packs/pejotas/CURRENT content/direccion-es.json packs/banda-sonora/CURRENT; do
             unzip -l dist/mr-accion-mutante.zip | grep -q "$f" || { echo "Falta $f en el zip"; exit 1; }
           done

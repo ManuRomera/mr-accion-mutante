@@ -46,12 +46,27 @@ if (/(^|\}|\n)\s*(button|i|\.window-header|\*)\s*\{[^}]*font-family/i.test(css))
 }
 
 // 3. Verificar paquete de dirección
-// Paquete de MR- Dirección: opcional (se genera aparte); si existe, tiene que ser JSON válido
+// Paquete de MR- Dirección (lo genera tools/compendios.py): cada referencia por clave tiene que existir en los compendios
 try {
   const dirPack = JSON.parse(await fs.readFile("content/direccion-es.json", "utf8"));
-  ok(`Paquete content/direccion-es.json verificado (${dirPack.scenes?.length ?? 0} escenas)`);
+  const claves = new Set();
+  const recoger = o => {
+    if (!o || typeof o !== "object") return;
+    if (o.flags?.["mr-accion-mutante"]?.clave) claves.add(o.flags["mr-accion-mutante"].clave);
+    for (const v of Object.values(o)) recoger(v);
+  };
+  for (const f of await fs.readdir("_data")) recoger(JSON.parse(await fs.readFile(path.join("_data", f), "utf8")));
+  const refs = [];
+  const buscar = o => {
+    if (!o || typeof o !== "object") return;
+    if (Array.isArray(o.flag)) refs.push(o.flag[2]);
+    for (const v of Object.values(o)) buscar(v);
+  };
+  buscar(dirPack);
+  for (const r of refs) if (!claves.has(r)) err(`content/direccion-es.json apunta a una clave que no existe: ${r}`);
+  ok(`Paquete content/direccion-es.json verificado (${dirPack.scenes?.length ?? 0} escenas, ${refs.length} referencias)`);
 } catch (e) {
-  if (e.code !== "ENOENT") err(`content/direccion-es.json no es válido: ${e.message}`);
+  err(`content/direccion-es.json: ${e.message}`);
 }
 
 // 4. Verificar compendios _data/*.json, imágenes referenciadas y packs/*
