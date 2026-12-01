@@ -1,5 +1,9 @@
 # Registro de cambios · MR- Acción Mutante
 
+## 2.0.2 (2026-12-01)
+
+- La tarjeta del sistema vuelve a llevar el emblema de la silla de ruedas con el fusil, ahora entero y centrado sobre papel quemado.
+
 ## 2.0.1 (2026-12-01)
 
 - Miniatura propia para la tarjeta del sistema en la pantalla de inicio de Foundry (la portada de Neobilbao en lugar del emblema recortado).

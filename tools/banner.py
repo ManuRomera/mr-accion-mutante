@@ -60,5 +60,19 @@ def tarjeta(destino):
     im.convert("RGB").save(destino, quality=88)
 
 
+def tarjeta_emblema(destino):
+    """Miniatura de la tarjeta del sistema: el emblema entero sobre papel quemado, bajo la franja del título."""
+    w, h = 930, 600
+    im = Image.open(R / "assets" / "ui" / "papel-oscuro.webp").convert("RGBA").resize((w, w)).crop((0, 0, w, h))
+    salp = Image.open(R / "assets" / "ui" / "salpicadura.webp").convert("RGBA")
+    salp = salp.resize((int(h * 1.1), int(h * 1.1)))
+    al = salp.split()[3].point(lambda v: int(v * .35)); salp.putalpha(al)
+    im.alpha_composite(salp, (w - salp.width + 60, h - salp.height + 80))
+    em = Image.open(R / "assets" / "iconos" / "emblema-am.webp").convert("RGBA")
+    em.thumbnail((int(h * .62), int(h * .62)), Image.LANCZOS)
+    im.alpha_composite(em, ((w - em.width) // 2, int(h * .33)))
+    im.convert("RGB").save(destino, quality=90)
+
+
 if __name__ == "__main__":
-    tarjeta(R / "assets" / "ui" / "tarjeta-sistema.webp")
+    tarjeta_emblema(R / "assets" / "ui" / "tarjeta-sistema.webp")
