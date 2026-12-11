@@ -4,6 +4,7 @@
  */
 import { ApplicationV2, esc } from "../compat.mjs";
 import { ConMemoria } from "../memoria.mjs";
+import { crearActor } from "../mesa.mjs";
 import { CONCEPTOS, TARAS, FLIPADAS, INEPTITUDES, ORDEN_INEPTITUDES } from "../datos.mjs";
 
 const PASOS = ["Concepto", "Trasfondo", "Ineptitudes", "Tara", "Flipadas", "Listo"];
@@ -142,7 +143,7 @@ export class AsistentePejota extends ConMemoria(ApplicationV2) {
     };
     const nombre = d.nombre || d.mote || "Pejota sin nombre";
     if (this.actor) await this.actor.update({ name: nombre, system });
-    else (await Actor.create({ name: nombre, type: "pejota", system }))?.sheet.render(true);
+    else (await crearActor({ name: nombre, type: "pejota", system }))?.sheet.render(true);
     this.close();
   }
 }

@@ -173,8 +173,8 @@ Hooks.on("updateScene", (escena, cambios) => {
 });
 
 /** Pejota nuevo y vacío: se ofrece el creador. */
-Hooks.on("createActor", (actor, _o, userId) => {
-  if (userId !== game.user.id || actor.type !== "pejota" || actor.system.concepto) return;
+Hooks.on("createActor", (actor, opciones, userId) => {
+  if (userId !== game.user.id || actor.type !== "pejota" || actor.system.concepto || opciones?.desdeAsistente) return;
   if (game.settings.get(ID, "asistenteAutomatico")) AsistentePejota.abrir(actor);
 });
 

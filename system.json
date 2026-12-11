@@ -2,7 +2,7 @@
   "id": "mr-accion-mutante",
   "title": "MR- Acción Mutante",
   "description": "Sistema no oficial para Foundry VTT (v13 y v14) de Acción Mutante: El Juego de Rol (Nosolorol). El manual y las tres aventuras, los seis pregenerados de Los de Fidelkastro, 68 penejotas, vehículos, naves y equipo sacados del libro; fichas con la estética del manual, chequeos 2d10 con flipadas, taras y puteo como en el libro, panel del dejota y creador de pejotas.",
-  "version": "2.1.0",
+  "version": "2.1.1",
   "compatibility": {
     "minimum": "13",
     "verified": "13.351"

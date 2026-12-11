@@ -88,9 +88,42 @@ export function emitirSocket(payload) {
   game.socket?.emit(CANAL_SOCKET, payload);
 }
 
+const pendientes = new Map();
+
+/** Crea un actor aunque el usuario no tenga permiso de crear actores (lo normal en los jugadores): se lo pide al dejota
+ *  activo, que lo crea con el jugador como propietario. Devuelve el actor o null. */
+export async function crearActor(datos) {
+  if (game.user.can("ACTOR_CREATE")) return Actor.create(datos, { desdeAsistente: true });
+  if (!game.users.activeGM) {
+    ui.notifications.error("Para crear el pejota hace falta que el dejota esté conectado.");
+    return null;
+  }
+  const peticion = foundry.utils.randomID();
+  const respuesta = new Promise(resolve => {
+    pendientes.set(peticion, resolve);
+    setTimeout(() => { if (pendientes.delete(peticion)) resolve(null); }, 15000);
+  });
+  emitirSocket({ accion: "crearActor", datos, usuario: game.user.id, peticion });
+  const uuid = await respuesta;
+  if (!uuid) ui.notifications.error("El dejota no ha respondido: el pejota no se ha creado. Inténtalo de nuevo.");
+  return uuid ? fromUuid(uuid) : null;
+}
+
 export function escucharSocket() {
   game.socket?.on(CANAL_SOCKET, async payload => {
+    if (payload?.accion === "actorCreado") {
+      if (payload.para === game.user.id) pendientes.get(payload.peticion)?.(payload.uuid), pendientes.delete(payload.peticion);
+      return;
+    }
     if (!soyGM() || !payload?.accion) return;
+    if (payload.accion === "crearActor") {
+      const usuario = game.users.get(payload.usuario);
+      if (!usuario || payload.datos?.type !== "pejota") return;
+      const actor = await Actor.create({ ...payload.datos, ownership: { default: 0, [usuario.id]: 3 } }, { desdeAsistente: true });
+      if (actor && !usuario.character) await usuario.update({ character: actor.id });
+      emitirSocket({ accion: "actorCreado", para: usuario.id, peticion: payload.peticion, uuid: actor?.uuid ?? null });
+      return;
+    }
     if (payload.accion === "ajustarPuteoDejota") {
       await game.settings.set(ID, "puteoDejota", Math.max(0, Number(payload.nuevo) || 0));
     } else if (payload.accion === "actualizarMensaje") {

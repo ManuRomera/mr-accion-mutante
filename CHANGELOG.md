@@ -1,5 +1,9 @@
 # Registro de cambios · MR- Acción Mutante
 
+## 2.1.1 (2026-12-11)
+
+- **El creador de pejotas funciona para los jugadores.** Antes fallaba con «User lacks permission to create Actor», porque en Foundry los jugadores no pueden crear actores. Ahora se lo pide al dejota conectado: el pejota se crea con el jugador como propietario, se le asigna como personaje si no tenía ninguno y se le abre la ficha. Si no hay dejota conectado, avisa en vez de fallar.
+
 ## 2.1.0 (2026-12-01)
 
 - **Integración completa con MR- Dirección**: las 15 escenas (doce de las aventuras y los tres planos) llevan su lectura enlazada, su música y sus efectos en la barra, solo los que pegan en esa escena (47 en total). En la barra global quedan dos: Disparo y Mamporro. Ocho motivos (tensión, sigilo, mamporros, persecución, misterio, calma, triunfo, derrota) y cinco hitos de las tres aventuras.
