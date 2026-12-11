@@ -1,5 +1,9 @@
 # Registro de cambios · MR- Acción Mutante
 
+## 2.1.2 (2026-12-12)
+
+- **Los dados propios vuelven a verse bien.** El d10 rojo de decenas y el negro de unidades salían rotos en Dice So Nice: caras a medias y dos números montados uno sobre otro («3/9.»). Pasaba porque Dice So Nice solo carga sus dados al arrancar, y los del sistema llegan después. Ahora se cargan a mano, y los números van un poco más pequeños para que no pisen las aristas.
+
 ## 2.1.1 (2026-12-11)
 
 - **El creador de pejotas funciona para los jugadores.** Antes fallaba con «User lacks permission to create Actor», porque en Foundry los jugadores no pueden crear actores. Ahora se lo pide al dejota conectado: el pejota se crea con el jugador como propietario, se le asigna como personaje si no tenía ninguno y se le abre la ficha. Si no hay dejota conectado, avisa en vez de fallar.

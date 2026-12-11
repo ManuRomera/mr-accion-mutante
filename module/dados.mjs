@@ -34,7 +34,15 @@ export function registrarDados() {
   });
   Hooks.once("diceSoNiceReady", dice3d => {
     dice3d.addSystem({ id: SISTEMA, name: "Acción Mutante" }, "default");
-    dice3d.addDicePreset({ type: "d10", system: SISTEMA, labels: ["1", "2", "3", "4", "5", "6", "7", "8", "9", "0"], fontScale: 1.1 });
+    dice3d.addDicePreset({ type: "d10", system: SISTEMA, labels: ["1", "2", "3", "4", "5", "6", "7", "8", "9", "0"], fontScale: 0.9 });
+    // Dice So Nice solo precarga los presets al arrancar: el añadido después hay que cargarlo a mano (si no, el dado sale a medias).
+    const cargar = async (intentos = 8) => {
+      const p = dice3d.DiceFactory?.systems?.get(SISTEMA)?.dice?.get("d10");
+      if (!p || p.modelLoaded) return;
+      try { p.modelLoading = false; await p.loadTextures(); } catch { /* aún no está listo */ }
+      if (!p.modelLoaded && intentos > 0) setTimeout(() => cargar(intentos - 1), 1500);
+    };
+    setTimeout(() => cargar(), 1000);
     for (const [k, c] of Object.entries(COLORES)) dice3d.addColorset({ name: `am-${k}`, category: "Acción Mutante", ...c }, "default");
   });
 }
