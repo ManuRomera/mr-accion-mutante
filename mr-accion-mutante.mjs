@@ -166,6 +166,13 @@ async function musicaADireccion(escena) {
   for (const s of nativas) await lista.stopSound(s);
   await api.dispatch("music", escena.id);
 }
+// Las taras marcadas a un penejota suben su P «hasta que acabe de realizar su próxima acción»: en combate se borran al acabar su turno.
+Hooks.on("updateCombat", (combate, cambios) => {
+  if (game.user !== game.users.activeGM || !("turn" in cambios || "round" in cambios)) return;
+  const actor = combate.combatants.get(combate.previous?.combatantId)?.actor;
+  if (actor?.type === "penejota" && actor.system.tarasMarcadas) actor.update({ "system.tarasMarcadas": 0 });
+});
+
 Hooks.on("updateScene", (escena, cambios) => {
   if (!cambios.active) return;
   ambienteDeEscena(escena);

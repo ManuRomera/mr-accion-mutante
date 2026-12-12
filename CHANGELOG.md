@@ -1,5 +1,11 @@
 # Registro de cambios · MR- Acción Mutante
 
+## 2.1.3 (2026-12-12)
+
+- **La Precariedad del penejota sigue a la ineptitud.** Con un penejota de objetivo, cambiar la ineptitud (o la movida) no cambiaba su P: una tirada de Asocialidad seguía contra su PF. Ahora Estupidez y Asocialidad van contra su PM, y Torpeza y Debilidad contra su PF, con sus consecuencias. Se puede seguir eligiendo a mano.
+- **Acciones múltiples del penejota**: nueva casilla en «Lo que mueve la P», +2 a su P por cada acción extra, como dice el libro.
+- **Las taras marcadas a un penejota se borran solas** al acabar su turno en combate («hasta que acabe de realizar su próxima acción»). Fuera de combate se siguen borrando desde su ficha.
+
 ## 2.1.2 (2026-12-12)
 
 - **Los dados propios vuelven a verse bien.** El d10 rojo de decenas y el negro de unidades salían rotos en Dice So Nice: caras a medias y dos números montados uno sobre otro («3/9.»). Pasaba porque Dice So Nice solo carga sus dados al arrancar, y los del sistema llegan después. Ahora se cargan a mano, y los números van un poco más pequeños para que no pisen las aristas.

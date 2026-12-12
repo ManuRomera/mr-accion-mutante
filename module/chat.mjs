@@ -88,6 +88,7 @@ export async function dialogoChequeo(actor, opciones = {}) {
       <label class="am-num">Aliados que colaboran <input type="number" name="aliados" class="am-numero" value="0" min="0" max="6"><b>+1 c/u</b></label>
       <label class="am-num">Acciones extra este turno <input type="number" name="acciones" class="am-numero" value="0" min="0" max="4"><b>–2 c/u</b></label>
       ${objetivo?.type === "penejota" ? `<label class="am-num">Taras marcadas al penejota <input type="number" name="tarasPnj" class="am-numero" value="${objetivo.system.tarasMarcadas}" min="0" max="6"><b>+2, +1…</b></label>
+      <label class="am-num">Acciones extra del penejota este turno <input type="number" name="accionesPnj" class="am-numero" value="0" min="0" max="4"><b>+2 c/u</b></label>
       <label><input type="checkbox" class="am-casilla" name="defensaTotal" ${objetivo.system.defensaTotal ? "checked" : ""}> El penejota solo se defiende <b>–2</b></label>` : ""}
       <label class="am-num">Otro modificador <input type="number" name="otro" class="am-numero" value="0" min="-6" max="6"></label>
     </div></details>
@@ -103,7 +104,7 @@ export async function dialogoChequeo(actor, opciones = {}) {
     if (objetivo?.type === "penejota" && fd.prec) { const pr = objetivo.system[fd.prec]; danoFijo = { parcial: pr.parcial, total: pr.total }; }
     const calc = calcularPrecariedad({
       precariedadBase: pBase, ineptitud: inep, tieneMacuto: s.inventario.tieneMacuto, sobrecargaHuecos: s.inventario.sobrecargaHuecos,
-      tieneCritico: s.tieneCritico, accionesExtra: Number(fd.acciones) || 0, tarasMarcadasPnj: Number(fd.tarasPnj) || 0,
+      tieneCritico: s.tieneCritico, accionesExtra: Number(fd.acciones) || 0, tarasMarcadasPnj: Number(fd.tarasPnj) || 0, accionesExtraPnj: Number(fd.accionesPnj) || 0,
       defensaTotalPnj: Boolean(fd.defensaTotal), reintento: Boolean(fd.reintento), currarselo: Boolean(fd.currarselo),
       aliados: Number(fd.aliados) || 0, oportunidadUps: Boolean(fd.oportunidad),
       bonificadorExtra: (Number(fd.otro) || 0) + (fd.escenario ? 1 : 0)
@@ -138,7 +139,15 @@ export async function dialogoChequeo(actor, opciones = {}) {
           if (m.ineptitudes.length === 1) form.querySelector(`input[name=ineptitud][value=${m.ineptitudes[0]}]`).checked = true;
           if (m.p && !conPrec) form.querySelector(`input[name=p][value="${m.p}"]`).checked = true;
         }
-        if (ev.target.name === "prec") form.querySelector(`input[name=p][value="${objetivo.system[ev.target.value].valor}"]`).checked = true;
+        // Contra un penejota, la ineptitud decide su Precariedad: Estupidez y Asocialidad van contra la PM; el resto, contra la PF.
+        if (objetivo?.type === "penejota" && ["movida", "ineptitud"].includes(ev.target.name)) {
+          const inep = form.querySelector("input[name=ineptitud]:checked")?.value;
+          form.querySelector(`input[name=prec][value=${["estupidez", "asocialidad"].includes(inep) ? "pm" : "pf"}]`).checked = true;
+        }
+        if (objetivo?.type === "penejota" && ["movida", "ineptitud", "prec"].includes(ev.target.name)) {
+          const prec = form.querySelector("input[name=prec]:checked").value;
+          form.querySelector(`input[name=p][value="${objetivo.system[prec].valor}"]`).checked = true;
+        }
         pintar(form);
       });
       pintar(form);

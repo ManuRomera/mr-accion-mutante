@@ -34,6 +34,7 @@ export function calcularPrecariedad({
   tieneCritico = false,
   accionesExtra = 0,
   tarasMarcadasPnj = 0,
+  accionesExtraPnj = 0,
   defensaTotalPnj = false,
   reintento = false,
   currarselo = false,
@@ -83,6 +84,11 @@ export function calcularPrecariedad({
   if (oportunidadUps) {
     delta += 2;
     desglose.push({ etiqueta: "Oportunidad de «Ups»", valor: +2 });
+  }
+  if (accionesExtraPnj > 0) {
+    const bon = 2 * Math.floor(accionesExtraPnj);
+    delta += bon;
+    desglose.push({ etiqueta: `Acciones múltiples del penejota (${accionesExtraPnj} extra)`, valor: bon });
   }
   const bonTaras = bonificadorTarasPnj(tarasMarcadasPnj);
   if (bonTaras > 0) {

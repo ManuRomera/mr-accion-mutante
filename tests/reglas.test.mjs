@@ -243,3 +243,9 @@ test("Inventario, Calidad de equipo, Caducidad de Puteo, Iniciativa e Involució
   assert.equal(invol.valorNuevo, 60);
   assert.equal(invol.marcasInvolucion.torpeza, false);
 });
+
+test("Acciones múltiples del penejota: +2 a su P por cada una, sin tocar las consecuencias", () => {
+  const res = calcularPrecariedad({ precariedadBase: 5, ineptitud: "debilidad", accionesExtraPnj: 1 });
+  assert.equal(res.precariedadEfectiva, 7);
+  assert.equal(res.danoTotalBase, 4);
+});
